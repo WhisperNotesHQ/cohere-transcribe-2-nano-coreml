@@ -1,0 +1,67 @@
+{
+  "auxiliary": {
+    "NanoCTC.bf16": {
+      "bytes": 23016170,
+      "sha256": "cf6395a0c550f167a494b1115bd679887a3a52208d453ea59c35abdce28fb20b"
+    },
+    "cohere_v2.json": {
+      "bytes": 1456,
+      "sha256": "76bacd47f0e708a028eab0944ade8542c8f3f211478ec245e2b4d63f095cccfc"
+    },
+    "ctc_vocab.json": {
+      "bytes": 139731,
+      "sha256": "755f95eaab1b9c7b3c503528e747dc2c2cd1dad36c85fc45a093ec3a68d51803"
+    },
+    "mel_filters.bin": {
+      "bytes": 131584,
+      "sha256": "9bff6b60ff55c81c7ed8cc2685ad51db2bd6d4da183c2527767b7c85544ac4c9"
+    },
+    "tokenizer.json": {
+      "bytes": 1816684,
+      "sha256": "e1d0e811976d86979b8d4320d26b52c626b45588b1d9bb39846613bdb054fee5"
+    }
+  },
+  "format": 1,
+  "packages": {
+    "CohereEncoder": {
+      "references": 715,
+      "spec_sha256": "40e4bf04e343c723944eac67ea7d10811810cf085fddb97c9e8f1c6dc18eb974",
+      "stored_records": 715,
+      "tensor_set_sha256": "46f14c8f503f3819833d7227f36b3f4e101c772bca9990d851fcc0b1affe84a5",
+      "weights": {
+        "bytes": 399195136,
+        "sha256": "b8240e7ef59fd48ecc8aaabca461d33fb1e88f2b8ab156e77e3ab212c5d84f35"
+      }
+    },
+    "NanoBoundary": {
+      "references": 30,
+      "spec_sha256": "ad2b41238bd4bd565cfddeda74c337f9252b57468e4d28ea9a1762cde38164f9",
+      "stored_records": 30,
+      "tensor_set_sha256": "f38725aa02b32b601a6f41f1c75988a89d3dbebfc2c0a99ebbf5238b20e99114",
+      "weights": {
+        "bytes": 7763904,
+        "sha256": "11125af9dea59044410270dc5f4d874b2ef096fe5ad3e14414b1512560d8d6c9"
+      }
+    },
+    "NanoCrossKV": {
+      "references": 12,
+      "spec_sha256": "a02d4bb04d60876e42e95c82ee6d5b51c27c0c409fb06eea528f3455b503bb2c",
+      "stored_records": 11,
+      "tensor_set_sha256": "16a71688fdef998d686b5986b62ebbec2c0462634514470d0c29704f9dc3b96b",
+      "weights": {
+        "bytes": 9210624,
+        "sha256": "8e49142dc4a06dd12d33ea3d9a46464e09a85af5204994a7d4a270801980593d"
+      }
+    },
+    "NanoDecoderStep": {
+      "references": 426,
+      "spec_sha256": "8ef54e47e054d8c49b1a902a0ce04a5cd270af1db260dc6f61682011618a2b99",
+      "stored_records": 93,
+      "tensor_set_sha256": "bd8ba692a059d195df5b4db304c4fa9b15591a2faf8605e97146c1d811ed00fd",
+      "weights": {
+        "bytes": 76200512,
+        "sha256": "3117ac87ef64128f80d73f519bd2e2f0238086989f8740f491d21bfa76a5bbed"
+      }
+    }
+  }
+}

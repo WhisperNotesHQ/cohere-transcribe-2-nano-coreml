@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "VWNT",
+   "task": "bench"
+  },
+  {
+   "order": "NVTW",
+   "task": "bench"
+  },
+  {
+   "order": "TNWV",
+   "task": "bench"
+  },
+  {
+   "order": "WTVN",
+   "task": "bench"
+  },
+  {
+   "order": "NWTV",
+   "task": "bench"
+  },
+  {
+   "order": "VTWN",
+   "task": "bench"
+  },
+  {
+   "order": "TNVW",
+   "task": "bench"
+  },
+  {
+   "order": "WVNT",
+   "task": "bench"
+  }
+ ],
+ "commitment": "c73c20b5e2b38beeb72d1904684092aff3535dc47abbecc26c7d2d326150ad3a",
+ "first": 0,
+ "name": "Example",
+ "platform": "M5",
+ "suite": "bench"
+}

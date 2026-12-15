@@ -1,0 +1,11 @@
+{
+ "decision": "4f9452648fe7764cdf3e60143bc5234a32559ce9870213b35a451c1d8af06279",
+ "map": {
+  "N": "A",
+  "T": "T",
+  "V": "B",
+  "W": "b"
+ },
+ "raw": "ABTb",
+ "seed": "WN-offline-dryrun-0117"
+}

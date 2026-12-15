@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "OV",
+   "task": "corpus2"
+  },
+  {
+   "order": "VO",
+   "task": "corpus0"
+  },
+  {
+   "order": "OV",
+   "task": "corpus7"
+  },
+  {
+   "order": "VO",
+   "task": "corpus3"
+  },
+  {
+   "order": "OV",
+   "task": "corpus6"
+  },
+  {
+   "order": "VO",
+   "task": "corpus1"
+  },
+  {
+   "order": "VO",
+   "task": "corpus4"
+  },
+  {
+   "order": "OV",
+   "task": "corpus5"
+  }
+ ],
+ "commitment": "750dde00e7380ee290888535ce4977b898beb6b969ef318f25bc8075578ecb4c",
+ "first": 0,
+ "name": "Transfer",
+ "platform": "A14",
+ "suite": "corpus#"
+}

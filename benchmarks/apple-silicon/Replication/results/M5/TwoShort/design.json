@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "SWUX",
+   "task": "pack8"
+  },
+  {
+   "order": "WXSU",
+   "task": "pack8"
+  },
+  {
+   "order": "USXW",
+   "task": "pack8"
+  },
+  {
+   "order": "XUWS",
+   "task": "pack8"
+  },
+  {
+   "order": "WSUX",
+   "task": "pack8"
+  },
+  {
+   "order": "UWXS",
+   "task": "pack8"
+  },
+  {
+   "order": "XUSW",
+   "task": "pack8"
+  },
+  {
+   "order": "SXWU",
+   "task": "pack8"
+  }
+ ],
+ "commitment": "1e154a06cb83f1d99961d549e41848fade692f58c4d763cea0707b3f3035c3f7",
+ "first": 0,
+ "name": "TwoShort",
+ "platform": "M5",
+ "suite": "pack8"
+}

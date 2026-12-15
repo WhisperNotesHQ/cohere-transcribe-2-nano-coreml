@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "UW",
+   "task": "live2s0"
+  },
+  {
+   "order": "WU",
+   "task": "live2s6"
+  },
+  {
+   "order": "WU",
+   "task": "live2s5"
+  },
+  {
+   "order": "UW",
+   "task": "live2s4"
+  },
+  {
+   "order": "WU",
+   "task": "live2s7"
+  },
+  {
+   "order": "UW",
+   "task": "live2s2"
+  },
+  {
+   "order": "UW",
+   "task": "live2s1"
+  },
+  {
+   "order": "WU",
+   "task": "live2s3"
+  }
+ ],
+ "commitment": "92be0d394e2fd541c641150abe16dde6231305faf12880199d33f452b37683ee",
+ "first": 0,
+ "name": "Prefix2s",
+ "platform": "A14",
+ "suite": "live2s#"
+}

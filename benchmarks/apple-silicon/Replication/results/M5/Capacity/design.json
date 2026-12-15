@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "RMTX",
+   "task": "packLong"
+  },
+  {
+   "order": "TRXM",
+   "task": "packLong"
+  },
+  {
+   "order": "XTMR",
+   "task": "packLong"
+  },
+  {
+   "order": "MXRT",
+   "task": "packLong"
+  },
+  {
+   "order": "TRMX",
+   "task": "packLong"
+  },
+  {
+   "order": "MTXR",
+   "task": "packLong"
+  },
+  {
+   "order": "RXTM",
+   "task": "packLong"
+  },
+  {
+   "order": "XMRT",
+   "task": "packLong"
+  }
+ ],
+ "commitment": "a74545b16eafca543637792a83df6b7ac999839752d4e936bb8b01831a2bd2f2",
+ "first": 0,
+ "name": "Capacity",
+ "platform": "M5",
+ "suite": "packLong"
+}

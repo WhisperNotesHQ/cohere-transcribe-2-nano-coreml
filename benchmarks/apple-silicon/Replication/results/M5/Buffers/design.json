@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "VQRP",
+   "task": "bench"
+  },
+  {
+   "order": "QPVR",
+   "task": "bench"
+  },
+  {
+   "order": "RVPQ",
+   "task": "bench"
+  },
+  {
+   "order": "PRQV",
+   "task": "bench"
+  },
+  {
+   "order": "RPQV",
+   "task": "bench"
+  },
+  {
+   "order": "VQPR",
+   "task": "bench"
+  },
+  {
+   "order": "QRVP",
+   "task": "bench"
+  },
+  {
+   "order": "PVRQ",
+   "task": "bench"
+  }
+ ],
+ "commitment": "dd8ab627de0b8e0f7dbbf47051af90b055d2f8101ac687e69e373de14589db3b",
+ "first": 0,
+ "name": "Buffers",
+ "platform": "M5",
+ "suite": "bench"
+}

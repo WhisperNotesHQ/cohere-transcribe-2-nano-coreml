@@ -1,0 +1,23 @@
+{
+ "activation": null,
+ "attempts": "255126349fc8a3fcd53afa264534e4afd2ef5fcfc061f5a7e98a7adeb3c0ce82",
+ "code": {
+  "mask.py": "9a4362b6af85ef3413619b639e855f3eec3ae33ce21542f6f09250cea1ff0d01",
+  "paired_plan.py": "062bef37555be294c83c73922ea13ce340eb3edb1c4c613c4aa3ae73035c314f",
+  "run_mac.py": "321e79576158cf2a9cfdfa09651d824dcbff6d708f9c3d98d935a5c64bed6298",
+  "score.py": "06560ddbe438391ee04656a4992aaf230611c93334d18d0415d962445b272785",
+  "selftest.py": "d4a97ddcb958b9c195258199d0f5be47735464070aa90a476f09a9b29770911c"
+ },
+ "cool_s": 0,
+ "fixture_list": "5571bd8824352a8410a4a9c9653282730bd90310514c7751aaff88b069e7fa34",
+ "inputs": null,
+ "kind": "replay",
+ "local": "bc6aeb41ca13a5b3a653fab272515b1f25a5631fa463882796ac4bbc65fcf05f",
+ "order_commitment": "da28c9fc7142b193819025be7ad78f78dca38f7cdec415f1d74bb3ecb730d9b3",
+ "outcome": "0309f92546dc95bb6c47dd0e852421f45309415db72c2ef4640c0c69c3f37ada",
+ "plan": "c2773f0d75ef5ddec11954ed60c3deeeb0176dc067ab95ce4c59bc0860dc1c3b",
+ "program": "654f64d839216549134eed870c8e9c43fdc49c19987888196d1d2a3ecb4b262f",
+ "protocol": null,
+ "source": null,
+ "temperature": 1
+}

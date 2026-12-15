@@ -1,0 +1,3 @@
+device,group,metric,reference,arm,clips,clusters,reference_units,baseline_edits,candidate_edits,edit_delta,lower,equal,higher,delta_pp,lo_pp,hi_pp,replicates
+A14,holdout224,CER,A,x,48,48,2082,126,126,0,0,48,0,0.0,0.0,0.0,10000
+A14,holdout224,WER,A,x,176,176,3991,202,202,0,0,176,0,0.0,0.0,0.0,10000

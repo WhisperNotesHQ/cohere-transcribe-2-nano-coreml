@@ -1,0 +1,107 @@
+{
+  "amendment": "e3ed2fe952631b572dd860398940171a8cf51cd212cd12866691e83307763052",
+  "arms": "AVBUFS",
+  "design": "5107e7a10a31e4e6c3524d9243a2a0e27c0b61b3180749de02731151eef6c27b",
+  "devices": {
+    "A14": {
+      "order": [
+        "AUFSVB",
+        "VFBASU",
+        "SBUVAF",
+        "FAVUBS",
+        "BVSFUA",
+        "USABFV",
+        "AVBUFS",
+        "SFUBVA",
+        "USVFAB",
+        "VUASBF",
+        "BAFVSU",
+        "FBSAUV"
+      ],
+      "program": "5c1daf826bdb53940c22ea6ada17dd6689328ed308502e5fe265f035e2ec98bb",
+      "source": "ef899eb68026e11aeac58c15c72864c59a24eac5e0eb56cbe8038c567397856c",
+      "whitelist": "a229e403b8cbac0efe5e925b7dc3db722e105f288ae5686315e609ffe5b2e06d"
+    },
+    "M5": {
+      "order": [
+        "SFUAVB",
+        "FASBUV",
+        "VUBSAF",
+        "BVAUFS",
+        "ABFVSU",
+        "USVFBA",
+        "SABFVU",
+        "BSVAUF",
+        "AFSUBV",
+        "FUAVSB",
+        "UVFBAS",
+        "VBUSFA"
+      ],
+      "program": "48916e26e9abc87264fe59f668293c116a3c94ad0e531f15ceb7a4d715149b5c",
+      "source": "ef899eb68026e11aeac58c15c72864c59a24eac5e0eb56cbe8038c567397856c",
+      "whitelist": "ec805d070c77da0da1d330d3ab4a1ccb3e5c6265932d193936b245d98e9939c5"
+    }
+  },
+  "input_manifest": [
+    {
+      "file": "x0-direct-final.wav",
+      "frames": 70080,
+      "id": "en_us/0003",
+      "lang": "en",
+      "sha256": "f126a772339513dd286b569c9cfd7ac2ceb827d1bd74c2cb55f7aa177f0e350a"
+    },
+    {
+      "file": "x1-direct-final.wav",
+      "frames": 124800,
+      "id": "cmn_hans_cn/0001",
+      "lang": "zh",
+      "sha256": "56cbbb32c2a4d72320bf3ed359902015028f63ff2e4f04db15892c3569b98d07"
+    },
+    {
+      "file": "x2-direct-final.wav",
+      "frames": 148800,
+      "id": "ja_jp/0004",
+      "lang": "ja",
+      "sha256": "6d4bcc06b3a9c7554bb886be3578c747b34d886afcff2914c7f4cb67b7248cf1"
+    },
+    {
+      "file": "x3-direct-final.wav",
+      "frames": 94080,
+      "id": "vi_vn/0004",
+      "lang": "vi",
+      "sha256": "777846674ba8e85c6c5ca7c186f43a6b43085548b3736bb8877d4f2cb0201ba1"
+    },
+    {
+      "file": "x4-direct-final.wav",
+      "frames": 218880,
+      "id": "en_us/0000",
+      "lang": "en",
+      "sha256": "27e0a2fa5bfafc2dc0f1daa26a095ccc712da77e89da1e3770656f5b15564233"
+    },
+    {
+      "file": "x5-direct-final.wav",
+      "frames": 230400,
+      "id": "cmn_hans_cn/0000",
+      "lang": "zh",
+      "sha256": "a20c1d6408795d4842903756cdf59ab05c51ba4e19803a1a4d87d15d0f89ba88"
+    },
+    {
+      "file": "x6-direct-final.wav",
+      "frames": 220800,
+      "id": "ja_jp/0000",
+      "lang": "ja",
+      "sha256": "9ccafd4688244bf7acd295afe3f8aa47205b1ce5e7de507f1787a3225c5c9db6"
+    },
+    {
+      "file": "x7-direct-final.wav",
+      "frames": 175680,
+      "id": "vi_vn/0000",
+      "lang": "vi",
+      "sha256": "b0a38fce1cc383ae8b9b962521893cb6c78f69721d8f2eb71d38b27f2fc63c1a"
+    }
+  ],
+  "materials": "3c24d5e0f16c8fdfa732e5a9c16b0f24de090c114df2b51c369946261e792c25",
+  "parent": "dbfeb5902a414c232ee47597df89673d27401fb5d4d50237bfa26988b861df7b",
+  "plan": "d48972f263fd7ebdfa014457b1b92364ed1c91b0dd63394b43961f72e593ac9a",
+  "version": 1
+}

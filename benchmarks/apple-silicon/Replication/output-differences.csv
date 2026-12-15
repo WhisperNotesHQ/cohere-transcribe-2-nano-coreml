@@ -1,0 +1,3 @@
+device,first,second,reference,candidate,question,item,sha256,language,frames,first_text_or_timing_diff,second_text_or_timing_diff
+A14,Prefix1s,Prefix1s,A,p,Short prefixes,confirm06el,ca898ca4f21a081940213090a6682613457abd2e007063b66dce370a3bd38ecd,el,48000,1,1
+A14,Prefix2s,Prefix2s,A,p,Longer prefixes,confirm08de,e233bc5fb8bd86c4671a50db512a05f4b90b86fb172eaa407db55ba8effd955a,de,128000,1,1

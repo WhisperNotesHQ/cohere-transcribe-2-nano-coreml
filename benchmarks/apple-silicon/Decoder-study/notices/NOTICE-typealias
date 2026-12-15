@@ -1,0 +1,17 @@
+Cohere Transcribe 2.0 Nano — Quantized Pure-ANE Core ML
+
+This repository contains quantized Core ML model weights derived from:
+
+  cohere-transcribe-2.0-nano
+  https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano
+  Copyright Cohere. Licensed under the Apache License, Version 2.0.
+
+The zero-Python Swift mel-spectrogram extractor, pure-Swift BPE/CTC tokenizers,
+CTC/boundary word aligner, and exported tokenizer/mel assets under swift/ and
+assets/ are adapted from:
+
+  symphonics/cohere-transcribe-2.0-nano-CoreML
+  https://huggingface.co/symphonics/cohere-transcribe-2.0-nano-CoreML
+  Copyright 2026 Symphonics. Licensed under the Apache License, Version 2.0.
+
+This is an unofficial conversion and is not affiliated with or endorsed by Cohere.

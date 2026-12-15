@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "NK",
+   "task": "corpus3"
+  },
+  {
+   "order": "KN",
+   "task": "corpus2"
+  },
+  {
+   "order": "NK",
+   "task": "corpus6"
+  },
+  {
+   "order": "KN",
+   "task": "corpus5"
+  },
+  {
+   "order": "KN",
+   "task": "corpus7"
+  },
+  {
+   "order": "NK",
+   "task": "corpus0"
+  },
+  {
+   "order": "NK",
+   "task": "corpus4"
+  },
+  {
+   "order": "KN",
+   "task": "corpus1"
+  }
+ ],
+ "commitment": "f69603b9511527829d8e6f328dce54ddc487675edddd80493fd785daf5c03936",
+ "first": 0,
+ "name": "Transfer",
+ "platform": "M5",
+ "suite": "corpus#"
+}

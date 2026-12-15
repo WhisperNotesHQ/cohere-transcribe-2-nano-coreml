@@ -1,3 +1,7 @@
+# Nano benchmark studies
+
+[Runtime results and trade-offs](apple-silicon/Runtime.md) include both device profiles. The [Apple silicon follow-up](apple-silicon/) compares two native Swift implementations of Nano, a combined host and new decoder graphs. It includes fresh transfer checks and component tests. The earlier SDK measurements below have a separate protocol and data.
+
 # FluidAudio v5 paired measurements
 
 [Nano-v5-paired-audit.zip](Nano-v5-paired-audit.zip) · [SHA-256](Nano-v5-paired-audit.zip.sha256) · [Plan digests for the older SDK study](plan-digests.csv)

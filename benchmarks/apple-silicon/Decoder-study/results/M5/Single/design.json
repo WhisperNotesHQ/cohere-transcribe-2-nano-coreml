@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "LQMS",
+   "task": "bench"
+  },
+  {
+   "order": "SMQL",
+   "task": "bench"
+  },
+  {
+   "order": "QSLM",
+   "task": "bench"
+  },
+  {
+   "order": "MLSQ",
+   "task": "bench"
+  },
+  {
+   "order": "MQLS",
+   "task": "bench"
+  },
+  {
+   "order": "SLQM",
+   "task": "bench"
+  },
+  {
+   "order": "QSML",
+   "task": "bench"
+  },
+  {
+   "order": "LMSQ",
+   "task": "bench"
+  }
+ ],
+ "commitment": "3d06e754768ebbba1820e3e645366950050b85ba94897241f381af6262fe5abe",
+ "first": 0,
+ "name": "Single",
+ "platform": "M5",
+ "suite": "bench"
+}

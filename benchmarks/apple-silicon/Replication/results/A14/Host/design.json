@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "RVMN",
+   "task": "bench"
+  },
+  {
+   "order": "VNRM",
+   "task": "bench"
+  },
+  {
+   "order": "MRNV",
+   "task": "bench"
+  },
+  {
+   "order": "NMVR",
+   "task": "bench"
+  },
+  {
+   "order": "MRVN",
+   "task": "bench"
+  },
+  {
+   "order": "RNMV",
+   "task": "bench"
+  },
+  {
+   "order": "VMNR",
+   "task": "bench"
+  },
+  {
+   "order": "NVRM",
+   "task": "bench"
+  }
+ ],
+ "commitment": "1b22633acc8f4838966407411731ab89e997950f0aeb171158b1a38d02ec9db0",
+ "first": 0,
+ "name": "Host",
+ "platform": "A14",
+ "suite": "bench"
+}

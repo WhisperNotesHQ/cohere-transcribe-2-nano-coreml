@@ -1,0 +1,57 @@
+{
+ "kind": "final",
+ "platform": "M5",
+ "runs": [
+  [
+   "Single",
+   "bench",
+   "ABTb",
+   0
+  ],
+  [
+   "Transfer",
+   "corpus#",
+   "ABTb",
+   0
+  ],
+  [
+   "Short",
+   "packShort",
+   "ABTb",
+   0
+  ],
+  [
+   "Long",
+   "packLong",
+   "ABT2",
+   0
+  ],
+  [
+   "Capacity",
+   "packLong",
+   "A129",
+   0
+  ],
+  [
+   "Scale",
+   "packSet#",
+   "Ab12",
+   0
+  ],
+  [
+   "Prefix1s",
+   "live1s#",
+   "Ap",
+   0
+  ],
+  [
+   "Prefix2s",
+   "live2s#",
+   "Ap",
+   0
+  ]
+ ],
+ "seed": "WN-15dec2026-P09-v1-M5",
+ "slot": "confirmM",
+ "version": "W6"
+}

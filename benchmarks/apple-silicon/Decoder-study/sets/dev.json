@@ -1,0 +1,506 @@
+[
+ {
+  "file": "dev00ar.pcm",
+  "frames": 120960,
+  "id": "dev00ar",
+  "lang": "ar",
+  "ref": "3f03a19822156e503816b1fb25f0e960d1fb0858a091339197ec5bab9d9ca6f1",
+  "sha256": "74e048aa59b164b2d02c2e8772201e9f202908e647e6a28996e63e93202de6d4",
+  "source": "ar_eg/0024"
+ },
+ {
+  "file": "dev00de.pcm",
+  "frames": 288000,
+  "id": "dev00de",
+  "lang": "de",
+  "ref": "67f20e7e7cb593f747ca2a4ead71b3277de3bfc6e81d19640882d34242966a81",
+  "sha256": "a203497a2b48d9eb40f8db73bc84747d0d0b3e839a4f0d1686ed7ed24548ed0d",
+  "source": "de_de/0021"
+ },
+ {
+  "file": "dev00el.pcm",
+  "frames": 123840,
+  "id": "dev00el",
+  "lang": "el",
+  "ref": "c5830c7af02e3445df336557ee74aa97e818ff991ccc7da4a66810741c8071e3",
+  "sha256": "f14a08c7d30c0d9ca4fdaa666e05c706aec536f3454599e4f6a32a71a1086dcf",
+  "source": "el_gr/0115"
+ },
+ {
+  "file": "dev00en.pcm",
+  "frames": 63360,
+  "id": "dev00en",
+  "lang": "en",
+  "ref": "8964666ab18f83e4652ab750e6c98a249ac0f27f69d3b5cfae650532d35f3259",
+  "sha256": "7eb8154671846312f2514c30293fc7634e603b4d88b931679ec65d78eb8f1310",
+  "source": "en_us/0013"
+ },
+ {
+  "file": "dev00es.pcm",
+  "frames": 163200,
+  "id": "dev00es",
+  "lang": "es",
+  "ref": "9128af8f172fcd1a8f2166787f857e185203931f3f8cd1ef154252312e1cc80d",
+  "sha256": "badf147f850119a97a27f0a39604e4380c1bbb97f0b3a9ff5f8223af767a7106",
+  "source": "es_419/0122"
+ },
+ {
+  "file": "dev00fr.pcm",
+  "frames": 107520,
+  "id": "dev00fr",
+  "lang": "fr",
+  "ref": "01d2ddec4c8c2e0a2d30cd803d1dea76de118622aa67eafc10c455ac798a3d9c",
+  "sha256": "c97432c958adb73d791aab477edd9e065da5e9852e470b084f65f41401ca8abe",
+  "source": "fr_fr/0011"
+ },
+ {
+  "file": "dev00it.pcm",
+  "frames": 184320,
+  "id": "dev00it",
+  "lang": "it",
+  "ref": "b959a65d1f76a65c32840fed090d50b20032481c915ac82f07b456c349ae6d76",
+  "sha256": "b632bfb16e756df16153c4462382d90d6b530ab29aa6e0fd1c244c5677c8d81b",
+  "source": "it_it/0012"
+ },
+ {
+  "file": "dev00ja.pcm",
+  "frames": 214080,
+  "id": "dev00ja",
+  "lang": "ja",
+  "ref": "edeee450edec5cac926bfa65780ed292f15bc4676758a7ba2c780718f9654e63",
+  "sha256": "8b5836168e2448d5d31f2643d2fd5610f34940a21b8eab8dd05ce951b1bfdfe9",
+  "source": "ja_jp/0015"
+ },
+ {
+  "file": "dev00ko.pcm",
+  "frames": 190080,
+  "id": "dev00ko",
+  "lang": "ko",
+  "ref": "cbbeea69820a13abe23c897ee7336dfca96af44c7c31b3b7cf4f1b5a403c5d04",
+  "sha256": "9b87d0061b10abf45066cda43e905ac03d7464664319962b412657eefb1d4ca1",
+  "source": "ko_kr/0055"
+ },
+ {
+  "file": "dev00nl.pcm",
+  "frames": 173760,
+  "id": "dev00nl",
+  "lang": "nl",
+  "ref": "4cd655bd22a01b0bce3e1b96ba4bb01f3151fdbb13895a665c13a26137536df5",
+  "sha256": "e7795bd52ffe1fb886c7ce087cf375f53a21a3ac4a25e406f265fea750196a9d",
+  "source": "nl_nl/0122"
+ },
+ {
+  "file": "dev00pl.pcm",
+  "frames": 149760,
+  "id": "dev00pl",
+  "lang": "pl",
+  "ref": "1d9d1963d4fd1a07c6a7adff86bf09bda094cc785e96a9f586384840312ed250",
+  "sha256": "d538a73e95c0c32ff62211d0ebfdb788a75127195c4ab17ce09bc229e1d8f929",
+  "source": "pl_pl/0182"
+ },
+ {
+  "file": "dev00pt.pcm",
+  "frames": 202560,
+  "id": "dev00pt",
+  "lang": "pt",
+  "ref": "c88d1db0271df2adc1c240d3f81b3d33fa76d04837c77a3d06e69c912d30e6b9",
+  "sha256": "91471ecb11300c523dc99085707f4eaff58e7c331235f2df3ad3644faaa0bce8",
+  "source": "pt_br/0017"
+ },
+ {
+  "file": "dev00vi.pcm",
+  "frames": 114240,
+  "id": "dev00vi",
+  "lang": "vi",
+  "ref": "46bcababefc132297c30dfd58332a3e2c05063034da96b1c018f81a580b760e3",
+  "sha256": "bbd551c0fd9afdda891a438506439466742af796cbd10e1f40eb03e35953f714",
+  "source": "vi_vn/0117"
+ },
+ {
+  "file": "dev00zh.pcm",
+  "frames": 121920,
+  "id": "dev00zh",
+  "lang": "zh",
+  "ref": "e9bb8f4ca6e1e5d719be36ed5fe654271ebb60bed6c9d5c7d0fabfae32489e80",
+  "sha256": "ddee0d951c5ecfa143134ae3b1f126ea70e76b9e87870d012f6830ed09b6e29f",
+  "source": "cmn_hans_cn/0146"
+ },
+ {
+  "file": "dev01ar.pcm",
+  "frames": 139200,
+  "id": "dev01ar",
+  "lang": "ar",
+  "ref": "b93068f6666e30ccf7fb3a859520f076268c4f67cb8d34e76da247438921cfae",
+  "sha256": "855453e0c232682e41e3f7c220bdf7b6e851168127a9d84489ed047004515ffd",
+  "source": "ar_eg/0119"
+ },
+ {
+  "file": "dev01de.pcm",
+  "frames": 258240,
+  "id": "dev01de",
+  "lang": "de",
+  "ref": "df7bc0dccab430c14372273279911fa7f86461ea373dd1be97532e74f1683039",
+  "sha256": "a2cedd0168907475b2d3161b3020e0a2e289814b134b9b432b0e3a7e893a3eae",
+  "source": "de_de/0087"
+ },
+ {
+  "file": "dev01el.pcm",
+  "frames": 151680,
+  "id": "dev01el",
+  "lang": "el",
+  "ref": "31b00d87f6d63be2b211a64da07da21c14e1dd5a01e7670edaeb9a8de7a36a60",
+  "sha256": "bd814258922ebebaffee053bfcff1ced39a60eb857967606452236554066fb11",
+  "source": "el_gr/0160"
+ },
+ {
+  "file": "dev01en.pcm",
+  "frames": 114240,
+  "id": "dev01en",
+  "lang": "en",
+  "ref": "b38f7421030b5b1b5a25ebd9dc71d6f612205c78f86cb0c831e20f469d1553b9",
+  "sha256": "822909b7ad57fde033005a201cacab38333f80798766874f4292c9ad8ed94cce",
+  "source": "en_us/0163"
+ },
+ {
+  "file": "dev01es.pcm",
+  "frames": 164160,
+  "id": "dev01es",
+  "lang": "es",
+  "ref": "6f7714c674cd5b66362d692044ff3e6b051c86bdb64c1495858fb05e72d5dd7d",
+  "sha256": "e06c3ef3b163ce0b66282bd85dad0ef9b28d99ae946273d1feebf5512372f746",
+  "source": "es_419/0147"
+ },
+ {
+  "file": "dev01fr.pcm",
+  "frames": 175680,
+  "id": "dev01fr",
+  "lang": "fr",
+  "ref": "077bf886dd415d7f7946238e7ea755ae131ef0552174693eef7158ee64204ecb",
+  "sha256": "f9d7ceeb91675c6bcd777e055944cda9d9270373496a3d147bcd9a0e46d3a096",
+  "source": "fr_fr/0145"
+ },
+ {
+  "file": "dev01it.pcm",
+  "frames": 256320,
+  "id": "dev01it",
+  "lang": "it",
+  "ref": "ff7d4bf6001d1791963bda6ea68a60168836831a0534dda0d050be0644c9a881",
+  "sha256": "be28ab34f7e9e8d4301ad02d09ea3ffd6053d1e3e629be5175ccb04457491995",
+  "source": "it_it/0104"
+ },
+ {
+  "file": "dev01ja.pcm",
+  "frames": 240000,
+  "id": "dev01ja",
+  "lang": "ja",
+  "ref": "7b6f87fb02b86aed19f6ebd7e2db84b6aa1e1f3d93801e4bc96426084b420cb0",
+  "sha256": "838d88cffcf86a8ce4b7bc9bdf934b4fb992c9d7327852d1b87cf62380f9803b",
+  "source": "ja_jp/0043"
+ },
+ {
+  "file": "dev01ko.pcm",
+  "frames": 294720,
+  "id": "dev01ko",
+  "lang": "ko",
+  "ref": "44f416b942c4ba0d55a8e8b4ea0794b95ca5d87af048aa2feb064707e0f751a3",
+  "sha256": "f84b03f368735c2898dfa3896be29f74ac30a51834612f4485eae53a7d4e72f6",
+  "source": "ko_kr/0122"
+ },
+ {
+  "file": "dev01nl.pcm",
+  "frames": 145920,
+  "id": "dev01nl",
+  "lang": "nl",
+  "ref": "14b983c810a0585c72148f9f85b974eb632a59d926f4734f50047bc2eddbe7a6",
+  "sha256": "5b027aa99f2e1f9c2917b18ba981fb68636d8d2ed43598114ac2a3bce7f43853",
+  "source": "nl_nl/0057"
+ },
+ {
+  "file": "dev01pl.pcm",
+  "frames": 199680,
+  "id": "dev01pl",
+  "lang": "pl",
+  "ref": "bf922c4e3bec9c91419a64e07eea7aefbe2c08be78cdd7497f53289437bd13fe",
+  "sha256": "68d1780e6ed462110f283403988d9446f364901ea367f39f425b2f171a6c5991",
+  "source": "pl_pl/0159"
+ },
+ {
+  "file": "dev01pt.pcm",
+  "frames": 198720,
+  "id": "dev01pt",
+  "lang": "pt",
+  "ref": "be31e6a6d0b870d26b6cc47303ad9d7835005621d98511c55d4dfda1f7c02428",
+  "sha256": "b88f2c076c9c8591d6a31d18406504e0bd78d9c0d82c8d7ca47078c58dfc426d",
+  "source": "pt_br/0127"
+ },
+ {
+  "file": "dev01vi.pcm",
+  "frames": 215040,
+  "id": "dev01vi",
+  "lang": "vi",
+  "ref": "eb3f1cc779f4d1cf62bf0a06c30d7c770f3082d290fd94a4f02a39e444177a4a",
+  "sha256": "f8d2998b33addbae98d078b519fe7944f47d0147e1270bc837f36292bd6b180f",
+  "source": "vi_vn/0056"
+ },
+ {
+  "file": "dev01zh.pcm",
+  "frames": 149760,
+  "id": "dev01zh",
+  "lang": "zh",
+  "ref": "6588c461bf9351db824e7c3dcecbb9d33130aac5b40bda0e0df69a0136c26765",
+  "sha256": "997e5369cf4367e436c03e76537d79e32118c59fd81faa36fd1b4b145678d5c4",
+  "source": "cmn_hans_cn/0002"
+ },
+ {
+  "file": "dev02ar.pcm",
+  "frames": 140160,
+  "id": "dev02ar",
+  "lang": "ar",
+  "ref": "d3d4b4077164ecf9f1f257b24df2243e37cd225b69d39adb15e270f052ced2b2",
+  "sha256": "5f1988ef61ef7ebf5dea2727e257d7ae0579fb762169b64ad9a0894d2bf8e93c",
+  "source": "ar_eg/0023"
+ },
+ {
+  "file": "dev02de.pcm",
+  "frames": 144000,
+  "id": "dev02de",
+  "lang": "de",
+  "ref": "d2b6a77e5da48016fb1b0846ece0c5df849179d564933d14279d0ad8384632f2",
+  "sha256": "b19fdcb64eda33e92148b3b0a7f57583328ba492b8ad3a23413ae3d4b29e3ea9",
+  "source": "de_de/0116"
+ },
+ {
+  "file": "dev02el.pcm",
+  "frames": 162240,
+  "id": "dev02el",
+  "lang": "el",
+  "ref": "b7cbfc8ebeae7371632cc227474d592c93899d67658cff3792bec312bc528113",
+  "sha256": "6b15d10cd94963584ec51cbfa2cf05cd87b0e856e17e143732d8d9bb63301556",
+  "source": "el_gr/0007"
+ },
+ {
+  "file": "dev02en.pcm",
+  "frames": 136320,
+  "id": "dev02en",
+  "lang": "en",
+  "ref": "0ee55d84673e350a5f2dd4fc4dbc0483498fc85a2279d0a7bc60ebfb2dc89711",
+  "sha256": "44a4f169eb3976c6192f8e1fdd4e9b1980b1a04e81dd2eb8e4da12f93b6c33ce",
+  "source": "en_us/0115"
+ },
+ {
+  "file": "dev02es.pcm",
+  "frames": 316800,
+  "id": "dev02es",
+  "lang": "es",
+  "ref": "f80d1a0d121a45b08a5d7066beaa1f6eba9e74c306804bbbee5cef48bb71d9c4",
+  "sha256": "795806ed89ff77c64f4aaad100460e8709f464a87c6643bd2ccfc99cdbe5286e",
+  "source": "es_419/0076"
+ },
+ {
+  "file": "dev02fr.pcm",
+  "frames": 215040,
+  "id": "dev02fr",
+  "lang": "fr",
+  "ref": "413bad0d87b61f26d7b50166edbb6f65ab0406dd05c5806a5677dd4db9357f01",
+  "sha256": "c7d8c13b61a95690d86e3d1447619c00ae16bbecf69770aca069745a5d60243f",
+  "source": "fr_fr/0096"
+ },
+ {
+  "file": "dev02it.pcm",
+  "frames": 508800,
+  "id": "dev02it",
+  "lang": "it",
+  "ref": "061da1617da606f1f42fbd283473a69c1f201d713a55b6579c726354bbda731d",
+  "sha256": "a866cd13545a933a3242809b40503b47849e554b67c9669da9e8b5caa99346f7",
+  "source": "it_it/0009"
+ },
+ {
+  "file": "dev02ja.pcm",
+  "frames": 148800,
+  "id": "dev02ja",
+  "lang": "ja",
+  "ref": "be344b982369f523fc161ee937916ebaa9bf4db7fcc08c7b817b4d24fe489cb7",
+  "sha256": "91e0817e95019bfd5471bff3493b9fc6bd53a56727e4d7cc67a166ea4a22f5c6",
+  "source": "ja_jp/0099"
+ },
+ {
+  "file": "dev02ko.pcm",
+  "frames": 273600,
+  "id": "dev02ko",
+  "lang": "ko",
+  "ref": "3ae4ce62e4588137ecf0e8a791e8818ba501fbba44affbbcfed73f7096442b55",
+  "sha256": "e9cabb864546ac8843fd8180f02dc72257f9941e35d5b0fa6608a6571968b258",
+  "source": "ko_kr/0026"
+ },
+ {
+  "file": "dev02nl.pcm",
+  "frames": 208320,
+  "id": "dev02nl",
+  "lang": "nl",
+  "ref": "fa2901565e4bcd48c9744967fc375a8f443d442f045090fa3de00d9983c2e61d",
+  "sha256": "ce0295e2631c8ab4015f0d866e69a68f12ba6eb9f8370d5e9bc9b5b54ba42f59",
+  "source": "nl_nl/0003"
+ },
+ {
+  "file": "dev02pl.pcm",
+  "frames": 105600,
+  "id": "dev02pl",
+  "lang": "pl",
+  "ref": "363065beb095ccd347bee0f7b36067837f00cc5eb30e1dd2121009e6e27ee3e0",
+  "sha256": "70bbd099c2598eb8e1cb949efc4f05410a921d9385221526a9d4b5d8c37900bf",
+  "source": "pl_pl/0133"
+ },
+ {
+  "file": "dev02pt.pcm",
+  "frames": 176640,
+  "id": "dev02pt",
+  "lang": "pt",
+  "ref": "055bcbe846db7cc798ae45a60fc19f0930ca7f49a41c2db803ffefd0b5abf356",
+  "sha256": "f221cc8372e85c94db449e169520d284b6f1a15e9c19a680ff6ccbc03de201ff",
+  "source": "pt_br/0134"
+ },
+ {
+  "file": "dev02vi.pcm",
+  "frames": 142080,
+  "id": "dev02vi",
+  "lang": "vi",
+  "ref": "060fc53121bf0a24ffe8613574168cfe921f73ed31837d7ec9a8c62a8b52668b",
+  "sha256": "9fcd6b2a727bf3b129d9a7d9a42d320efb89a935df5d7aac907ba8f9afa83037",
+  "source": "vi_vn/0112"
+ },
+ {
+  "file": "dev02zh.pcm",
+  "frames": 259200,
+  "id": "dev02zh",
+  "lang": "zh",
+  "ref": "02d6401a3dfa53efa42bf3bc1389bc41aa5f219da4a2943dff6f480bd0c64d68",
+  "sha256": "f507f56bf9b50eada0237ebe2208ef664f4ea7e1e341dca52231e41e615674b1",
+  "source": "cmn_hans_cn/0143"
+ },
+ {
+  "file": "dev03ar.pcm",
+  "frames": 144960,
+  "id": "dev03ar",
+  "lang": "ar",
+  "ref": "f243deb0c89165232768590a59db4b2241988693a99ece60f3c332104a99a78b",
+  "sha256": "baefa689f4df81b2f686598b1822d86e9d3674ba153ad0b9e98a23e621f76cc2",
+  "source": "ar_eg/0004"
+ },
+ {
+  "file": "dev03de.pcm",
+  "frames": 394560,
+  "id": "dev03de",
+  "lang": "de",
+  "ref": "df0a256b7aee4d7004aeb1af68b9783c2ca680ed670ba853f411888a8eecab99",
+  "sha256": "ba21ab7278f8986dc4b5b4da5118a8be12c5e81409db0aa23d919556addaf77a",
+  "source": "de_de/0028"
+ },
+ {
+  "file": "dev03el.pcm",
+  "frames": 186240,
+  "id": "dev03el",
+  "lang": "el",
+  "ref": "9f2480ab45279f5379745aa0baec8018b9f3ca8cc5d2c9af6f02f67ebd1dce14",
+  "sha256": "5c72d2701491a4b400ba979d30dc392e99343c5e1a2fe1489605dd7f5975af97",
+  "source": "el_gr/0161"
+ },
+ {
+  "file": "dev03en.pcm",
+  "frames": 222720,
+  "id": "dev03en",
+  "lang": "en",
+  "ref": "1c28db1c0c65cef1e958ca27aa5bb0187bd4f6f8adc468bdf2dfb6b7d6462cdf",
+  "sha256": "827dd40767a4acb3390e00d3168a46b0748e84fd5dcb8fdabfbae454631814c7",
+  "source": "en_us/0129"
+ },
+ {
+  "file": "dev03es.pcm",
+  "frames": 176640,
+  "id": "dev03es",
+  "lang": "es",
+  "ref": "c4ee8db63ada19c647557e949321b964e252e6b749c63350778acaf0c8c2104a",
+  "sha256": "6df43ee0c2f8523b4e6dfbca3fa809a997326844a96803a44816d54de19f58cc",
+  "source": "es_419/0068"
+ },
+ {
+  "file": "dev03fr.pcm",
+  "frames": 173760,
+  "id": "dev03fr",
+  "lang": "fr",
+  "ref": "e44c2398b250258d31b1d1a8ce98f5d31b25462339042fc7a98646816a36f036",
+  "sha256": "b3794975b1fecdd8a161bd35baf38b7a9f94c7bd640b3f27a2d8c78f115bba6e",
+  "source": "fr_fr/0015"
+ },
+ {
+  "file": "dev03it.pcm",
+  "frames": 424320,
+  "id": "dev03it",
+  "lang": "it",
+  "ref": "6576ff3c7076e9da32b2c9b426f3d9c81023d303326150515df2e192cc6d8060",
+  "sha256": "b9e480f9aeffc3734ce3d500648be23b9c016c7102b876e2a24221b7b7cd328f",
+  "source": "it_it/0043"
+ },
+ {
+  "file": "dev03ja.pcm",
+  "frames": 135360,
+  "id": "dev03ja",
+  "lang": "ja",
+  "ref": "7b3591f48938b023e47e4d17a6005d4757e8d7e7c812464f8e609be37e93b874",
+  "sha256": "a6d7811db91b1741e0b7ce6e664c6561cc147e6987ced5cdcbec8bc8d40eddfd",
+  "source": "ja_jp/0020"
+ },
+ {
+  "file": "dev03ko.pcm",
+  "frames": 227520,
+  "id": "dev03ko",
+  "lang": "ko",
+  "ref": "ed47d060a5c9a8065c7a1b074e895cbe96dcbc7d63d05453c0b78454ac44e6f0",
+  "sha256": "c93003bf9a7344c85486b61968be1dda87e9a7b6fbd50818f4ae9e3a5e8c85fe",
+  "source": "ko_kr/0124"
+ },
+ {
+  "file": "dev03nl.pcm",
+  "frames": 169920,
+  "id": "dev03nl",
+  "lang": "nl",
+  "ref": "16274743bb26a784ccf8dedf5dab2f9377832c5ad86284a816f386b06f795159",
+  "sha256": "c5bac9fc027853f2019cfbf1e6b369ae311e73a43d95eb22043dee064d50f497",
+  "source": "nl_nl/0162"
+ },
+ {
+  "file": "dev03pl.pcm",
+  "frames": 144000,
+  "id": "dev03pl",
+  "lang": "pl",
+  "ref": "ffba0e6f3edb25853c306c0c7e1fa3ed98ba2dfbcc0264eaf3302edb6b2c3b61",
+  "sha256": "6aca39794de481d0ee6cc88cbe0eee34df57aff26df07f780cd037f0d0947730",
+  "source": "pl_pl/0181"
+ },
+ {
+  "file": "dev03pt.pcm",
+  "frames": 264960,
+  "id": "dev03pt",
+  "lang": "pt",
+  "ref": "b88547d109b3b56013994b3ffb7c536ee77486ffcb394332c94d291a910b63ed",
+  "sha256": "926d37c9b41e2ae9a0c5244399ef702eab9ecb5189c03cc7d8e0b60ae20746d8",
+  "source": "pt_br/0066"
+ },
+ {
+  "file": "dev03vi.pcm",
+  "frames": 236160,
+  "id": "dev03vi",
+  "lang": "vi",
+  "ref": "f3503200bc72b8f156cc2056d9769252fdf85919bc1b250bcbadb03e3dc7363c",
+  "sha256": "f17f86c539133d12a6b132eb4ef6eddcd3f93d01c7a7271cfa37f358e69c90c6",
+  "source": "vi_vn/0029"
+ },
+ {
+  "file": "dev03zh.pcm",
+  "frames": 121920,
+  "id": "dev03zh",
+  "lang": "zh",
+  "ref": "72ce13d23c5e26d9da35189011a1e47d2b50268e5debf5482a4b9a90dec4d8b8",
+  "sha256": "7c1a830534ec9aefcf79ddf69c8677dcbb8a12f444a2b9d0423af157fade98c2",
+  "source": "cmn_hans_cn/0134"
+ }
+]

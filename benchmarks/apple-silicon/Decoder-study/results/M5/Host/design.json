@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "NLPX",
+   "task": "bench"
+  },
+  {
+   "order": "PNXL",
+   "task": "bench"
+  },
+  {
+   "order": "LXNP",
+   "task": "bench"
+  },
+  {
+   "order": "XPLN",
+   "task": "bench"
+  },
+  {
+   "order": "LXNP",
+   "task": "bench"
+  },
+  {
+   "order": "PNXL",
+   "task": "bench"
+  },
+  {
+   "order": "XPLN",
+   "task": "bench"
+  },
+  {
+   "order": "NLPX",
+   "task": "bench"
+  }
+ ],
+ "commitment": "44c39d997773fd0c7cef4c1c758841044736e7cd1e8bafb219f869423536ba1c",
+ "first": 0,
+ "name": "Host",
+ "platform": "M5",
+ "suite": "bench"
+}

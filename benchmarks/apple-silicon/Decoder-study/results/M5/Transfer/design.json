@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "STVQ",
+   "task": "corpus3"
+  },
+  {
+   "order": "QVTS",
+   "task": "corpus6"
+  },
+  {
+   "order": "VSQT",
+   "task": "corpus0"
+  },
+  {
+   "order": "TQSV",
+   "task": "corpus1"
+  },
+  {
+   "order": "VSQT",
+   "task": "corpus7"
+  },
+  {
+   "order": "STVQ",
+   "task": "corpus4"
+  },
+  {
+   "order": "QVTS",
+   "task": "corpus2"
+  },
+  {
+   "order": "TQSV",
+   "task": "corpus5"
+  }
+ ],
+ "commitment": "d90761ebea611b698cfe87b1e9eab27066d8be250a2e2f68465cfaf80b3b83c6",
+ "first": 0,
+ "name": "Transfer",
+ "platform": "M5",
+ "suite": "corpus#"
+}

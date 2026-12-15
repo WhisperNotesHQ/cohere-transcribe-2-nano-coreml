@@ -1,0 +1,16 @@
+clip,language,stage,word_index,mac_start_ms,mac_end_ms,phone_start_ms,phone_end_ms,max_delta_ms
+confirm02it,it,times,2,2360,2630,2360,2640,10
+confirm04it,it,times,33,25340,26080,25340,25950,130
+confirm06es,es,times,3,3820,4110,3820,4100,10
+confirm07pt,pt,times,1,1400,1840,1390,1840,10
+confirm08fr,fr,times,37,12940,13370,12930,13380,10
+confirm10it,it,ctc,2,3040,3360,3040,3280,80
+confirm10it,it,ctc,3,3360,3920,3280,3920,80
+confirm11es,es,times,9,5550,6000,5550,5990,10
+confirm11pt,pt,times,6,6500,6620,6470,6620,30
+confirm12de,de,times,21,10810,11640,10810,11650,10
+confirm12it,it,times,17,8610,8990,8600,8990,10
+confirm14de,de,times,4,5920,6110,5920,6100,10
+confirm14it,it,times,0,1610,1790,1610,1800,10
+confirm14vi,vi,ctc,25,14560,14720,14640,14720,80
+confirm15nl,nl,times,6,2860,3140,2870,3140,10

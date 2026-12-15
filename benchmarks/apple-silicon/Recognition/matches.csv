@@ -1,0 +1,7 @@
+arm,reference,recordings,raw_same,normalized_same,labels_same,labels_and_times_same,tied_edit_count
+A,V,224,224,224,224,224,224
+V,V,224,224,224,224,224,224
+B,V,224,217,221,186,7,222
+U,V,224,214,217,213,119,218
+F,V,224,217,221,185,135,222
+S,V,224,216,220,186,6,221

@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "WRTX",
+   "task": "packShort"
+  },
+  {
+   "order": "XTRW",
+   "task": "packShort"
+  },
+  {
+   "order": "TWXR",
+   "task": "packShort"
+  },
+  {
+   "order": "RXWT",
+   "task": "packShort"
+  },
+  {
+   "order": "RTWX",
+   "task": "packShort"
+  },
+  {
+   "order": "WRXT",
+   "task": "packShort"
+  },
+  {
+   "order": "XWTR",
+   "task": "packShort"
+  },
+  {
+   "order": "TXRW",
+   "task": "packShort"
+  }
+ ],
+ "commitment": "c725b8772bae0ba512d056e17bbec215d5f25e23c9d02be10f95bc498f26e171",
+ "first": 0,
+ "name": "Short",
+ "platform": "M5",
+ "suite": "packShort"
+}

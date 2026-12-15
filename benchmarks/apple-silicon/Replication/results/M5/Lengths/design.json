@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "SXWL",
+   "task": "bench"
+  },
+  {
+   "order": "WSLX",
+   "task": "bench"
+  },
+  {
+   "order": "LWXS",
+   "task": "bench"
+  },
+  {
+   "order": "XLSW",
+   "task": "bench"
+  },
+  {
+   "order": "LSXW",
+   "task": "bench"
+  },
+  {
+   "order": "SWLX",
+   "task": "bench"
+  },
+  {
+   "order": "WXSL",
+   "task": "bench"
+  },
+  {
+   "order": "XLWS",
+   "task": "bench"
+  }
+ ],
+ "commitment": "8fbb53a4fe96e66b179c9203e59f16bb303f8dd0e9c7c1b39e93cdc466af14c4",
+ "first": 0,
+ "name": "Lengths",
+ "platform": "M5",
+ "suite": "bench"
+}

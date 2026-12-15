@@ -1,0 +1,11 @@
+{
+ "decision": "3b09861e4cb8cff2d32b6af8dc13aa06dd2340610474cc4f4885cb71b5770872",
+ "map": {
+  "Q": "A",
+  "S": "T",
+  "T": "B",
+  "V": "b"
+ },
+ "raw": "ABTb",
+ "seed": "WN-15dec2026-P09-v1-M5"
+}

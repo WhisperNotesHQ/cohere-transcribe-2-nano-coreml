@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "XSOV",
+   "task": "bench"
+  },
+  {
+   "order": "VOSX",
+   "task": "bench"
+  },
+  {
+   "order": "OXVS",
+   "task": "bench"
+  },
+  {
+   "order": "SVXO",
+   "task": "bench"
+  },
+  {
+   "order": "OVXS",
+   "task": "bench"
+  },
+  {
+   "order": "SXVO",
+   "task": "bench"
+  },
+  {
+   "order": "XOSV",
+   "task": "bench"
+  },
+  {
+   "order": "VSOX",
+   "task": "bench"
+  }
+ ],
+ "commitment": "fccec1c747d4f40f3db3ed8a320f9321b647661eb90d0f2d489c97360ddece3f",
+ "first": 0,
+ "name": "Resident",
+ "platform": "A14",
+ "suite": "bench"
+}

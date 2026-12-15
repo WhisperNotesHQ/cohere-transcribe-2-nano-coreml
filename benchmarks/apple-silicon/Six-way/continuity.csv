@@ -1,0 +1,7 @@
+device,panel,prior_Single,distinct_inputs,repeat_rows,prior_inputs_with_multiple_outputs,text_new,word_labels_new,times_new,any_new
+M5,A,A,8,96,0,0,0,0,0
+M5,V,b,8,96,0,0,0,0,0
+M5,B,B,8,96,0,0,0,0,0
+A14,A,A,8,96,0,0,0,0,0
+A14,V,x,8,96,0,0,0,0,0
+A14,B,B,8,96,0,0,0,0,0

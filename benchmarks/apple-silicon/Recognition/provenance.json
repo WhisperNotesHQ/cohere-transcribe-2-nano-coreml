@@ -1,0 +1,31 @@
+{
+  "comparison": "0696649be2897b6b51a44639e4b832745f6f5a32b110150d4dc843c0928e1534",
+  "confirm": "5e103353b07e284987c1de9f49241e169dc3ea1d8921746a73a8766f3219ab33",
+  "driver": "89c3683740beb87584b1245cf0920cdee89bc6344475c87831338cdf988a565c",
+  "executable": "a8672291261ed7a6fddf61b7f602bcf48bb889ffeaa802d75a7df6d51f229204",
+  "input": "3b9fe2e476a377c0559a33a8636a52504a7dadb449d6eabfb1b6b59b575a74d9",
+  "ledger": "0917045d61202b33ca40164a4c95e0f84500c61030fe70d94da8c17428f673be",
+  "libs": {
+    "libPInference.a": "2be720170644961adf19109c6012b35553f0ce8266355dd946a378cc37d4054f",
+    "libPSymphonics.a": "c98c310d23c61745ac4b3afc2a2497e12be033a95fcb71be1c443dda37906974",
+    "libPVoice.a": "8cf5bc27878c0be2fced2c1511b7f4e3ac7dce3ff15d814d47a41d148f169388"
+  },
+  "local_controller": "dc2acd0e8f4ef861719a1eefe61fbf1551b90ba0ec40ddfdeca3f6140cf38fe5",
+  "models_and_audio": "ec805d070c77da0da1d330d3ab4a1ccb3e5c6265932d193936b245d98e9939c5",
+  "normalizer": "8fbf592f5afd3613bd73db58ee69a20d2fdf27b47dae5bbacc4e6066ea956c16",
+  "order": [
+    "AVBUFS",
+    "VBUFSA",
+    "BUFSAV",
+    "UFSAVB",
+    "FSAVBU",
+    "SAVBUF",
+    "AVBUFS",
+    "VBUFSA"
+  ],
+  "original_source": "ef899eb68026e11aeac58c15c72864c59a24eac5e0eb56cbe8038c567397856c",
+  "plan": "b795828ffb3ffedac6ce3b33a8eef9377d28d5d351e948ffd438d3a5c578a64c",
+  "reference_digest": "703286c772d65921daf221c2f73be64a54494cf0085922a82edf993f2b9e29ef",
+  "scoring": "3820c580f008408fa3df894407f81b83d91bfc4c1318685a9d972c5be8563781",
+  "script": "a673b4411d73664b56156fec7c57e14e619b8d92106af2183e7da19da50957c9"
+}

@@ -1,0 +1,10 @@
+{
+ "arms": "ABTb",
+ "files": {
+  "differences.csv": "c4db50bb94d929072b7cacda5a0c5c90ad3b5ef8989a49bcc9e9627e9452b058",
+  "paired-errors.csv": "a2f0407238fb169c957958a8b51e1491ec3740da53c42a59e5de07b33fe74f2a",
+  "rates.csv": "17ebdacd11f0934b95f6dcfd44631c8814edf1c47e9ec4a603a534ac25a33423",
+  "scores.csv": "0696649be2897b6b51a44639e4b832745f6f5a32b110150d4dc843c0928e1534"
+ },
+ "numpy": "2.2.6"
+}

@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "LX",
+   "task": "live2s7"
+  },
+  {
+   "order": "XL",
+   "task": "live2s6"
+  },
+  {
+   "order": "XL",
+   "task": "live2s0"
+  },
+  {
+   "order": "LX",
+   "task": "live2s1"
+  },
+  {
+   "order": "LX",
+   "task": "live2s5"
+  },
+  {
+   "order": "XL",
+   "task": "live2s3"
+  },
+  {
+   "order": "XL",
+   "task": "live2s2"
+  },
+  {
+   "order": "LX",
+   "task": "live2s4"
+  }
+ ],
+ "commitment": "2fd6395b3a9df4abbc920a6c09f9322119fedc85cfc4992ec2a060ea91b2fe96",
+ "first": 0,
+ "name": "Prefix2s",
+ "platform": "M5",
+ "suite": "live2s#"
+}

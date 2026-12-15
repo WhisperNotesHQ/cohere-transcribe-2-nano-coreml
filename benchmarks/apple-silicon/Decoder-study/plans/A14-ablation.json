@@ -1,0 +1,59 @@
+{
+ "after": [
+  "Single",
+  "Transfer",
+  "Scale",
+  "Long",
+  "Prefix1s",
+  "Prefix2s"
+ ],
+ "kind": "ablation",
+ "platform": "A14",
+ "runs": [
+  [
+   "Host",
+   "bench",
+   "aehk",
+   0
+  ],
+  [
+   "Lookups",
+   "bench",
+   "kwvf",
+   0
+  ],
+  [
+   "Lengths",
+   "bench",
+   "fmpy",
+   0
+  ],
+  [
+   "Buffers",
+   "bench",
+   "pstu",
+   0
+  ],
+  [
+   "Changes",
+   "bench",
+   "gpjn",
+   0
+  ],
+  [
+   "Resident",
+   "bench",
+   "pyxr",
+   0
+  ],
+  [
+   "Overlap",
+   "pack8",
+   "3452",
+   10
+  ]
+ ],
+ "seed": "WN-15dec2026-A10-v1-A14",
+ "slot": "confirmP",
+ "version": "W6"
+}

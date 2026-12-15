@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "SQMN",
+   "task": "bench"
+  },
+  {
+   "order": "QNSM",
+   "task": "bench"
+  },
+  {
+   "order": "NMQS",
+   "task": "bench"
+  },
+  {
+   "order": "MSNQ",
+   "task": "bench"
+  },
+  {
+   "order": "MSQN",
+   "task": "bench"
+  },
+  {
+   "order": "SNMQ",
+   "task": "bench"
+  },
+  {
+   "order": "QMNS",
+   "task": "bench"
+  },
+  {
+   "order": "NQSM",
+   "task": "bench"
+  }
+ ],
+ "commitment": "84b1e27d0a8136399402d7a5867bf038cf95b6f1e8ae057f60e896ebf4c4954c",
+ "first": 0,
+ "name": "Profiles",
+ "platform": "M5",
+ "suite": "bench"
+}

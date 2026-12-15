@@ -1,0 +1,22 @@
+Whisper Notes Nano experiments
+Copyright 2026 Whisper Notes
+Apache License 2.0. See LICENSE.
+
+The Swift sample from typealias is from revision
+1ed760071ce095bb9b489db193529571e70d1c67 at
+https://huggingface.co/typealias/cohere-transcribe-2.0-nano-CoreML
+See notices/NOTICE-typealias and notices/LICENSE-typealias.
+
+The typealias implementation builds on the SYMPHONICS sample code.
+https://huggingface.co/symphonics/cohere-transcribe-2.0-nano-CoreML
+Copyright 2026 Symphonics. See notices/NOTICE-SYMPHONICS and notices/LICENSE-SYMPHONICS.
+In particular the Swift CTC and boundary aligner is their implementation.
+
+The original model is by Cohere and Cohere Labs.
+https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano
+Whisper Notes conversion and example
+https://github.com/WhisperNotesHQ/cohere-transcribe-2-nano-coreml
+See notices/NOTICE-WN and notices/LICENSE-WN for conversion information.
+
+The follow-up includes graph definitions. Weights and audio are supplied separately. No affiliation or
+endorsement is implied. Dataset credits and revisions are in DATA.md.

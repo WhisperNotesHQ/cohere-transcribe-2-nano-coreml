@@ -1,0 +1,3 @@
+job,attempt,model,outcome,thermal,low_power,peak_MiB,full_rows,warm_rows,digest
+q06B,1,B,thermal_or_low_power,1,0,140.33008575439453,0,0,22dc0e1fa21ba6454245935071beed2111d804644f07aa89dc42d28648d99aae
+q06B,2,B,memory,0,0,153.50180053710938,2,0,e81cd74df523c605d076cde68901a544164c8cde1d0dc3d5cf7e415a9808d360

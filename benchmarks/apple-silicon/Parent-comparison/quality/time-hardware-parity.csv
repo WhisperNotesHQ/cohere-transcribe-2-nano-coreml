@@ -1,0 +1,4 @@
+device,group,reference,arm,clips,same_text,same_ids,same_label_list,same_word_times,same_within_us,matched_list_words,changed_words,shifted_over_10ms,shifted_over_50ms,shifted_over_100ms,changed_ctc,ctc_over_100ms,max_ms,confidence_delta_max
+A14/M5,time,A,A,399,398,398,398,394,394,2610,4,2,1,0,4,0,90.0,
+A14/M5,time,G,G,399,398,398,398,392,392,2611,7,0,0,0,8,0,10.0,0.007034719
+A14/M5,time,T,T,399,398,398,398,394,394,2611,4,0,0,0,4,0,10.0,0.007034719

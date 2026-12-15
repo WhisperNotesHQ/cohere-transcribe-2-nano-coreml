@@ -1,0 +1,4 @@
+device,group,reference,arm,clips,same_text,same_ids,same_label_list,same_word_times,same_within_us,matched_list_words,changed_words,shifted_over_10ms,shifted_over_50ms,shifted_over_100ms,changed_ctc,ctc_over_100ms,max_ms,confidence_delta_max
+A14/M5,text,A,A,1132,1124,1123,1124,1073,1073,27818,65,22,11,3,17,0,160.0,
+A14/M5,text,G,G,1132,1122,1122,1123,1080,1080,28235,62,28,23,7,73,5,1430.0,0.021630526
+A14/M5,text,T,T,1132,1122,1122,1123,1083,1083,28235,62,29,24,8,40,9,320.0,0.021630526

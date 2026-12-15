@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "TNVR",
+   "task": "bench"
+  },
+  {
+   "order": "RVNT",
+   "task": "bench"
+  },
+  {
+   "order": "VTRN",
+   "task": "bench"
+  },
+  {
+   "order": "NRTV",
+   "task": "bench"
+  },
+  {
+   "order": "TVRN",
+   "task": "bench"
+  },
+  {
+   "order": "RTNV",
+   "task": "bench"
+  },
+  {
+   "order": "VNTR",
+   "task": "bench"
+  },
+  {
+   "order": "NRVT",
+   "task": "bench"
+  }
+ ],
+ "commitment": "4cefcfc6188352c2b54745f65ec439da0dcfd1e62ca1350232803831d4d1c01b",
+ "first": 0,
+ "name": "CandidatesB",
+ "platform": "M5",
+ "suite": "bench"
+}

@@ -1,0 +1,5 @@
+# Mobile amendment to the 33-window diagnostic · 2026-12-15 KST
+
+After the Mac runs, before launching any 33-window real-phone run. The original typealias INT8 host (B) stopped in separate quality and pressure tests. In a separate diagnostic run the OS reported memory pressure. Dense G also stopped in an extended mobile probe, reason unknown. Both conditions depend on the device environment. This is a precaution, not a finding about stability of a third-party app. We retained all their original 8-clip phone trials.
+
+Do not give B or G a continuous long score on this phone. Retain the public WN path (A) and the sparse combined version (T). Alternate AT, TA, TA, AT, TA, AT, AT, TA. This leaves four blocks for each position. As in the original design only complete blocks with both arms count. Record exceptions and abort for memory warnings. The fixed 90 s cooldown before every launch remains in effect. Use 8 blocks and the same program, signed assets and 33 windows. The original 4-arm Mac study is unchanged. Neither the iPhone result nor the absence of a phone result for the other paths is evidence about platforms in general.

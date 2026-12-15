@@ -1,0 +1,67 @@
+{
+ "after": [
+  "Single",
+  "Transfer",
+  "Short",
+  "Long",
+  "Capacity",
+  "Scale",
+  "Prefix1s",
+  "Prefix2s"
+ ],
+ "kind": "ablation",
+ "platform": "M5",
+ "runs": [
+  [
+   "Host",
+   "bench",
+   "aehk",
+   0
+  ],
+  [
+   "Lookups",
+   "bench",
+   "kwvf",
+   0
+  ],
+  [
+   "Lengths",
+   "bench",
+   "fmpy",
+   0
+  ],
+  [
+   "Buffers",
+   "bench",
+   "pstu",
+   0
+  ],
+  [
+   "Changes",
+   "bench",
+   "gpjn",
+   0
+  ],
+  [
+   "Start",
+   "bench",
+   "pyrb",
+   0
+  ],
+  [
+   "Overlap",
+   "packLong",
+   "3452",
+   0
+  ],
+  [
+   "Lanes",
+   "packLong",
+   "17",
+   0
+  ]
+ ],
+ "seed": "WN-15dec2026-A10-v1-M5",
+ "slot": "confirmM",
+ "version": "W6"
+}

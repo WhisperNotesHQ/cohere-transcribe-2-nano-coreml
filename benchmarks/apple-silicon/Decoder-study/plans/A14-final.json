@@ -1,0 +1,45 @@
+{
+ "kind": "final",
+ "platform": "A14",
+ "runs": [
+  [
+   "Single",
+   "bench",
+   "ABTx",
+   0
+  ],
+  [
+   "Transfer",
+   "corpus#",
+   "Ax",
+   20
+  ],
+  [
+   "Scale",
+   "packSet#",
+   "A1",
+   20
+  ],
+  [
+   "Long",
+   "packLong",
+   "ATx1",
+   90
+  ],
+  [
+   "Prefix1s",
+   "live1s#",
+   "Ap",
+   25
+  ],
+  [
+   "Prefix2s",
+   "live2s#",
+   "Ap",
+   30
+  ]
+ ],
+ "seed": "WN-15dec2026-P09-v1-A14",
+ "slot": "confirmP",
+ "version": "W6"
+}

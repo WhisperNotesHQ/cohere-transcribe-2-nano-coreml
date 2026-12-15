@@ -1,0 +1,9 @@
+# How the prefix experiments are identified
+
+Two workload names were changed for publication. **Prefix1s** adds one second of audio at each update, up to six seconds. **Prefix2s** adds two seconds at a time, up to fourteen seconds. The tasks are named `live1s` and `live2s` with a fold number when applicable. Both measure the compute time for updating partial text. They exclude microphone capture, the wait for new audio, word timing and display.
+
+The recording selection, trial order, blinded assignments, exclusions, measured values and output comparisons are unchanged. The original names were inputs to the random seed derivation. For the eight affected schedules, `Decoder-study/compare6/paired_plan.py` maps the hash of the public input tuple to the recorded seed used by the random generator. This preserves all eight blocks in each schedule, including their order and folds. A different tuple uses the usual hash.
+
+[Publication hashes](publication-hashes.csv) lists the digest before and after this editorial pass for each changed or moved file, using only public paths. The earlier digest refers to the corresponding file in the prepared research kit. The published plans, source lists, study references and checksums describe the public copy. These digests support file verification and are not independent evidence of when a plan was created. Historical executable and raw receipt digests still identify the recorded runs. The source manifest identifier in the unchanged runtime archive corresponds to the earlier digest for `Decoder-study/source.sha256`.
+
+The sensitivity table follows the alphabetical order of the public workload names. The captions and comparison bridge comments were also edited. Model parameters, graph binaries, the runtime archive and the Swift example are unchanged. See [the workload report](WORKLOADS.md) for details.

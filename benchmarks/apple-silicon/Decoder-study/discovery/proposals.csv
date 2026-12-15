@@ -1,0 +1,5 @@
+fill,width,same_token_ids,clips,token_diffs,old_decode_s,reference_total_s,decode_s,full_s,ms_per_call,tokens_per_call,saved_pct
+blank,4,56,56,0,9.131,12.698,8.434,12.0,3.128,1.06,5.49
+space,4,56,56,0,9.131,12.698,8.347,11.914,3.074,1.05,6.17
+repeat,4,56,56,0,9.131,12.698,8.607,12.173,3.148,1.04,4.13
+ngram,4,56,56,0,9.131,12.698,8.418,11.985,3.108,1.05,5.61

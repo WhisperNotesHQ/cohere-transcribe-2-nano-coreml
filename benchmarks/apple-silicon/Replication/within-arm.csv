@@ -1,0 +1,393 @@
+device,first,second,reference,candidate,question,arm,field,distinct_inputs,different_input_sets
+M5,Single,Profiles,A,b,Repeat speech,A,text,8,0
+M5,Single,Profiles,A,b,Repeat speech,A,times,8,0
+M5,Single,Profiles,A,b,Repeat speech,A,labels,8,0
+M5,Single,Profiles,A,b,Repeat speech,A,tokens,8,0
+M5,Single,Profiles,A,b,Repeat speech,b,text,8,0
+M5,Single,Profiles,A,b,Repeat speech,b,times,8,0
+M5,Single,Profiles,A,b,Repeat speech,b,labels,8,0
+M5,Single,Profiles,A,b,Repeat speech,b,tokens,8,0
+M5,Transfer,Transfer,A,b,New recordings,A,text,224,0
+M5,Transfer,Transfer,A,b,New recordings,A,times,224,0
+M5,Transfer,Transfer,A,b,New recordings,A,labels,224,0
+M5,Transfer,Transfer,A,b,New recordings,A,tokens,224,0
+M5,Transfer,Transfer,A,b,New recordings,b,text,224,0
+M5,Transfer,Transfer,A,b,New recordings,b,times,224,0
+M5,Transfer,Transfer,A,b,New recordings,b,labels,224,0
+M5,Transfer,Transfer,A,b,New recordings,b,tokens,224,0
+M5,Prefix1s,Prefix1s,A,p,Short prefixes,A,text,1340,0
+M5,Prefix1s,Prefix1s,A,p,Short prefixes,A,times,1340,0
+M5,Prefix1s,Prefix1s,A,p,Short prefixes,A,labels,1340,0
+M5,Prefix1s,Prefix1s,A,p,Short prefixes,A,tokens,1340,0
+M5,Prefix1s,Prefix1s,A,p,Short prefixes,p,text,1340,0
+M5,Prefix1s,Prefix1s,A,p,Short prefixes,p,times,1340,0
+M5,Prefix1s,Prefix1s,A,p,Short prefixes,p,labels,1340,0
+M5,Prefix1s,Prefix1s,A,p,Short prefixes,p,tokens,1340,0
+M5,Prefix2s,Prefix2s,A,p,Longer prefixes,A,text,1229,0
+M5,Prefix2s,Prefix2s,A,p,Longer prefixes,A,times,1229,0
+M5,Prefix2s,Prefix2s,A,p,Longer prefixes,A,labels,1229,0
+M5,Prefix2s,Prefix2s,A,p,Longer prefixes,A,tokens,1229,0
+M5,Prefix2s,Prefix2s,A,p,Longer prefixes,p,text,1229,0
+M5,Prefix2s,Prefix2s,A,p,Longer prefixes,p,times,1229,0
+M5,Prefix2s,Prefix2s,A,p,Longer prefixes,p,labels,1229,0
+M5,Prefix2s,Prefix2s,A,p,Longer prefixes,p,tokens,1229,0
+M5,Long,Capacity,A,2,"Long file, six lanes",A,text,33,0
+M5,Long,Capacity,A,2,"Long file, six lanes",A,times,33,0
+M5,Long,Capacity,A,2,"Long file, six lanes",A,labels,33,0
+M5,Long,Capacity,A,2,"Long file, six lanes",A,tokens,33,0
+M5,Long,Capacity,A,2,"Long file, six lanes",2,text,33,0
+M5,Long,Capacity,A,2,"Long file, six lanes",2,times,33,0
+M5,Long,Capacity,A,2,"Long file, six lanes",2,labels,33,0
+M5,Long,Capacity,A,2,"Long file, six lanes",2,tokens,33,0
+M5,Capacity,Capacity,A,1,"Long file, two lanes",A,text,33,0
+M5,Capacity,Capacity,A,1,"Long file, two lanes",A,times,33,0
+M5,Capacity,Capacity,A,1,"Long file, two lanes",A,labels,33,0
+M5,Capacity,Capacity,A,1,"Long file, two lanes",A,tokens,33,0
+M5,Capacity,Capacity,A,1,"Long file, two lanes",1,text,33,0
+M5,Capacity,Capacity,A,1,"Long file, two lanes",1,times,33,0
+M5,Capacity,Capacity,A,1,"Long file, two lanes",1,labels,33,0
+M5,Capacity,Capacity,A,1,"Long file, two lanes",1,tokens,33,0
+M5,Host,Host,a,k,Extra encoder handles and revised Swift loop,a,text,8,0
+M5,Host,Host,a,k,Extra encoder handles and revised Swift loop,a,times,8,0
+M5,Host,Host,a,k,Extra encoder handles and revised Swift loop,a,labels,8,0
+M5,Host,Host,a,k,Extra encoder handles and revised Swift loop,a,tokens,8,0
+M5,Host,Host,a,k,Extra encoder handles and revised Swift loop,k,text,8,0
+M5,Host,Host,a,k,Extra encoder handles and revised Swift loop,k,times,8,0
+M5,Host,Host,a,k,Extra encoder handles and revised Swift loop,k,labels,8,0
+M5,Host,Host,a,k,Extra encoder handles and revised Swift loop,k,tokens,8,0
+M5,Lookups,Lookups,k,w,Token lookup alone in Swift,k,text,8,0
+M5,Lookups,Lookups,k,w,Token lookup alone in Swift,k,times,8,0
+M5,Lookups,Lookups,k,w,Token lookup alone in Swift,k,labels,8,0
+M5,Lookups,Lookups,k,w,Token lookup alone in Swift,k,tokens,8,0
+M5,Lookups,Lookups,k,w,Token lookup alone in Swift,w,text,8,0
+M5,Lookups,Lookups,k,w,Token lookup alone in Swift,w,times,8,0
+M5,Lookups,Lookups,k,w,Token lookup alone in Swift,w,labels,8,0
+M5,Lookups,Lookups,k,w,Token lookup alone in Swift,w,tokens,8,0
+M5,Lookups,Lookups,k,v,Position lookup alone in Swift,k,text,8,0
+M5,Lookups,Lookups,k,v,Position lookup alone in Swift,k,times,8,0
+M5,Lookups,Lookups,k,v,Position lookup alone in Swift,k,labels,8,0
+M5,Lookups,Lookups,k,v,Position lookup alone in Swift,k,tokens,8,0
+M5,Lookups,Lookups,k,v,Position lookup alone in Swift,v,text,8,0
+M5,Lookups,Lookups,k,v,Position lookup alone in Swift,v,times,8,0
+M5,Lookups,Lookups,k,v,Position lookup alone in Swift,v,labels,8,0
+M5,Lookups,Lookups,k,v,Position lookup alone in Swift,v,tokens,8,0
+M5,Lookups,Lookups,k,f,Both lookups in Swift,k,text,8,0
+M5,Lookups,Lookups,k,f,Both lookups in Swift,k,times,8,0
+M5,Lookups,Lookups,k,f,Both lookups in Swift,k,labels,8,0
+M5,Lookups,Lookups,k,f,Both lookups in Swift,k,tokens,8,0
+M5,Lookups,Lookups,k,f,Both lookups in Swift,f,text,8,0
+M5,Lookups,Lookups,k,f,Both lookups in Swift,f,times,8,0
+M5,Lookups,Lookups,k,f,Both lookups in Swift,f,labels,8,0
+M5,Lookups,Lookups,k,f,Both lookups in Swift,f,tokens,8,0
+M5,Lengths,Lengths,f,m,Shorter audio context,f,text,8,0
+M5,Lengths,Lengths,f,m,Shorter audio context,f,times,8,0
+M5,Lengths,Lengths,f,m,Shorter audio context,f,labels,8,0
+M5,Lengths,Lengths,f,m,Shorter audio context,f,tokens,8,0
+M5,Lengths,Lengths,f,m,Shorter audio context,m,text,8,0
+M5,Lengths,Lengths,f,m,Shorter audio context,m,times,8,0
+M5,Lengths,Lengths,f,m,Shorter audio context,m,labels,8,0
+M5,Lengths,Lengths,f,m,Shorter audio context,m,tokens,8,0
+M5,Lengths,Lengths,m,p,Also shorten token context,m,text,8,0
+M5,Lengths,Lengths,m,p,Also shorten token context,m,times,8,0
+M5,Lengths,Lengths,m,p,Also shorten token context,m,labels,8,0
+M5,Lengths,Lengths,m,p,Also shorten token context,m,tokens,8,0
+M5,Lengths,Lengths,m,p,Also shorten token context,p,text,8,0
+M5,Lengths,Lengths,m,p,Also shorten token context,p,times,8,0
+M5,Lengths,Lengths,m,p,Also shorten token context,p,labels,8,0
+M5,Lengths,Lengths,m,p,Also shorten token context,p,tokens,8,0
+M5,Lengths,Lengths,p,y,Load short function first,p,text,8,0
+M5,Lengths,Lengths,p,y,Load short function first,p,times,8,0
+M5,Lengths,Lengths,p,y,Load short function first,p,labels,8,0
+M5,Lengths,Lengths,p,y,Load short function first,p,tokens,8,0
+M5,Lengths,Lengths,p,y,Load short function first,y,text,8,0
+M5,Lengths,Lengths,p,y,Load short function first,y,times,8,0
+M5,Lengths,Lengths,p,y,Load short function first,y,labels,8,0
+M5,Lengths,Lengths,p,y,Load short function first,y,tokens,8,0
+M5,Lengths,Lengths,f,y,Shorter contexts and short function first,f,text,8,0
+M5,Lengths,Lengths,f,y,Shorter contexts and short function first,f,times,8,0
+M5,Lengths,Lengths,f,y,Shorter contexts and short function first,f,labels,8,0
+M5,Lengths,Lengths,f,y,Shorter contexts and short function first,f,tokens,8,0
+M5,Lengths,Lengths,f,y,Shorter contexts and short function first,y,text,8,0
+M5,Lengths,Lengths,f,y,Shorter contexts and short function first,y,times,8,0
+M5,Lengths,Lengths,f,y,Shorter contexts and short function first,y,labels,8,0
+M5,Lengths,Lengths,f,y,Shorter contexts and short function first,y,tokens,8,0
+M5,Buffers,Buffers,s,p,Bulk cache copy,s,text,8,0
+M5,Buffers,Buffers,s,p,Bulk cache copy,s,times,8,0
+M5,Buffers,Buffers,s,p,Bulk cache copy,s,labels,8,0
+M5,Buffers,Buffers,s,p,Bulk cache copy,s,tokens,8,0
+M5,Buffers,Buffers,s,p,Bulk cache copy,p,text,8,0
+M5,Buffers,Buffers,s,p,Bulk cache copy,p,times,8,0
+M5,Buffers,Buffers,s,p,Bulk cache copy,p,labels,8,0
+M5,Buffers,Buffers,s,p,Bulk cache copy,p,tokens,8,0
+M5,Buffers,Buffers,t,p,Feature reuse,t,text,8,0
+M5,Buffers,Buffers,t,p,Feature reuse,t,times,8,0
+M5,Buffers,Buffers,t,p,Feature reuse,t,labels,8,0
+M5,Buffers,Buffers,t,p,Feature reuse,t,tokens,8,0
+M5,Buffers,Buffers,t,p,Feature reuse,p,text,8,0
+M5,Buffers,Buffers,t,p,Feature reuse,p,times,8,0
+M5,Buffers,Buffers,t,p,Feature reuse,p,labels,8,0
+M5,Buffers,Buffers,t,p,Feature reuse,p,tokens,8,0
+M5,Buffers,Buffers,u,p,Accelerated maximum search,u,text,8,0
+M5,Buffers,Buffers,u,p,Accelerated maximum search,u,times,8,0
+M5,Buffers,Buffers,u,p,Accelerated maximum search,u,labels,8,0
+M5,Buffers,Buffers,u,p,Accelerated maximum search,u,tokens,8,0
+M5,Buffers,Buffers,u,p,Accelerated maximum search,p,text,8,0
+M5,Buffers,Buffers,u,p,Accelerated maximum search,p,times,8,0
+M5,Buffers,Buffers,u,p,Accelerated maximum search,p,labels,8,0
+M5,Buffers,Buffers,u,p,Accelerated maximum search,p,tokens,8,0
+M5,Changes,Changes,g,p,Three loop changes together,g,text,8,0
+M5,Changes,Changes,g,p,Three loop changes together,g,times,8,0
+M5,Changes,Changes,g,p,Three loop changes together,g,labels,8,0
+M5,Changes,Changes,g,p,Three loop changes together,g,tokens,8,0
+M5,Changes,Changes,g,p,Three loop changes together,p,text,8,0
+M5,Changes,Changes,g,p,Three loop changes together,p,times,8,0
+M5,Changes,Changes,g,p,Three loop changes together,p,labels,8,0
+M5,Changes,Changes,g,p,Three loop changes together,p,tokens,8,0
+M5,Changes,Changes,j,n,One to two encoder handles,j,text,8,0
+M5,Changes,Changes,j,n,One to two encoder handles,j,times,8,0
+M5,Changes,Changes,j,n,One to two encoder handles,j,labels,8,0
+M5,Changes,Changes,j,n,One to two encoder handles,j,tokens,8,0
+M5,Changes,Changes,j,n,One to two encoder handles,n,text,8,0
+M5,Changes,Changes,j,n,One to two encoder handles,n,times,8,0
+M5,Changes,Changes,j,n,One to two encoder handles,n,labels,8,0
+M5,Changes,Changes,j,n,One to two encoder handles,n,tokens,8,0
+M5,Changes,Changes,j,p,One to three encoder handles,j,text,8,0
+M5,Changes,Changes,j,p,One to three encoder handles,j,times,8,0
+M5,Changes,Changes,j,p,One to three encoder handles,j,labels,8,0
+M5,Changes,Changes,j,p,One to three encoder handles,j,tokens,8,0
+M5,Changes,Changes,j,p,One to three encoder handles,p,text,8,0
+M5,Changes,Changes,j,p,One to three encoder handles,p,times,8,0
+M5,Changes,Changes,j,p,One to three encoder handles,p,labels,8,0
+M5,Changes,Changes,j,p,One to three encoder handles,p,tokens,8,0
+M5,Start,Start,p,r,Resident projections including padding change,p,text,8,0
+M5,Start,Start,p,r,Resident projections including padding change,p,times,8,0
+M5,Start,Start,p,r,Resident projections including padding change,p,labels,8,0
+M5,Start,Start,p,r,Resident projections including padding change,p,tokens,8,0
+M5,Start,Start,p,r,Resident projections including padding change,r,text,8,0
+M5,Start,Start,p,r,Resident projections including padding change,r,times,8,0
+M5,Start,Start,p,r,Resident projections including padding change,r,labels,8,0
+M5,Start,Start,p,r,Resident projections including padding change,r,tokens,8,0
+M5,Start,Start,p,b,Resident projections and starting function,p,text,8,0
+M5,Start,Start,p,b,Resident projections and starting function,p,times,8,0
+M5,Start,Start,p,b,Resident projections and starting function,p,labels,8,0
+M5,Start,Start,p,b,Resident projections and starting function,p,tokens,8,0
+M5,Start,Start,p,b,Resident projections and starting function,b,text,8,0
+M5,Start,Start,p,b,Resident projections and starting function,b,times,8,0
+M5,Start,Start,p,b,Resident projections and starting function,b,labels,8,0
+M5,Start,Start,p,b,Resident projections and starting function,b,tokens,8,0
+M5,Overlap,Overlap,3,4,Prepare the next window ahead,3,text,33,0
+M5,Overlap,Overlap,3,4,Prepare the next window ahead,3,times,33,0
+M5,Overlap,Overlap,3,4,Prepare the next window ahead,3,labels,33,0
+M5,Overlap,Overlap,3,4,Prepare the next window ahead,3,tokens,33,0
+M5,Overlap,Overlap,3,4,Prepare the next window ahead,4,text,33,0
+M5,Overlap,Overlap,3,4,Prepare the next window ahead,4,times,33,0
+M5,Overlap,Overlap,3,4,Prepare the next window ahead,4,labels,33,0
+M5,Overlap,Overlap,3,4,Prepare the next window ahead,4,tokens,33,0
+M5,Overlap,Overlap,3,5,Complete alignment separately,3,text,33,0
+M5,Overlap,Overlap,3,5,Complete alignment separately,3,times,33,0
+M5,Overlap,Overlap,3,5,Complete alignment separately,3,labels,33,0
+M5,Overlap,Overlap,3,5,Complete alignment separately,3,tokens,33,0
+M5,Overlap,Overlap,3,5,Complete alignment separately,5,text,33,0
+M5,Overlap,Overlap,3,5,Complete alignment separately,5,times,33,0
+M5,Overlap,Overlap,3,5,Complete alignment separately,5,labels,33,0
+M5,Overlap,Overlap,3,5,Complete alignment separately,5,tokens,33,0
+M5,Overlap,Overlap,3,2,Both scheduling changes together,3,text,33,0
+M5,Overlap,Overlap,3,2,Both scheduling changes together,3,times,33,0
+M5,Overlap,Overlap,3,2,Both scheduling changes together,3,labels,33,0
+M5,Overlap,Overlap,3,2,Both scheduling changes together,3,tokens,33,0
+M5,Overlap,Overlap,3,2,Both scheduling changes together,2,text,33,0
+M5,Overlap,Overlap,3,2,Both scheduling changes together,2,times,33,0
+M5,Overlap,Overlap,3,2,Both scheduling changes together,2,labels,33,0
+M5,Overlap,Overlap,3,2,Both scheduling changes together,2,tokens,33,0
+A14,Single,Profiles,A,x,Repeat speech,A,text,8,0
+A14,Single,Profiles,A,x,Repeat speech,A,times,8,0
+A14,Single,Profiles,A,x,Repeat speech,A,labels,8,0
+A14,Single,Profiles,A,x,Repeat speech,A,tokens,8,0
+A14,Single,Profiles,A,x,Repeat speech,x,text,8,0
+A14,Single,Profiles,A,x,Repeat speech,x,times,8,0
+A14,Single,Profiles,A,x,Repeat speech,x,labels,8,0
+A14,Single,Profiles,A,x,Repeat speech,x,tokens,8,0
+A14,Transfer,Transfer,A,x,New recordings,A,text,224,0
+A14,Transfer,Transfer,A,x,New recordings,A,times,224,0
+A14,Transfer,Transfer,A,x,New recordings,A,labels,224,0
+A14,Transfer,Transfer,A,x,New recordings,A,tokens,224,0
+A14,Transfer,Transfer,A,x,New recordings,x,text,224,0
+A14,Transfer,Transfer,A,x,New recordings,x,times,224,0
+A14,Transfer,Transfer,A,x,New recordings,x,labels,224,0
+A14,Transfer,Transfer,A,x,New recordings,x,tokens,224,0
+A14,Prefix1s,Prefix1s,A,p,Short prefixes,A,text,1340,0
+A14,Prefix1s,Prefix1s,A,p,Short prefixes,A,times,1340,0
+A14,Prefix1s,Prefix1s,A,p,Short prefixes,A,labels,1340,0
+A14,Prefix1s,Prefix1s,A,p,Short prefixes,A,tokens,1340,0
+A14,Prefix1s,Prefix1s,A,p,Short prefixes,p,text,1340,0
+A14,Prefix1s,Prefix1s,A,p,Short prefixes,p,times,1340,0
+A14,Prefix1s,Prefix1s,A,p,Short prefixes,p,labels,1340,0
+A14,Prefix1s,Prefix1s,A,p,Short prefixes,p,tokens,1340,0
+A14,Prefix2s,Prefix2s,A,p,Longer prefixes,A,text,1229,0
+A14,Prefix2s,Prefix2s,A,p,Longer prefixes,A,times,1229,0
+A14,Prefix2s,Prefix2s,A,p,Longer prefixes,A,labels,1229,0
+A14,Prefix2s,Prefix2s,A,p,Longer prefixes,A,tokens,1229,0
+A14,Prefix2s,Prefix2s,A,p,Longer prefixes,p,text,1229,0
+A14,Prefix2s,Prefix2s,A,p,Longer prefixes,p,times,1229,0
+A14,Prefix2s,Prefix2s,A,p,Longer prefixes,p,labels,1229,0
+A14,Prefix2s,Prefix2s,A,p,Longer prefixes,p,tokens,1229,0
+A14,Long,Long,A,1,"Long file, two lanes",A,text,33,0
+A14,Long,Long,A,1,"Long file, two lanes",A,times,33,0
+A14,Long,Long,A,1,"Long file, two lanes",A,labels,33,0
+A14,Long,Long,A,1,"Long file, two lanes",A,tokens,33,0
+A14,Long,Long,A,1,"Long file, two lanes",1,text,33,0
+A14,Long,Long,A,1,"Long file, two lanes",1,times,33,0
+A14,Long,Long,A,1,"Long file, two lanes",1,labels,33,0
+A14,Long,Long,A,1,"Long file, two lanes",1,tokens,33,0
+A14,Host,Host,a,k,Extra encoder handles and revised Swift loop,a,text,8,0
+A14,Host,Host,a,k,Extra encoder handles and revised Swift loop,a,times,8,0
+A14,Host,Host,a,k,Extra encoder handles and revised Swift loop,a,labels,8,0
+A14,Host,Host,a,k,Extra encoder handles and revised Swift loop,a,tokens,8,0
+A14,Host,Host,a,k,Extra encoder handles and revised Swift loop,k,text,8,0
+A14,Host,Host,a,k,Extra encoder handles and revised Swift loop,k,times,8,0
+A14,Host,Host,a,k,Extra encoder handles and revised Swift loop,k,labels,8,0
+A14,Host,Host,a,k,Extra encoder handles and revised Swift loop,k,tokens,8,0
+A14,Lookups,Lookups,k,w,Token lookup alone in Swift,k,text,8,0
+A14,Lookups,Lookups,k,w,Token lookup alone in Swift,k,times,8,0
+A14,Lookups,Lookups,k,w,Token lookup alone in Swift,k,labels,8,0
+A14,Lookups,Lookups,k,w,Token lookup alone in Swift,k,tokens,8,0
+A14,Lookups,Lookups,k,w,Token lookup alone in Swift,w,text,8,0
+A14,Lookups,Lookups,k,w,Token lookup alone in Swift,w,times,8,0
+A14,Lookups,Lookups,k,w,Token lookup alone in Swift,w,labels,8,0
+A14,Lookups,Lookups,k,w,Token lookup alone in Swift,w,tokens,8,0
+A14,Lookups,Lookups,k,v,Position lookup alone in Swift,k,text,8,0
+A14,Lookups,Lookups,k,v,Position lookup alone in Swift,k,times,8,0
+A14,Lookups,Lookups,k,v,Position lookup alone in Swift,k,labels,8,0
+A14,Lookups,Lookups,k,v,Position lookup alone in Swift,k,tokens,8,0
+A14,Lookups,Lookups,k,v,Position lookup alone in Swift,v,text,8,0
+A14,Lookups,Lookups,k,v,Position lookup alone in Swift,v,times,8,0
+A14,Lookups,Lookups,k,v,Position lookup alone in Swift,v,labels,8,0
+A14,Lookups,Lookups,k,v,Position lookup alone in Swift,v,tokens,8,0
+A14,Lookups,Lookups,k,f,Both lookups in Swift,k,text,8,0
+A14,Lookups,Lookups,k,f,Both lookups in Swift,k,times,8,0
+A14,Lookups,Lookups,k,f,Both lookups in Swift,k,labels,8,0
+A14,Lookups,Lookups,k,f,Both lookups in Swift,k,tokens,8,0
+A14,Lookups,Lookups,k,f,Both lookups in Swift,f,text,8,0
+A14,Lookups,Lookups,k,f,Both lookups in Swift,f,times,8,0
+A14,Lookups,Lookups,k,f,Both lookups in Swift,f,labels,8,0
+A14,Lookups,Lookups,k,f,Both lookups in Swift,f,tokens,8,0
+A14,Lengths,Lengths,f,m,Shorter audio context,f,text,8,0
+A14,Lengths,Lengths,f,m,Shorter audio context,f,times,8,0
+A14,Lengths,Lengths,f,m,Shorter audio context,f,labels,8,0
+A14,Lengths,Lengths,f,m,Shorter audio context,f,tokens,8,0
+A14,Lengths,Lengths,f,m,Shorter audio context,m,text,8,0
+A14,Lengths,Lengths,f,m,Shorter audio context,m,times,8,0
+A14,Lengths,Lengths,f,m,Shorter audio context,m,labels,8,0
+A14,Lengths,Lengths,f,m,Shorter audio context,m,tokens,8,0
+A14,Lengths,Lengths,m,p,Also shorten token context,m,text,8,0
+A14,Lengths,Lengths,m,p,Also shorten token context,m,times,8,0
+A14,Lengths,Lengths,m,p,Also shorten token context,m,labels,8,0
+A14,Lengths,Lengths,m,p,Also shorten token context,m,tokens,8,0
+A14,Lengths,Lengths,m,p,Also shorten token context,p,text,8,0
+A14,Lengths,Lengths,m,p,Also shorten token context,p,times,8,0
+A14,Lengths,Lengths,m,p,Also shorten token context,p,labels,8,0
+A14,Lengths,Lengths,m,p,Also shorten token context,p,tokens,8,0
+A14,Lengths,Lengths,p,y,Load short function first,p,text,8,0
+A14,Lengths,Lengths,p,y,Load short function first,p,times,8,0
+A14,Lengths,Lengths,p,y,Load short function first,p,labels,8,0
+A14,Lengths,Lengths,p,y,Load short function first,p,tokens,8,0
+A14,Lengths,Lengths,p,y,Load short function first,y,text,8,0
+A14,Lengths,Lengths,p,y,Load short function first,y,times,8,0
+A14,Lengths,Lengths,p,y,Load short function first,y,labels,8,0
+A14,Lengths,Lengths,p,y,Load short function first,y,tokens,8,0
+A14,Lengths,Lengths,f,y,Shorter contexts and short function first,f,text,8,0
+A14,Lengths,Lengths,f,y,Shorter contexts and short function first,f,times,8,0
+A14,Lengths,Lengths,f,y,Shorter contexts and short function first,f,labels,8,0
+A14,Lengths,Lengths,f,y,Shorter contexts and short function first,f,tokens,8,0
+A14,Lengths,Lengths,f,y,Shorter contexts and short function first,y,text,8,0
+A14,Lengths,Lengths,f,y,Shorter contexts and short function first,y,times,8,0
+A14,Lengths,Lengths,f,y,Shorter contexts and short function first,y,labels,8,0
+A14,Lengths,Lengths,f,y,Shorter contexts and short function first,y,tokens,8,0
+A14,Buffers,Buffers,s,p,Bulk cache copy,s,text,8,0
+A14,Buffers,Buffers,s,p,Bulk cache copy,s,times,8,0
+A14,Buffers,Buffers,s,p,Bulk cache copy,s,labels,8,0
+A14,Buffers,Buffers,s,p,Bulk cache copy,s,tokens,8,0
+A14,Buffers,Buffers,s,p,Bulk cache copy,p,text,8,0
+A14,Buffers,Buffers,s,p,Bulk cache copy,p,times,8,0
+A14,Buffers,Buffers,s,p,Bulk cache copy,p,labels,8,0
+A14,Buffers,Buffers,s,p,Bulk cache copy,p,tokens,8,0
+A14,Buffers,Buffers,t,p,Feature reuse,t,text,8,0
+A14,Buffers,Buffers,t,p,Feature reuse,t,times,8,0
+A14,Buffers,Buffers,t,p,Feature reuse,t,labels,8,0
+A14,Buffers,Buffers,t,p,Feature reuse,t,tokens,8,0
+A14,Buffers,Buffers,t,p,Feature reuse,p,text,8,0
+A14,Buffers,Buffers,t,p,Feature reuse,p,times,8,0
+A14,Buffers,Buffers,t,p,Feature reuse,p,labels,8,0
+A14,Buffers,Buffers,t,p,Feature reuse,p,tokens,8,0
+A14,Buffers,Buffers,u,p,Accelerated maximum search,u,text,8,0
+A14,Buffers,Buffers,u,p,Accelerated maximum search,u,times,8,0
+A14,Buffers,Buffers,u,p,Accelerated maximum search,u,labels,8,0
+A14,Buffers,Buffers,u,p,Accelerated maximum search,u,tokens,8,0
+A14,Buffers,Buffers,u,p,Accelerated maximum search,p,text,8,0
+A14,Buffers,Buffers,u,p,Accelerated maximum search,p,times,8,0
+A14,Buffers,Buffers,u,p,Accelerated maximum search,p,labels,8,0
+A14,Buffers,Buffers,u,p,Accelerated maximum search,p,tokens,8,0
+A14,Changes,Changes,g,p,Three loop changes together,g,text,8,0
+A14,Changes,Changes,g,p,Three loop changes together,g,times,8,0
+A14,Changes,Changes,g,p,Three loop changes together,g,labels,8,0
+A14,Changes,Changes,g,p,Three loop changes together,g,tokens,8,0
+A14,Changes,Changes,g,p,Three loop changes together,p,text,8,0
+A14,Changes,Changes,g,p,Three loop changes together,p,times,8,0
+A14,Changes,Changes,g,p,Three loop changes together,p,labels,8,0
+A14,Changes,Changes,g,p,Three loop changes together,p,tokens,8,0
+A14,Changes,Changes,j,n,One to two encoder handles,j,text,8,0
+A14,Changes,Changes,j,n,One to two encoder handles,j,times,8,0
+A14,Changes,Changes,j,n,One to two encoder handles,j,labels,8,0
+A14,Changes,Changes,j,n,One to two encoder handles,j,tokens,8,0
+A14,Changes,Changes,j,n,One to two encoder handles,n,text,8,0
+A14,Changes,Changes,j,n,One to two encoder handles,n,times,8,0
+A14,Changes,Changes,j,n,One to two encoder handles,n,labels,8,0
+A14,Changes,Changes,j,n,One to two encoder handles,n,tokens,8,0
+A14,Changes,Changes,j,p,One to three encoder handles,j,text,8,0
+A14,Changes,Changes,j,p,One to three encoder handles,j,times,8,0
+A14,Changes,Changes,j,p,One to three encoder handles,j,labels,8,0
+A14,Changes,Changes,j,p,One to three encoder handles,j,tokens,8,0
+A14,Changes,Changes,j,p,One to three encoder handles,p,text,8,0
+A14,Changes,Changes,j,p,One to three encoder handles,p,times,8,0
+A14,Changes,Changes,j,p,One to three encoder handles,p,labels,8,0
+A14,Changes,Changes,j,p,One to three encoder handles,p,tokens,8,0
+A14,Resident,Resident,p,x,Resident projections on large inputs,p,text,8,0
+A14,Resident,Resident,p,x,Resident projections on large inputs,p,times,8,0
+A14,Resident,Resident,p,x,Resident projections on large inputs,p,labels,8,0
+A14,Resident,Resident,p,x,Resident projections on large inputs,p,tokens,8,0
+A14,Resident,Resident,p,x,Resident projections on large inputs,x,text,8,0
+A14,Resident,Resident,p,x,Resident projections on large inputs,x,times,8,0
+A14,Resident,Resident,p,x,Resident projections on large inputs,x,labels,8,0
+A14,Resident,Resident,p,x,Resident projections on large inputs,x,tokens,8,0
+A14,Resident,Resident,p,r,Resident projections on all inputs,p,text,8,0
+A14,Resident,Resident,p,r,Resident projections on all inputs,p,times,8,0
+A14,Resident,Resident,p,r,Resident projections on all inputs,p,labels,8,0
+A14,Resident,Resident,p,r,Resident projections on all inputs,p,tokens,8,0
+A14,Resident,Resident,p,r,Resident projections on all inputs,r,text,8,0
+A14,Resident,Resident,p,r,Resident projections on all inputs,r,times,8,0
+A14,Resident,Resident,p,r,Resident projections on all inputs,r,labels,8,0
+A14,Resident,Resident,p,r,Resident projections on all inputs,r,tokens,8,0
+A14,Overlap,Overlap,3,4,Prepare the next window ahead,3,text,8,0
+A14,Overlap,Overlap,3,4,Prepare the next window ahead,3,times,8,0
+A14,Overlap,Overlap,3,4,Prepare the next window ahead,3,labels,8,0
+A14,Overlap,Overlap,3,4,Prepare the next window ahead,3,tokens,8,0
+A14,Overlap,Overlap,3,4,Prepare the next window ahead,4,text,8,0
+A14,Overlap,Overlap,3,4,Prepare the next window ahead,4,times,8,0
+A14,Overlap,Overlap,3,4,Prepare the next window ahead,4,labels,8,0
+A14,Overlap,Overlap,3,4,Prepare the next window ahead,4,tokens,8,0
+A14,Overlap,Overlap,3,5,Complete alignment separately,3,text,8,0
+A14,Overlap,Overlap,3,5,Complete alignment separately,3,times,8,0
+A14,Overlap,Overlap,3,5,Complete alignment separately,3,labels,8,0
+A14,Overlap,Overlap,3,5,Complete alignment separately,3,tokens,8,0
+A14,Overlap,Overlap,3,5,Complete alignment separately,5,text,8,0
+A14,Overlap,Overlap,3,5,Complete alignment separately,5,times,8,0
+A14,Overlap,Overlap,3,5,Complete alignment separately,5,labels,8,0
+A14,Overlap,Overlap,3,5,Complete alignment separately,5,tokens,8,0
+A14,Overlap,Overlap,3,2,Both scheduling changes together,3,text,8,0
+A14,Overlap,Overlap,3,2,Both scheduling changes together,3,times,8,0
+A14,Overlap,Overlap,3,2,Both scheduling changes together,3,labels,8,0
+A14,Overlap,Overlap,3,2,Both scheduling changes together,3,tokens,8,0
+A14,Overlap,Overlap,3,2,Both scheduling changes together,2,text,8,0
+A14,Overlap,Overlap,3,2,Both scheduling changes together,2,times,8,0
+A14,Overlap,Overlap,3,2,Both scheduling changes together,2,labels,8,0
+A14,Overlap,Overlap,3,2,Both scheduling changes together,2,tokens,8,0

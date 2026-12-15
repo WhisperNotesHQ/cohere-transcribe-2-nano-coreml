@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "LWSV",
+   "task": "packLong"
+  },
+  {
+   "order": "SLVW",
+   "task": "packLong"
+  },
+  {
+   "order": "VSWL",
+   "task": "packLong"
+  },
+  {
+   "order": "WVLS",
+   "task": "packLong"
+  },
+  {
+   "order": "WLSV",
+   "task": "packLong"
+  },
+  {
+   "order": "LVWS",
+   "task": "packLong"
+  },
+  {
+   "order": "VSLW",
+   "task": "packLong"
+  },
+  {
+   "order": "SWVL",
+   "task": "packLong"
+  }
+ ],
+ "commitment": "036687f6bc7d5b10ce2f3fc39378477e4c4e6a63cca71d261ecf4684e20feec6",
+ "first": 0,
+ "name": "Long",
+ "platform": "A14",
+ "suite": "packLong"
+}

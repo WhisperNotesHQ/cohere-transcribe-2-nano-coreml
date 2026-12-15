@@ -1,0 +1,386 @@
+{
+  "F": {
+    "bridge": "FluidInference",
+    "models": {
+      "alignment_tokenizer.json": {
+        "bytes": 1639617,
+        "sha256": "f8cc0473d6eddf38289a2084c3a12bbf211911ff95819fe5f3ee43c113bb1587"
+      },
+      "cohere_alignment_head.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "80194757ad5bf93ade57a102ee9c1dd9af4537eb0d7090d47fcd88b0c2100f4f"
+      },
+      "cohere_alignment_head.mlmodelc/coremldata.bin": {
+        "bytes": 738,
+        "sha256": "3477c0b78200a83872070a506e9dd0ab75118866750d23a3dccd5e35e4960abe"
+      },
+      "cohere_alignment_head.mlmodelc/metadata.json": {
+        "bytes": 3485,
+        "sha256": "55194e468d8359eb432a81b07a4cabe459aeaac8b75d777457e10eb862c206b3"
+      },
+      "cohere_alignment_head.mlmodelc/model.mil": {
+        "bytes": 55308,
+        "sha256": "7574ddbac4741b9bcd635998a5f2f1111e0d191db3e5e971de5c6fc900e54561"
+      },
+      "cohere_alignment_head.mlmodelc/weights/weight.bin": {
+        "bytes": 53796416,
+        "sha256": "f7d7d7f7b0554a406c1955d85b8a018df8e9460b08c18aae1d60f19a93540f2e"
+      },
+      "cohere_decoder_cache_external_v4.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "a41164899ccfa5303fe62d87796f4bf5df43bb415d72abc46f7b88c8b9d0cb08"
+      },
+      "cohere_decoder_cache_external_v4.mlmodelc/coremldata.bin": {
+        "bytes": 1127,
+        "sha256": "00c43be36ed504cc3a3b32c1e7b16e8ed41c9d8e55fdcf4a16f7def5a191cbba"
+      },
+      "cohere_decoder_cache_external_v4.mlmodelc/metadata.json": {
+        "bytes": 8703,
+        "sha256": "75d4b5b4eaa8b5f590ec34092cb14fbf9b48de09f726930c09ddceb14c357008"
+      },
+      "cohere_decoder_cache_external_v4.mlmodelc/model.mil": {
+        "bytes": 193766,
+        "sha256": "e01bc229146924fb5a8f5aa72f104dfd263ebe360189cc4a99815296ce29d386"
+      },
+      "cohere_decoder_cache_external_v4.mlmodelc/weights/weight.bin": {
+        "bytes": 167981120,
+        "sha256": "466109cd7329c4c821a9dcd6fe100280aa07a64c7f2882a40788243d6403417f"
+      },
+      "cohere_encoder_v3.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "c467108ec9242bedfdc18019cd433fd7af1aeaeee579b1ca7282f7cb78cc0287"
+      },
+      "cohere_encoder_v3.mlmodelc/coremldata.bin": {
+        "bytes": 758,
+        "sha256": "a8a91233101c67e7cf5b20651960075b78cb84ddfefe5ddcbf2ff364c1505192"
+      },
+      "cohere_encoder_v3.mlmodelc/metadata.json": {
+        "bytes": 3600,
+        "sha256": "35483b73da322692e7900ed793e8aa8430a89da6bc436f021fee4d32a2e4a5ab"
+      },
+      "cohere_encoder_v3.mlmodelc/model.mil": {
+        "bytes": 1276775,
+        "sha256": "f3e39a468d1056b3aaab655dc1d4a56fc51052c50f5ca75c647e4e72e7b1461a"
+      },
+      "cohere_encoder_v3.mlmodelc/weights/weight.bin": {
+        "bytes": 359977728,
+        "sha256": "6c7432dab450c7ada136c3b7efaceaac68cbddfba32c0cf664b07e79c8229475"
+      },
+      "vocab.json": {
+        "bytes": 322131,
+        "sha256": "43439bf10b6818ed8df748a119abd0c8bd8d4d783baf5fa470d3a16903311076"
+      }
+    },
+    "module": "PInference",
+    "revision": "98f452ae43451bd13c66d9a9ef697f439c5e8a61",
+    "runtime": {
+      "CohereAsrConfig.swift": "29b820b32f85aa054e5306a690637713b43a0c666f23bb7d6cfbb42057ae684b",
+      "CoherePipeline.swift": "07a8592bcaee5adc116166c3afc5eca772578c06624cd03626b6c639119f7153",
+      "CohereWordAligner.swift": "489725a08d70d97f8e1ed3136eb882756e73cb11e4220ca904a72739624236fe",
+      "Float16Conversion.swift": "8430ae30fe16c7592ec4e3edf193106aff8e5982ee76b7db898727d0c9905d1a",
+      "Shims.swift": "9c4753117d3506c7b1a3eccd45608139bbd463d1a626184aa668b4f5b0116bf4"
+    }
+  },
+  "S": {
+    "bridge": "Symphonics",
+    "models": {
+      "CohereBoundaryHead.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "7911c3040ef4177a36fb66b94522549c3ebad28156e8206d25457dd7a96d88c7"
+      },
+      "CohereBoundaryHead.mlmodelc/coremldata.bin": {
+        "bytes": 457,
+        "sha256": "6999cc03b2d9b6a77de6391e81667cb9370621b7a523ede892a07125452d8e5f"
+      },
+      "CohereBoundaryHead.mlmodelc/metadata.json": {
+        "bytes": 2594,
+        "sha256": "31494fcd1e1dafcd6e4f7224b22d9909db3410826de1cd35dd1d6a9c3b0a16e8"
+      },
+      "CohereBoundaryHead.mlmodelc/model.mil": {
+        "bytes": 30610,
+        "sha256": "e0b7ae659d48948fcfedff4d1f46709222136d3ee57afc33aaed718e3939d155"
+      },
+      "CohereBoundaryHead.mlmodelc/weights/weight.bin": {
+        "bytes": 7763904,
+        "sha256": "11125af9dea59044410270dc5f4d874b2ef096fe5ad3e14414b1512560d8d6c9"
+      },
+      "CohereCrossKV.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "c44afbe3413bf69943d28d1e3b23333f4ec1939fc99af755831e9b00549c566c"
+      },
+      "CohereCrossKV.mlmodelc/coremldata.bin": {
+        "bytes": 412,
+        "sha256": "f04cca5bdd65499d1b05556e5bc2de3465e6a048b80e858a49122eaa4f032f35"
+      },
+      "CohereCrossKV.mlmodelc/metadata.json": {
+        "bytes": 2312,
+        "sha256": "c3db48cd3e8690a9a52b811532c1cc4991abfbc31e0435161eddc5119373d20c"
+      },
+      "CohereCrossKV.mlmodelc/model.mil": {
+        "bytes": 23231,
+        "sha256": "de4228554de02924401256d2fc329b0a5059ae008a0f53b16c3545b6295d4a9b"
+      },
+      "CohereCrossKV.mlmodelc/weights/weight.bin": {
+        "bytes": 16781184,
+        "sha256": "9bb78b81803bcbf2e4d194dfebf2e84a96359fc56d94404bab3a80b661d328d7"
+      },
+      "CohereDecoderStepCS.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "d415fe30fd7d6a41f544ee843abac76cafc4b55580e0e830250c69950e648924"
+      },
+      "CohereDecoderStepCS.mlmodelc/coremldata.bin": {
+        "bytes": 1019,
+        "sha256": "19eba464c9d047eea9098590cdd3d16a7d6067b1653c868d2de788de812510c1"
+      },
+      "CohereDecoderStepCS.mlmodelc/metadata.json": {
+        "bytes": 7548,
+        "sha256": "931d7e7ab3fde9b20229ba73a99d4a705bafbf31e079f27a1e761695ea117c39"
+      },
+      "CohereDecoderStepCS.mlmodelc/model.mil": {
+        "bytes": 181016,
+        "sha256": "9ab449f0c0690b2938e37e91a00fe31b640599fbfced4d99893f7a1eaded2852"
+      },
+      "CohereDecoderStepCS.mlmodelc/weights/weight.bin": {
+        "bytes": 151300736,
+        "sha256": "d0b839de06e419d2faccc9bbd1bf5554b754f2cacbe4bdb5446163974b55fb79"
+      },
+      "CohereEncoder.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "1538f27886853097311e9466741684458dc455736cd5068dae32c3cf71d234dc"
+      },
+      "CohereEncoder.mlmodelc/coremldata.bin": {
+        "bytes": 700,
+        "sha256": "d71ae99af7b9e1574eea579aa6c923d2b3428c2008abb8009867c56fbc969c06"
+      },
+      "CohereEncoder.mlmodelc/metadata.json": {
+        "bytes": 3548,
+        "sha256": "7bbd7b45764f036fff0ec0f6153be595a82a325d35395adbb48fc6db821575bd"
+      },
+      "CohereEncoder.mlmodelc/model.mil": {
+        "bytes": 1074366,
+        "sha256": "64e1d61d8c597206f4b4a7c4655bbdb3ea6d2fae8b33a9ebeda22d5e1b5a6407"
+      },
+      "CohereEncoder.mlmodelc/weights/weight.bin": {
+        "bytes": 740338730,
+        "sha256": "8c0e977db5829594a2d076298a81d998adc40bf7a38ef3e367db112dc0f246a7"
+      },
+      "assets/aligner_params.json": {
+        "bytes": 439,
+        "sha256": "60ddd0f4628468090442e5ffd3ebce0f1ed1347d124c7cdfd17f1c689d23a140"
+      },
+      "assets/casefold_table.json": {
+        "bytes": 21052,
+        "sha256": "7490e8435498476bd04666f5c8d6dfe621653b50dd7337aee58251e56296c2c7"
+      },
+      "assets/ctc_normalizer_exceptions.json": {
+        "bytes": 303,
+        "sha256": "39f0472e70b073402cdb7fab7e274d43132c668302b188cbd715627f2b5e642c"
+      },
+      "assets/ctc_tokenizer.json": {
+        "bytes": 509749,
+        "sha256": "6b8745efcbd0be51b28bb62298307dd05c7ff07862f3e2691212bfdb3b0c0bec"
+      },
+      "assets/decoder_tokenizer.json": {
+        "bytes": 593358,
+        "sha256": "5b0bd530debe50fdca8d5711efe369b70fec45494331de91d712b8da0676f00d"
+      },
+      "assets/mel_filters.f32.bin": {
+        "bytes": 131584,
+        "sha256": "bce5ec5f194a5913f6508cee5a85512e7bad2352db8fc28f5c6ff75af8b09137"
+      },
+      "decoder_meta.json": {
+        "bytes": 296,
+        "sha256": "3bae20b61002d6f159e164c7594ae350dabb3567b2eea5121fd6a64a63d7a156"
+      },
+      "embed_tokens.f16.bin": {
+        "bytes": 33554432,
+        "sha256": "3a19be8c267f396fd66995bc0f465d52c831d0c9fae424b3a509b815d773eaa3"
+      }
+    },
+    "module": "PSymphonics",
+    "revision": "b0dd5314bc5d5070e953030cac12180e73c6a4d5",
+    "runtime": {
+      "CohereAligner.swift": "eeb76b789d802672108e31646d7b0d905a4e0300e7107ba280168c61f76f8768",
+      "CohereAssets.swift": "0c450ee462068c1e8c5ccaae50f34edc7018a6f2b533c13b147f72e0ff8df7b7",
+      "CohereEngine.swift": "18b804772639c7dca877f8401bedeb901469ad26eced0eb07cbbebf1fffbf1d3",
+      "CohereMelExtractor.swift": "e1db01d349bfb705373bde9085c21849515a82ca2979e7da6997f010156fa816",
+      "CohereTokenizers.swift": "306c5c0f4db3779437e426799bbeb6104e40677ab6b26cd032ab9f5779330496",
+      "CohereTranscriber.swift": "71772a05a29c3ca06e02a852555b3c51db7f23131455b7943cb55239cd22ab50"
+    }
+  },
+  "U": {
+    "bridge": "FluidVoice",
+    "models": {
+      "CohereCrossKV.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "473d0d76c0f09350c63e2ffca2cf86466f6d596745ba7af41968276d5852e447"
+      },
+      "CohereCrossKV.mlmodelc/coremldata.bin": {
+        "bytes": 433,
+        "sha256": "9db17560ca87c5b4feb4c8842870bf86622631a652f5f46fe74361ee6174fcb8"
+      },
+      "CohereCrossKV.mlmodelc/metadata.json": {
+        "bytes": 2373,
+        "sha256": "e67c684c13c6d704611ef0e7fc0c1580c3eb527a2d3aefb71f46955ceee72f3e"
+      },
+      "CohereCrossKV.mlmodelc/model.mil": {
+        "bytes": 21627,
+        "sha256": "8d4f99958f6d1e3a70f214087971c4f5e37a5418e335bccc121667e09c679380"
+      },
+      "CohereCrossKV.mlmodelc/weights/weight.bin": {
+        "bytes": 9474560,
+        "sha256": "21c8057b0ef84b12b993296d95f4047db67a085221a8b25cb1fd149f208d624e"
+      },
+      "CohereDecoderStep.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "ed327a5ba95942d6fa65c487f2f40ddfe3cdd90b1b47828cd86c5aaf97cffa51"
+      },
+      "CohereDecoderStep.mlmodelc/coremldata.bin": {
+        "bytes": 597,
+        "sha256": "f863b10534920eeec232d89e176ea05cdc4709e7b637c2e1d4316331168262c5"
+      },
+      "CohereDecoderStep.mlmodelc/metadata.json": {
+        "bytes": 4773,
+        "sha256": "879f6ecb0aa8f3b99e33f3ebb3689edc59f24e88b420c7088e326e013dd03f84"
+      },
+      "CohereDecoderStep.mlmodelc/model.mil": {
+        "bytes": 165832,
+        "sha256": "62c63bcef01b622177b83d626b3848851ed3a66795a5b47dd50924f0bea27e5d"
+      },
+      "CohereDecoderStep.mlmodelc/weights/weight.bin": {
+        "bytes": 94107648,
+        "sha256": "907d05a86b8203ecddc6fd785923e964c395a771e7fcdf8efd8fc9097315a388"
+      },
+      "CohereEncoder1.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "c4cad1db03c6cfd75b9a4a0d138629e84ab6bb26cacba8e94a440c215196d49c"
+      },
+      "CohereEncoder1.mlmodelc/coremldata.bin": {
+        "bytes": 457,
+        "sha256": "0a93cbe9e0d290529a18474afcdf20cec6c1d32f05a44e1094128d643beb5f29"
+      },
+      "CohereEncoder1.mlmodelc/metadata.json": {
+        "bytes": 2951,
+        "sha256": "47140eb7f30d327128a5589addf8cd9ac8a161f37f04e6f33d1ce283db72916c"
+      },
+      "CohereEncoder1.mlmodelc/model.mil": {
+        "bytes": 290854,
+        "sha256": "c7af8a43d5f0c65a9457ec18ec979d970ba840315d7741654288b0bfe7d08184"
+      },
+      "CohereEncoder1.mlmodelc/weights/weight.bin": {
+        "bytes": 95389760,
+        "sha256": "bba94f15bab55cdaa2fe1b86627b0a463a0f1367bbba5fadb9f3b44b86571209"
+      },
+      "CohereEncoder2.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "f58afd6b65c2a4b03ed87b66ce9a75bd26589b661259164ed73f8fabf9f587bd"
+      },
+      "CohereEncoder2.mlmodelc/coremldata.bin": {
+        "bytes": 482,
+        "sha256": "884252bbcaf224140112498419caf5cb57d834ab28234423e85c36c0ac73f296"
+      },
+      "CohereEncoder2.mlmodelc/metadata.json": {
+        "bytes": 3170,
+        "sha256": "882dadeea91f927ee7a1bb2989cfa1071f7e097895f1774bb79e5d2b849630bd"
+      },
+      "CohereEncoder2.mlmodelc/model.mil": {
+        "bytes": 274039,
+        "sha256": "c5807fd8be63d035df095c15e664b376c9f44ba79aad76accb62088284737068"
+      },
+      "CohereEncoder2.mlmodelc/weights/weight.bin": {
+        "bytes": 92053120,
+        "sha256": "fad9c4e8c151b619bf5ed247f46e7b8ebe18404ca98e6e9f045c1a15573d0661"
+      },
+      "CohereEncoder3.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "2b1ee82818b648020f22ec5569e66ab46021362bc49aa703cdb2749a4fe299c9"
+      },
+      "CohereEncoder3.mlmodelc/coremldata.bin": {
+        "bytes": 454,
+        "sha256": "5f51995ba0a637c0990477966d12546991baf127b594db652960ac65f8a3bf01"
+      },
+      "CohereEncoder3.mlmodelc/metadata.json": {
+        "bytes": 2882,
+        "sha256": "73720f3dc5d73b223ba04c28acca2b1b77aed68032af5a6e54a15dd5c4d18763"
+      },
+      "CohereEncoder3.mlmodelc/model.mil": {
+        "bytes": 274339,
+        "sha256": "3b54c14e0679f851d8545c0826312b12c43d471c7b3a296dfe745e40607a5f9d"
+      },
+      "CohereEncoder3.mlmodelc/weights/weight.bin": {
+        "bytes": 92053120,
+        "sha256": "44dbf37c132955d8813667a88e01f858ef385fb9673879d2b4a193426884b7c4"
+      },
+      "CohereEncoder4.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "8d98d4bb21c12e76b6c1284e2ac3621b45870bca7711b37061fa784c372211d7"
+      },
+      "CohereEncoder4.mlmodelc/coremldata.bin": {
+        "bytes": 485,
+        "sha256": "cd989f75dbe073b07bc0bb832966b3bb1e9abb355a7db161f6682eeba2bf5200"
+      },
+      "CohereEncoder4.mlmodelc/metadata.json": {
+        "bytes": 3173,
+        "sha256": "8fa16ca84e780a4bad0f30a00034c2c84dea8215cf435e6c7e33b3552e03f454"
+      },
+      "CohereEncoder4.mlmodelc/model.mil": {
+        "bytes": 276586,
+        "sha256": "a02617dd6433253c099299006223a7112cd05982e3f65acc162c677d8d136655"
+      },
+      "CohereEncoder4.mlmodelc/weights/weight.bin": {
+        "bytes": 92054720,
+        "sha256": "1974f92be9b31107ca1b6d1334b37186c2fe4d2c2553b64150d32f0a77391f5c"
+      },
+      "CohereTimingHeads.mlmodelc/analytics/coremldata.bin": {
+        "bytes": 243,
+        "sha256": "826de0241d98a02b2f7e0dd25cd10cea3e7fbb761b680dceef78fd95369005d7"
+      },
+      "CohereTimingHeads.mlmodelc/coremldata.bin": {
+        "bytes": 611,
+        "sha256": "e14476821035411a512d1f9bad32ea7b0f4f3dbf0d9c53be4407129861e0e9b2"
+      },
+      "CohereTimingHeads.mlmodelc/metadata.json": {
+        "bytes": 3834,
+        "sha256": "462fdff38246e4aa7205927738d305a5c153d99fa05f4b942eb0a7eba18be3cd"
+      },
+      "CohereTimingHeads.mlmodelc/model.mil": {
+        "bytes": 31921,
+        "sha256": "7619cf24ffc5f178ddac57dec8389863f6f5af3dca784ac903d6ad53e975f204"
+      },
+      "CohereTimingHeads.mlmodelc/weights/weight.bin": {
+        "bytes": 53796416,
+        "sha256": "f3e8dd69b964acb072b82b2c90c01a246c13deb15f2aeafb201831613d5e86cc"
+      },
+      "LICENSE": {
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "NOTICE": {
+        "bytes": 435,
+        "sha256": "2b05fb207234058cbe0c0845f1578f33886d0205117f07cabd50016785ba5d89"
+      },
+      "cohere_v2.json": {
+        "bytes": 2640,
+        "sha256": "b236b1d49ff281e35e60ce3d9d803faa3ed0712dab867c0da913595191dd1fde"
+      },
+      "ctc_vocab.json": {
+        "bytes": 154694,
+        "sha256": "be823f254dca57ec5db947b77ae2451242a831f822a1521ce35ab2799b7e649b"
+      },
+      "mel_filters.bin": {
+        "bytes": 131584,
+        "sha256": "bce5ec5f194a5913f6508cee5a85512e7bad2352db8fc28f5c6ff75af8b09137"
+      },
+      "tokenizer.json": {
+        "bytes": 1816684,
+        "sha256": "e1d0e811976d86979b8d4320d26b52c626b45588b1d9bb39846613bdb054fee5"
+      }
+    },
+    "module": "PVoice",
+    "revision": "50e66994fb31ee6d32d3945ccde0690ecbdcb14f",
+    "runtime": {
+      "NFVPipeline.swift": "8b1716919166442f7ad8de35434bb4ffcc75a53a4a1b2352af92a8f103bf1e8b",
+      "NFVWordAligner.swift": "b60d6cd34723b1935a9963a722c7b6b12591ed107a87802bd749a319aefdcde9"
+    }
+  }
+}

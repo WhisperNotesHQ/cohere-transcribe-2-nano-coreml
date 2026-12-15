@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "UMPW",
+   "task": "packSet7"
+  },
+  {
+   "order": "PUWM",
+   "task": "packSet0"
+  },
+  {
+   "order": "WPMU",
+   "task": "packSet4"
+  },
+  {
+   "order": "MWUP",
+   "task": "packSet3"
+  },
+  {
+   "order": "UPWM",
+   "task": "packSet2"
+  },
+  {
+   "order": "MWPU",
+   "task": "packSet5"
+  },
+  {
+   "order": "PMUW",
+   "task": "packSet6"
+  },
+  {
+   "order": "WUMP",
+   "task": "packSet1"
+  }
+ ],
+ "commitment": "5f3655e1d70749894a63863f11afeab66c1f16365b0bc08c3838a2a3dbf55b15",
+ "first": 0,
+ "name": "Scale",
+ "platform": "M5",
+ "suite": "packSet#"
+}

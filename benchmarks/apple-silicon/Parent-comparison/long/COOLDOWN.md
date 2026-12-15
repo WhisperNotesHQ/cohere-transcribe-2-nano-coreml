@@ -1,0 +1,3 @@
+# Temperature control for the iPhone long run
+
+Added before the first S18 trial. The mobile 8-clip series had been completed at nominal temperature. Some of the later quality processes encountered an elevated temperature. To make longer blocks feasible the controller waits 90 seconds before every long arm launch, including the first and any retries. The gap is fixed independently of timing and output. It is outside all process clocks. All earlier checks still apply within each run. We reject incomplete blocks and keep their logs. These separated runs do not establish indefinitely sustained throughput or battery use.

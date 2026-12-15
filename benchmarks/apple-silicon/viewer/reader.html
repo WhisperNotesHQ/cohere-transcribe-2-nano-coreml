@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Cohere Transcribe 2 Nano on Apple silicon · Whisper Notes</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf9f6,#161716);--text:light-dark(#202420,#eff0eb);--ink2:light-dark(#575e57,#b3b9b3);--accent:light-dark(#206b57,#7ed7b4);--line:color-mix(in srgb,var(--text) 16%,transparent);--guide:color-mix(in srgb,var(--text) 8%,transparent);--sub:color-mix(in srgb,var(--text) 46%,transparent);--pad:clamp(16px,5vw,48px)}
+*{box-sizing:border-box}body{margin:0;padding:0 var(--pad);font:400 16px/1.5 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:var(--bg);color:var(--text);font-variant-numeric:tabular-nums}
+main{margin:auto;max-width:960px;padding:38px 0 46px}
+header{padding-bottom:24px}
+h1,h2,p,figure{margin:0}
+h1{font:500 clamp(29px,4vw,43px)/1.16 ui-serif,Georgia,serif;letter-spacing:-.028em;margin:.22em 0 .23em}
+h2{font:500 clamp(23px,3vw,29px)/1.28 ui-serif,Georgia,serif;letter-spacing:-.02em}
+.meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.7rem;font-size:13px;color:var(--ink2)}
+.small,label,summary,footer{font-size:14px}
+.sub,.hint,legend,footer{color:var(--ink2)}
+.form{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:14px}
+label, select{display:block;width:100%;min-width:0}
+label{font-weight:500}
+select{min-height:44px}
+#passes{margin:.8rem 0 .1rem;max-width:80ch}
+select{font:inherit;font-size:16px;background-color:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:7px;padding:8px;min-height:44px;margin-top:6px}
+option{font-size:16px}
+#scope{margin:.85rem 0 0;max-width:88ch}
+figure,section{border-top:1px solid var(--line);padding-top:20px;margin-top:24px}
+.head{display:flex;gap:12px;flex-wrap:wrap;align-items:baseline;justify-content:space-between;margin-bottom:18px}
+.run{display:grid;grid-template-columns:clamp(144px,23vw,228px) 1fr 105px;align-items:center;gap:14px;font-size:15px;min-height:47px}
+.name{font-weight:500;overflow-wrap:anywhere}
+.track{position:relative;height:15px;background:var(--guide);border-radius:2px}
+.fill{height:100%;background:var(--sub);border-radius:2px}
+.run[data-current=yes] .fill{background:var(--accent)}
+.dot{position:absolute;inset-block:3px;border-radius:1px;width:2px;background:var(--text);transform:translateX(-1px)}
+.value{text-align:right;white-space:nowrap;font-weight:500}
+#scale{color:var(--ink2);min-height:18px;font-size:12px}
+.axis{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;grid-column:2}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;color:var(--ink2);margin-top:10px}
+.legend span{display:flex;align-items:center;gap:.55em}
+.legend span::before{content:"";width:20px;height:9px;border-radius:2px;background:var(--sub)}
+.legend span:nth-child(2)::before{background:var(--accent)}
+.legend span:nth-child(3)::before{width:2px;height:10px;background:var(--text)}
+.form.pair{grid-template-columns:1fr 1fr;max-width:700px;margin-block:14px}
+#answer{font-size:clamp(19px,2.5vw,25px);letter-spacing:-.02em;font-weight:500;line-height:1.35;margin:18px 0 6px}
+#quality{margin:.6rem 0 0}
+details{margin-top:18px}
+summary{font-weight:500;min-height:38px;padding-top:.4rem}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:8px 5px;overflow-wrap:anywhere}
+th{font-weight:500}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+footer{margin-top:24px;border-top:1px solid var(--line);padding-top:18px;display:grid;gap:.5rem}
+[hidden]{display:none!important}
+@media(max-width:680px){main{padding-top:24px}.form{grid-template-columns:1fr 1fr}.form label:last-child{grid-column:1/-1}.form.pair label:last-child{grid-column:auto}.run{grid-template-columns:1fr auto;gap:6px;padding:5px 0 10px}.track{grid-column:1/-1;grid-row:2;height:13px}.axis{grid-column:1/-1}.value{grid-column:2;grid-row:1}#scale{padding:0;display:block}#scope{margin-top:13px}.legend{gap:6px 12px}}
+@media(max-width:568px){.form,.form.pair{grid-template-columns:100%}.form{gap:10px}table{font-size:13px}th,td{padding:6px 3px}.value,.name{font-size:14px}.meta{font-size:12px}.legend{font-size:12px}}
+@media(prefers-reduced-motion:no-preference){.fill{transition:width .2s}.dot{transition:left .2s}}
+@media print{main{padding-top:0}body{padding:0;font-size:11pt}section,figure{break-inside:avoid}.fill,.dot{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main id="nano-results">
+<header>
+<div class="meta"><span>Whisper Notes &nbsp; / &nbsp; Research</span><span>15 December 2026</span></div>
+<h1>Cohere Transcribe 2 Nano on Apple silicon</h1>
+<p class="sub">Compare V2 with the original Whisper Notes decoder, typealias INT8 and a hybrid. Eight paired runs per comparison. Full transcripts include word timestamps.</p>
+</header>
+<div class="form">
+<label>Device<select id="device"></select></label>
+<label>Study<select id="study"></select></label>
+<label>Measure<select id="measure"></select></label>
+</div>
+<p class="small hint" id="scope"></p>
+<figure aria-labelledby="title" aria-describedby="scope legend passes">
+<div class="head"><h2 id="title"></h2><span class="small hint">Lower is better</span></div>
+<div id="bars"></div>
+<div id="scale" class="run"><div class="axis"></div></div>
+<figcaption class="legend" id="legend"><span>Median</span><span>Selected candidate</span><span>Individual run</span></figcaption>
+<p class="small hint" id="passes" hidden></p>
+</figure>
+<section>
+<h2>Paired comparison</h2>
+<div class="form pair">
+<label>Reference<select id="reference"></select></label>
+<label>Candidate<select id="candidate"></select></label>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<p id="answer"></p>
+<p id="order" class="small hint"></p>
+<p id="quality"></p>
+</div>
+<details>
+<summary>All eight pairs</summary>
+<table>
+<thead><tr><th scope="col">Run</th><th scope="col" id="refhdr">Reference</th><th scope="col" id="candhdr">Candidate</th><th scope="col" id="change">Saving</th></tr></thead>
+<tbody id="pairs"></tbody>
+</table>
+</details>
+</section>
+<footer>
+<p>The pairing compares the same inputs within each run. Savings are the median of eight percentage changes. Dividing the two medians can give a different number. Order checks split pairs by which version ran first.</p>
+<p>Each run begins in a fresh process. System caches may persist. Timings exclude download and app launch. Peak footprint includes the process and the runtime. Two systems can agree and still make the same mistake. See the quality tables for errors against reference transcripts.</p>
+<p id="note"></p>
+</footer>
+<noscript>Open TABLES.md for the full results without JavaScript.</noscript>
+</main>
+<script type="application/json" id="data">REPLACE_WITH_VERIFIED_DATA</script>
+<script>
+(function(){
+'use strict';
+const $=k=>document.getElementById(k);
+const data=JSON.parse($('data').textContent);
+const devices={M5:'M5 MacBook Air',A14:'iPhone 12 mini'};
+const names={A:'Whisper Notes V1',B:'typealias INT8',T:'Hybrid · sparse timing',b:'Resident · short first',x:'Mixed · long first',p:'Compact · full first',a:'Original loop · 1 encoder',e:'Original loop · 3 encoders',h:'Revised loop · 1 encoder',k:'Revised loop · 3 encoders',w:'Token lookup in Swift',v:'Position lookup in Swift',f:'Both lookups in Swift',m:'Shorter audio context',y:'Compact · short first',r:'Resident · long first',g:'All three flags off',j:'1 encoder',n:'2 encoders',s:'Scalar cache copy',t:'Rebuild input features',u:'Scalar maximum',1:'2 windows',2:'6 windows',3:'Sequential stages',4:'Encode ahead',5:'Deferred timing',7:'2 windows · regular inputs',9:'16 windows'};
+const studies={
+Single:['Eight-clip benchmark','Eight clips in four languages, 80.22 seconds of speech in total. The hybrid uses typealias INT8 with Whisper Notes word timing. V2 reuses the original Whisper Notes weights.'],
+Transfer:['Held-out speech','A different 28-recording fold per run, 224 FLEURS samples across 14 languages. Each clip is measured once per arm.'],
+Short:['Short utterances','66 intact recordings longer than 2 s and at most 6 s, totaling 341.96 s. The batch clock includes input reads.'],
+Long:['Long recording','33 independent windows from 902.945 s of LibriSpeech. The one-time segmentation and final merge are outside this timer.'],
+Capacity:['Parallelism limit','The same 33 windows at different widths. The 16-window run tests peak capacity.'],
+Scale:['Held-out batches','The 224 held-out recordings in eight batches of 28, with reads and scheduling included.'],
+Prefix1s:['1-second prefixes','One-second increments up to 6 s. Partial text only. The timer measures computation on successive prefixes.'],
+Prefix2s:['2-second prefixes','Two-second increments up to 14 s. Partial text only. This workload excludes capture and display time.'],
+Host:['Swift loop and encoders','Eight benchmark clips. The original and revised Swift loops with one or up to three encoder handles.'],
+Lookups:['Table lookup','Eight benchmark clips. Move each lookup to Swift, then both. All configurations use three encoder handles.'],
+Lengths:['Context lengths','Eight benchmark clips. Shorten the audio context and decoder context, then change the first function loaded.'],
+Buffers:['Loop optimizations','Eight benchmark clips. Remove one operation from the optimized loop at a time.'],
+Changes:['Encoder reuse','Eight benchmark clips. Disable the three loop optimizations together, or reduce the number of encoder handles.'],
+Start:['Resident state','Eight benchmark clips. Vary resident state, padding and the function opened first.'],
+Resident:['Resident state','Eight benchmark clips. The variants have different first functions, cache policies and input shapes.'],
+Overlap:['Scheduling stages','Run ahead on the next encoder job and defer word timing independently.'],
+Lanes:['Lane layout','Two simultaneous windows across 33 independent windows. Change input layout and resident state together.']};
+const measures={run_ms:'Time after warm-up',load_and_warm_ms:'First pass incl. load',peak_MiB:'Peak memory',start_ms:'Load + first clip',load_ms:'Load only',cpu_ms:'Process CPU time',warmup_ms:'Warm-up pass'};
+const inView=id=>$(id).value;
+function pick(id,values,lookup,first,groups){
+ const select=$(id),old=select.value;
+ select.replaceChildren();
+ let parent=select,last=null;
+ for(const v of values){
+  if(groups&&last!==groups(v)){last=groups(v);parent=document.createElement('optgroup');parent.label=last;select.appendChild(parent);}
+  parent.appendChild(new Option(lookup(v),v));
+ }
+ select.value=values.includes(first)?first:values.includes(old)?old:values[0];
+}
+function label(a){
+ const study=inView('study');
+ const updated={b:'V2 single · Mac',x:'V2 single · iPhone'};
+ if(inView('device')==='M5')updated[2]='V2 batch · 6 windows';
+ else updated[1]='V2 batch · 2 windows';
+ const local={Single:updated,Transfer:updated,Short:updated,Scale:updated,Long:updated,Host:{},Lookups:{k:'Original in-graph lookups'},Lengths:{f:'Full context'},Buffers:{p:'All three optimizations'},Changes:{p:'3 encoders'},Overlap:{2:'Overlap both stages'},Lanes:{1:'2 windows · resident state'},Prefix1s:{p:'Compact preview'},Prefix2s:{p:'Compact preview'}};
+ return (local[study]||{})[a]||names[a];
+}
+function fixed(v){return Number(v).toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1})}
+function pretty(v){return (v>0?'+':v<0?'−':'')+fixed(Math.abs(v))+'%'}
+function unit(){return inView('measure')==='peak_MiB'?'MiB':'ms'}
+function state(){return data[inView('device')][inView('study')]}
+function redevice(){
+ const all=data[inView('device')];
+ pick('study',Object.keys(all),a=>studies[a][0],null,k=>all[k].phase==='final'?'Confirmation':'Component checks');
+ restudy();
+}
+function restudy(){
+ const s=state(), seq=s.arms.split('');
+ pick('measure',Object.keys(s.points[seq[0]]),a=>measures[a]);
+ const defaults={Buffers:'sp',Changes:'gp',Resident:'px',Lanes:'71'};
+ const comparison=defaults[inView('study')]||seq[0]+seq[seq.length-1];
+ pick('reference',seq,label,comparison[0]);
+ pick('candidate',seq.filter(v=>v!==comparison[0]),label,comparison[1]);
+ $('scope').textContent=studies[inView('study')][1];
+ if(inView('study')==='Long' && inView('device')==='A14')$('scope').textContent+=' A full typealias INT8 run is unavailable on this workload. The hybrid uses a different host.';
+ if(inView('study')==='Overlap')$('scope').textContent+=' '+(inView('device')==='M5'?'Six windows at a time on the 33-window workload.':'Two windows at a time on the eight-clip workload.');
+ draw();
+}
+function draw(){
+ const name=inView('study'),kind=inView('measure'),ref=inView('reference'),cand=inView('candidate'),s=state();
+ const arms=s.arms.split(''),p=s.points,top=Math.max(...arms.flatMap(k=>p[k][kind]));
+ const order=Math.pow(10,Math.floor(Math.log10(top))-1),cap=Math.ceil(top/(order*4))*order*4;
+ const single=name==='Single';
+ const title=single&&kind==='run_ms'?'Second pass':measures[kind];
+ $('title').textContent=title+' ('+unit()+')';
+ const summary=$('passes');
+ summary.hidden=!single;
+ const seconds=v=>(v/1000).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+' s';
+ if(single){
+  const compare=(a,b)=>seconds(a[0])+' vs '+seconds(b[0]);
+  summary.textContent='Medians for '+label(cand)+' vs '+label(ref)+'. First pass including model load, '+compare(p[cand].load_and_warm_ms,p[ref].load_and_warm_ms)+'. Second pass with the model in memory, '+compare(p[cand].run_ms,p[ref].run_ms)+'. System caches may persist between launches.';
+ }else summary.textContent='';
+ const container=$('bars');
+ while(container.children.length>arms.length)container.lastElementChild.remove();
+ for(const [j,a] of arms.entries()){
+  let row=container.children[j];
+  if(!row){
+   row=document.createElement('div');row.className='run';
+   row.innerHTML='<span class="name"></span><div class="track" aria-hidden="true"><div class="fill"></div>'+'<span class="dot"></span>'.repeat(8)+'</div><span class="value"></span>';
+   container.appendChild(row);
+  }
+  const [m,...points]=p[a][kind];
+  row.firstElementChild.textContent=label(a);
+  row.dataset.current=a===cand?'yes':'no';
+  row.lastElementChild.textContent=fixed(m)+' '+unit();
+  row.querySelector('.fill').style.width=(100*m/cap)+'%';
+  row.querySelectorAll('.dot').forEach((dot,i)=>dot.style.left=(100*points[i]/cap)+'%');
+ }
+ const axis=$('scale').firstElementChild;
+ axis.replaceChildren();
+ for(let n=0;n<5;n++){const tick=document.createElement('span');tick.textContent=Number((n*cap/4).toPrecision(5)).toLocaleString('en-US');axis.appendChild(tick);}
+ const cmp=s.pairs[ref+cand], [saved,wins,first,second]=cmp[kind];
+ const cost=kind==='peak_MiB'?'peak memory':'time';
+ $('answer').textContent=label(cand)+' used '+fixed(Math.abs(saved))+'% '+(saved>=0?'less ':'more ')+cost+' across paired runs (median).';
+ $('order').textContent='Lower in '+wins+' of 8 pairs. Median savings with the reference first '+pretty(first)+', with the candidate first '+pretty(second)+'.';
+ $('quality').textContent=(name==='Prefix1s'||name==='Prefix2s'?'Preview text':'Transcript')+' differed in '+cmp.text.toLocaleString('en-US')+' of '+cmp.total.toLocaleString('en-US')+' comparisons.'+
+  (name==='Prefix1s'||name==='Prefix2s'?'':' Word timestamps differed in '+cmp.time.toLocaleString('en-US')+'.');
+ $('refhdr').textContent='Reference ('+unit()+')';
+ $('candhdr').textContent='Candidate ('+unit()+')';
+ const tbody=$('pairs');tbody.replaceChildren();
+ for(let i=1;i<=8;i++){
+  const a=p[ref][kind][i],b=p[cand][kind][i];
+  const row=document.createElement('tr');
+  for(const [j,v] of [i,fixed(a),fixed(b),pretty(100*(1-b/a))].entries()){
+   const cell=document.createElement(j===0?'th':'td');if(j===0)cell.scope='row';cell.textContent=v;row.appendChild(cell);
+  }
+  tbody.appendChild(row);
+ }
+ $('note').textContent='Across '+cmp.distinct.toLocaleString('en-US')+' distinct audio inputs or prefixes, '+cmp.unique.toLocaleString('en-US')+' had at least one difference in the recorded output checks. Each repeated comparison contributes another observation.';
+}
+pick('device',Object.keys(data),d=>devices[d]);
+$('device').addEventListener('change',redevice);
+$('study').addEventListener('change',restudy);
+$('measure').addEventListener('change',draw);
+$('reference').addEventListener('change',()=>{pick('candidate',state().arms.split('').filter(x=>x!==inView('reference')),label);draw();});
+$('candidate').addEventListener('change',draw);
+redevice();
+})();
+</script>
+</body>
+</html>

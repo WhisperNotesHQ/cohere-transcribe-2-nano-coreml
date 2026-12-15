@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "MPQT",
+   "task": "bench"
+  },
+  {
+   "order": "QMTP",
+   "task": "bench"
+  },
+  {
+   "order": "PTMQ",
+   "task": "bench"
+  },
+  {
+   "order": "TQPM",
+   "task": "bench"
+  },
+  {
+   "order": "PMTQ",
+   "task": "bench"
+  },
+  {
+   "order": "TPQM",
+   "task": "bench"
+  },
+  {
+   "order": "QTMP",
+   "task": "bench"
+  },
+  {
+   "order": "MQPT",
+   "task": "bench"
+  }
+ ],
+ "commitment": "d4bd8edf70f94372d207940e197a71da6f6cf56bcf31f6c5a5c1298e0df58f42",
+ "first": 0,
+ "name": "Changes",
+ "platform": "M5",
+ "suite": "bench"
+}

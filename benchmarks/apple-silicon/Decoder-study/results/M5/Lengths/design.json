@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "XRWK",
+   "task": "bench"
+  },
+  {
+   "order": "KWRX",
+   "task": "bench"
+  },
+  {
+   "order": "RKXW",
+   "task": "bench"
+  },
+  {
+   "order": "WXKR",
+   "task": "bench"
+  },
+  {
+   "order": "KXWR",
+   "task": "bench"
+  },
+  {
+   "order": "XRKW",
+   "task": "bench"
+  },
+  {
+   "order": "WKRX",
+   "task": "bench"
+  },
+  {
+   "order": "RWXK",
+   "task": "bench"
+  }
+ ],
+ "commitment": "d0a97d910a387b08e9b87f3e574ab4674a4fd1fadf1ea4974014c6843d3066e3",
+ "first": 0,
+ "name": "Lengths",
+ "platform": "M5",
+ "suite": "bench"
+}

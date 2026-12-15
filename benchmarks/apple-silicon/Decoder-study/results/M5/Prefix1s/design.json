@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "RP",
+   "task": "live1s3"
+  },
+  {
+   "order": "PR",
+   "task": "live1s0"
+  },
+  {
+   "order": "RP",
+   "task": "live1s4"
+  },
+  {
+   "order": "PR",
+   "task": "live1s2"
+  },
+  {
+   "order": "RP",
+   "task": "live1s7"
+  },
+  {
+   "order": "PR",
+   "task": "live1s5"
+  },
+  {
+   "order": "RP",
+   "task": "live1s1"
+  },
+  {
+   "order": "PR",
+   "task": "live1s6"
+  }
+ ],
+ "commitment": "4f7639f970829f9a987950659f8028837d38a2fcadfaeff982b411a01b79c4da",
+ "first": 0,
+ "name": "Prefix1s",
+ "platform": "M5",
+ "suite": "live1s#"
+}

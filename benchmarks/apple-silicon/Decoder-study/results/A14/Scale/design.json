@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "SL",
+   "task": "packSet5"
+  },
+  {
+   "order": "LS",
+   "task": "packSet0"
+  },
+  {
+   "order": "SL",
+   "task": "packSet4"
+  },
+  {
+   "order": "LS",
+   "task": "packSet3"
+  },
+  {
+   "order": "SL",
+   "task": "packSet7"
+  },
+  {
+   "order": "LS",
+   "task": "packSet2"
+  },
+  {
+   "order": "LS",
+   "task": "packSet6"
+  },
+  {
+   "order": "SL",
+   "task": "packSet1"
+  }
+ ],
+ "commitment": "354f69a05aed9519c36ca6b5d58264a470e8238571b72b7424de31543600f475",
+ "first": 0,
+ "name": "Scale",
+ "platform": "A14",
+ "suite": "packSet#"
+}

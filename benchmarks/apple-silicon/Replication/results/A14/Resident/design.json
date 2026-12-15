@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "OWTN",
+   "task": "bench"
+  },
+  {
+   "order": "WNOT",
+   "task": "bench"
+  },
+  {
+   "order": "TONW",
+   "task": "bench"
+  },
+  {
+   "order": "NTWO",
+   "task": "bench"
+  },
+  {
+   "order": "NTWO",
+   "task": "bench"
+  },
+  {
+   "order": "TONW",
+   "task": "bench"
+  },
+  {
+   "order": "OWTN",
+   "task": "bench"
+  },
+  {
+   "order": "WNOT",
+   "task": "bench"
+  }
+ ],
+ "commitment": "d2310b614697ac0e14406288e8a87b049068fd5018d4aa297ad2599f4b5a3f7a",
+ "first": 0,
+ "name": "Resident",
+ "platform": "A14",
+ "suite": "bench"
+}

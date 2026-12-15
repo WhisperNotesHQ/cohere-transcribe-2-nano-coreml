@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "UWOT",
+   "task": "bench"
+  },
+  {
+   "order": "TOWU",
+   "task": "bench"
+  },
+  {
+   "order": "WTUO",
+   "task": "bench"
+  },
+  {
+   "order": "OUTW",
+   "task": "bench"
+  },
+  {
+   "order": "UWOT",
+   "task": "bench"
+  },
+  {
+   "order": "OUTW",
+   "task": "bench"
+  },
+  {
+   "order": "WTUO",
+   "task": "bench"
+  },
+  {
+   "order": "TOWU",
+   "task": "bench"
+  }
+ ],
+ "commitment": "657920e5eb2e3f77497583ae6451099f22af1723172c1fa0408890631af56035",
+ "first": 0,
+ "name": "Host",
+ "platform": "M5",
+ "suite": "bench"
+}

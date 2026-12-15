@@ -1,0 +1,41 @@
+{
+ "blocks": [
+  {
+   "order": "MOKQ",
+   "task": "packLong"
+  },
+  {
+   "order": "KMQO",
+   "task": "packLong"
+  },
+  {
+   "order": "QKOM",
+   "task": "packLong"
+  },
+  {
+   "order": "OQMK",
+   "task": "packLong"
+  },
+  {
+   "order": "QOMK",
+   "task": "packLong"
+  },
+  {
+   "order": "MQKO",
+   "task": "packLong"
+  },
+  {
+   "order": "OKQM",
+   "task": "packLong"
+  },
+  {
+   "order": "KMOQ",
+   "task": "packLong"
+  }
+ ],
+ "commitment": "d976e88aee7f663c8856d6c11b0fb4f06a668894bf1d593b5ac4a11b94b7d196",
+ "first": 0,
+ "name": "Long",
+ "platform": "M5",
+ "suite": "packLong"
+}

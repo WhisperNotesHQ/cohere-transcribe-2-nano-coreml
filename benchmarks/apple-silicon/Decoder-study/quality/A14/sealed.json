@@ -1,0 +1,10 @@
+{
+ "arms": "Ax",
+ "files": {
+  "differences.csv": "1248e42c40f033b0410112cac238b70c6d0256a407d2f8e3cfdb2990028bfa10",
+  "paired-errors.csv": "15aaef819f2cbf1f0757a935ac6f8058f9ce1d49a5505efa9266c5590e8c6e9d",
+  "rates.csv": "01a7a2e19a262a529382dfed5eccad52b1b702b25b08a551781beb53ee6a3424",
+  "scores.csv": "525851248bbca0c05325e6116f5a8c686d932e1e687d890f9dc2920c3e585a24"
+ },
+ "numpy": "2.2.6"
+}

@@ -1,0 +1,2018 @@
+[
+ {
+  "file": "confirm00ar.pcm",
+  "frames": 170880,
+  "id": "confirm00ar",
+  "lang": "ar",
+  "ref": "ff44ffde9f3a1b67c3d82161485d16490351b7374ef4701f21fabd1da14b1108",
+  "sha256": "652383d09c00b601522ca0b1583c5678e7f16314d3c575e8b878c71cfad38039",
+  "source": "ar_eg/0130"
+ },
+ {
+  "file": "confirm00de.pcm",
+  "frames": 154560,
+  "id": "confirm00de",
+  "lang": "de",
+  "ref": "b6e466bbd8e2313991c133a2e54fc68748ccfc45c579141878871ae70e540da8",
+  "sha256": "a8559c5da7ef90854d483291546dd43594779c20ad56a50c7e04960d9637f27b",
+  "source": "de_de/0048"
+ },
+ {
+  "file": "confirm00el.pcm",
+  "frames": 91200,
+  "id": "confirm00el",
+  "lang": "el",
+  "ref": "8be4963dd54adbecd433a6bb6d3a71c520693b13858a5a4763fabb4f014949a8",
+  "sha256": "bffbc23c208c49f564669a4f0230a5f1eb581a1e702fd74a9bddc50ff6a946a3",
+  "source": "el_gr/0034"
+ },
+ {
+  "file": "confirm00en.pcm",
+  "frames": 155840,
+  "id": "confirm00en",
+  "lang": "en",
+  "ref": "2a879e585bd3988aa10dc6de4198026b740567ca39283e6e5f64106928dea722",
+  "sha256": "f5fdc86b679ffb33ffa9fa997de8634b2172941052929d35ef9697cb8e1257a7",
+  "source": "en_us/0123"
+ },
+ {
+  "file": "confirm00es.pcm",
+  "frames": 162240,
+  "id": "confirm00es",
+  "lang": "es",
+  "ref": "5aa966ba1afc25a309a6e881a7ba976c4d5d5a27e3fa9b37d784edb02cd0f129",
+  "sha256": "9bc7001d3abf05e99cc4d96fa7a0b749174143d6371378bec9638f5a0853fa10",
+  "source": "es_419/0150"
+ },
+ {
+  "file": "confirm00fr.pcm",
+  "frames": 148800,
+  "id": "confirm00fr",
+  "lang": "fr",
+  "ref": "db1149a86327655aa56069b5b2cb16218afe05ff7fac5d29bf9366aecf6c575d",
+  "sha256": "b58322e618dcdb61c9a4f874aa04dd5c997a8cb4c2efcd74e9d454fdb21f364b",
+  "source": "fr_fr/0069"
+ },
+ {
+  "file": "confirm00it.pcm",
+  "frames": 216960,
+  "id": "confirm00it",
+  "lang": "it",
+  "ref": "6a09f431f2400d0b9efe51a661a36caf6c35164bc2686305bae7f191153a864e",
+  "sha256": "d61afc06021494080ec2efdcaf1a09ceaa56711a3877596760fc9f3c65e155cc",
+  "source": "it_it/0076"
+ },
+ {
+  "file": "confirm00ja.pcm",
+  "frames": 218880,
+  "id": "confirm00ja",
+  "lang": "ja",
+  "ref": "1b501ea78f437cff765a3454af0e4e7c4b850ff9d1f7cfe173a894b112acb8d9",
+  "sha256": "80eae3fc42ac898f32d1ac70a587db3ceecd9a358f3b639d2261f09c295142d7",
+  "source": "ja_jp/0028"
+ },
+ {
+  "file": "confirm00ko.pcm",
+  "frames": 162240,
+  "id": "confirm00ko",
+  "lang": "ko",
+  "ref": "4b7ed762ed64235b8740ab3edfc8b85e05ca42fbae8d1139c7a35ab3d35cd17d",
+  "sha256": "e5289a681d05d96d79e0ea6f8af2b2c4f77d7770391332e20c589f64c73c289a",
+  "source": "ko_kr/0072"
+ },
+ {
+  "file": "confirm00nl.pcm",
+  "frames": 134400,
+  "id": "confirm00nl",
+  "lang": "nl",
+  "ref": "cd52eed5e25df3d0f938e393636c83ed0dd8835ba7d14cbc32814898130bee22",
+  "sha256": "8f8a16422a51f2e7317f4d83eb6ab0410fad3a060420535933b05f37cc1d782b",
+  "source": "nl_nl/0084"
+ },
+ {
+  "file": "confirm00pl.pcm",
+  "frames": 123840,
+  "id": "confirm00pl",
+  "lang": "pl",
+  "ref": "03d0a041512e94d87558593fb80c4c06545b679c30c5bc6901e2584201ef8ac5",
+  "sha256": "be2829f0a3f1d92fc342869f4dd956e57ec1ced4049cca9bed82ae589d77792f",
+  "source": "pl_pl/0134"
+ },
+ {
+  "file": "confirm00pt.pcm",
+  "frames": 156480,
+  "id": "confirm00pt",
+  "lang": "pt",
+  "ref": "f5d30119e7c826545b97a2b35e59fbe3741a033ccfaa9b128cd3aff2aa1137fb",
+  "sha256": "951afff08d2a259a43361fb51bc41b38e10c15e6145108bf710c40c4c73c53d0",
+  "source": "pt_br/0023"
+ },
+ {
+  "file": "confirm00vi.pcm",
+  "frames": 171840,
+  "id": "confirm00vi",
+  "lang": "vi",
+  "ref": "cd97a40e21b158fd31ff1f06a30a436dadf579124c777be2c9286b34a7e80cf0",
+  "sha256": "8f5b1af3ad62d611cabf76966bc9fdaf2878e1a184fc72cea9a87d65fbf754db",
+  "source": "vi_vn/0107"
+ },
+ {
+  "file": "confirm00zh.pcm",
+  "frames": 335040,
+  "id": "confirm00zh",
+  "lang": "zh",
+  "ref": "4be3600a6e4e2d314a573b4d0a33e0a651ec0744c78fd2a1f29ccd9ced0f8378",
+  "sha256": "f3be85ccea9543b9cf3d17af02e63dd960ac22f89c62b4221d252761e43df61e",
+  "source": "cmn_hans_cn/0069"
+ },
+ {
+  "file": "confirm01ar.pcm",
+  "frames": 170880,
+  "id": "confirm01ar",
+  "lang": "ar",
+  "ref": "2640087ce2cee5911ab2f7ebaf94b0f5b3cac120b133047e12baf3614086526d",
+  "sha256": "d4cf99b62c20b69593e0fe25b055a5e91f648d7faa74f0f17fab8e8717881211",
+  "source": "ar_eg/0143"
+ },
+ {
+  "file": "confirm01de.pcm",
+  "frames": 106560,
+  "id": "confirm01de",
+  "lang": "de",
+  "ref": "a5c6404e6f51970339441ba7b990950ac07523baa0a86f0a420732de18b8efd0",
+  "sha256": "85dfb250d81e6f7fde6a7f6915b7422077efebd8b8a575f81b3e35711a9628a1",
+  "source": "de_de/0079"
+ },
+ {
+  "file": "confirm01el.pcm",
+  "frames": 127680,
+  "id": "confirm01el",
+  "lang": "el",
+  "ref": "4384b7f444279b2b1e6aeb74783d6383325c21a77b496382493cd98c32da37bc",
+  "sha256": "f5b5403f55034cf046d458ec96379b2d8cd7478b809115b0bc505d54bcfa594a",
+  "source": "el_gr/0058"
+ },
+ {
+  "file": "confirm01en.pcm",
+  "frames": 112320,
+  "id": "confirm01en",
+  "lang": "en",
+  "ref": "c984acac960347c0ab02dbb48971fe9e9d4f4be442ed424aa4d83e34822fd28d",
+  "sha256": "c5157384a8e80419d211f79afbb27cd28f8bb8d9a25895889a769a99a148ab2b",
+  "source": "en_us/0170"
+ },
+ {
+  "file": "confirm01es.pcm",
+  "frames": 140160,
+  "id": "confirm01es",
+  "lang": "es",
+  "ref": "3d65c323eb23c0cec3010e033532c4b12cf3c644ffd542eaf3326d8cee3b61c1",
+  "sha256": "c84698accbf8121a636b1534f0b6f9e19112cb0a27db4190015c54925273bc1e",
+  "source": "es_419/0140"
+ },
+ {
+  "file": "confirm01fr.pcm",
+  "frames": 172800,
+  "id": "confirm01fr",
+  "lang": "fr",
+  "ref": "e860dce21c93d420e2aff1c95cff5bd23108d1e5ccce0f2f2e1b2da6d10caf48",
+  "sha256": "b4c75ccc42c14fac5ea338f18dcd26d0c7d93067988636e9abca8ff7cdbf3552",
+  "source": "fr_fr/0046"
+ },
+ {
+  "file": "confirm01it.pcm",
+  "frames": 373440,
+  "id": "confirm01it",
+  "lang": "it",
+  "ref": "fe890aeadeca9075f5813cc78a8445ca545d2ac1f33bf914733f187b2bd3c402",
+  "sha256": "93c667cba237c2c3aee656ad1ae2926f5c1eb2dbf9dd5c9d461bf9aaf8beca18",
+  "source": "it_it/0029"
+ },
+ {
+  "file": "confirm01ja.pcm",
+  "frames": 189120,
+  "id": "confirm01ja",
+  "lang": "ja",
+  "ref": "0fc08a2ac6e2143cd4ab4d6a8116275f72429bbf01ce637ce1111c79992af9b4",
+  "sha256": "f13ae91e981fec4ff806174e98d229b882bb23876009afa1aef0a6ad0518995e",
+  "source": "ja_jp/0025"
+ },
+ {
+  "file": "confirm01ko.pcm",
+  "frames": 111360,
+  "id": "confirm01ko",
+  "lang": "ko",
+  "ref": "908d1be88951e6371dce57947805f492566e9e01b0877aeae7eac0d14d0a4fd8",
+  "sha256": "c412c0463d068c3835434a87fd0fd48650b3a97c62b1aa5db8feff30d23eb71d",
+  "source": "ko_kr/0086"
+ },
+ {
+  "file": "confirm01nl.pcm",
+  "frames": 126720,
+  "id": "confirm01nl",
+  "lang": "nl",
+  "ref": "bffb0cffc131eba096f04595ca156b206b90ae820010fbe2b2acb3c1ae4f7eef",
+  "sha256": "81a3926c8cb60306ef01e44817c76ce29c652ea2ab5d1677549b36388f5d8fc8",
+  "source": "nl_nl/0071"
+ },
+ {
+  "file": "confirm01pl.pcm",
+  "frames": 245760,
+  "id": "confirm01pl",
+  "lang": "pl",
+  "ref": "59a7c59f32c0910a07f90ddc188b978b450ecba49b4003258b2233ce6aa29a94",
+  "sha256": "bb259f7bf09f57375fcc1545bc689a71dece7264958ac7afd69279cd2852c8b7",
+  "source": "pl_pl/0050"
+ },
+ {
+  "file": "confirm01pt.pcm",
+  "frames": 139200,
+  "id": "confirm01pt",
+  "lang": "pt",
+  "ref": "1897d26d410574d52b7ddcf8239c04c694d0f16ee26afa727a498fa8ac40892a",
+  "sha256": "cb83270d685cfbeaddd5cd87d23603828d1ebe5cf8dfe03381020558f29feaae",
+  "source": "pt_br/0132"
+ },
+ {
+  "file": "confirm01vi.pcm",
+  "frames": 119040,
+  "id": "confirm01vi",
+  "lang": "vi",
+  "ref": "549927772fb4d771d114451d57023e1dff1304d39f68bded31c44acda1ee4b2d",
+  "sha256": "f67856ecdaeab6a6b7180001728160597dc7896bd122b334a80d9d924241fe60",
+  "source": "vi_vn/0069"
+ },
+ {
+  "file": "confirm01zh.pcm",
+  "frames": 182400,
+  "id": "confirm01zh",
+  "lang": "zh",
+  "ref": "ab5c94b5109e1bc968c7bda50d85a1b764221bb0d06a6e17606e81a7c9959d98",
+  "sha256": "ee10dc64ab846b7da223bceffd252e07d42b0b26114fb7d7b4a98a081e4bc349",
+  "source": "cmn_hans_cn/0106"
+ },
+ {
+  "file": "confirm02ar.pcm",
+  "frames": 218240,
+  "id": "confirm02ar",
+  "lang": "ar",
+  "ref": "3018d93c942bc15a17103745793d9fad9e794e7cbd72299388177f96fd856749",
+  "sha256": "71cbd47f5fa19a9e02c0f9af3258757c9a46caefac7f43b0ba1e2fcfc8bee2f0",
+  "source": "ar_eg/0097"
+ },
+ {
+  "file": "confirm02de.pcm",
+  "frames": 174720,
+  "id": "confirm02de",
+  "lang": "de",
+  "ref": "65c46270a27b79646a5639e683400408a413648c1be38c55c8a5ab3023b7e0ee",
+  "sha256": "af5e812dac43efccf9af977a842af25d2cd52d3e43cdf5d94c7dd4c769e9db91",
+  "source": "de_de/0008"
+ },
+ {
+  "file": "confirm02el.pcm",
+  "frames": 140160,
+  "id": "confirm02el",
+  "lang": "el",
+  "ref": "8768e1a2dfd9fc4431024414ac51eb2e1c6fe25edcddcc743711ec1ca304f4ba",
+  "sha256": "9d914cf0455115c41a4dc331b012cc0b3a780758712fae831c821b9ced4a60ef",
+  "source": "el_gr/0148"
+ },
+ {
+  "file": "confirm02en.pcm",
+  "frames": 151680,
+  "id": "confirm02en",
+  "lang": "en",
+  "ref": "8e0b15bda4a6de63334b80a356b31877538d84d2e9e1a151f56e302ff7cf8785",
+  "sha256": "f643627834716172b4d8fd97c1949ce8eb71b2d3ccaf7496a10bb1fd9a109b4d",
+  "source": "en_us/0027"
+ },
+ {
+  "file": "confirm02es.pcm",
+  "frames": 229440,
+  "id": "confirm02es",
+  "lang": "es",
+  "ref": "f0998841c43a526652133e78288d659774a37fe499895e433d9121d514055e75",
+  "sha256": "87d62c26128a4f7822e63ec89a0befc82d9145093cc04466e264436ebbc77633",
+  "source": "es_419/0132"
+ },
+ {
+  "file": "confirm02fr.pcm",
+  "frames": 129600,
+  "id": "confirm02fr",
+  "lang": "fr",
+  "ref": "ead82aa42840054d868dd3cc982687661f1eb3c7be5298ac021fad01b8d52a72",
+  "sha256": "8eb7d5b4b83ff6d9e1e25acdb9767d064ad3f1e5f97c5fe257e55c88ab7b53ce",
+  "source": "fr_fr/0154"
+ },
+ {
+  "file": "confirm02it.pcm",
+  "frames": 314880,
+  "id": "confirm02it",
+  "lang": "it",
+  "ref": "7d81e73afaa3468ebaa6c6df7982e6916cac8d99a1d615ca0c2b7f7616ff0e78",
+  "sha256": "a7458f415855f8aefe00f0469007fbe24d95452bfd10d89ea4afa83ef998a352",
+  "source": "it_it/0114"
+ },
+ {
+  "file": "confirm02ja.pcm",
+  "frames": 403200,
+  "id": "confirm02ja",
+  "lang": "ja",
+  "ref": "f02e2cd4bdd2e02c702eb8aa451769d22577aa7ccc6a7a099663df13c287c558",
+  "sha256": "f40b7f924507d273a5721d5c4d1a27635efecbd8b1f671b06d269d7d5f77d1f2",
+  "source": "ja_jp/0016"
+ },
+ {
+  "file": "confirm02ko.pcm",
+  "frames": 148800,
+  "id": "confirm02ko",
+  "lang": "ko",
+  "ref": "8969ab7ed55291c7e8143ffcfdbb3e6e00835b5a214b692c8a5c5961da193a05",
+  "sha256": "fe04edb6353a8665ff584d3b1c7d72751f132da63cdcfe459c6ff30854587fa4",
+  "source": "ko_kr/0012"
+ },
+ {
+  "file": "confirm02nl.pcm",
+  "frames": 165120,
+  "id": "confirm02nl",
+  "lang": "nl",
+  "ref": "c6f873515b0355e9f7d29acac261e4484e4eed62705b13cab8426fbacf41401b",
+  "sha256": "f05e107456e914a62ba6bb843f570004c2e91ca28c8e294eee653402d9eba038",
+  "source": "nl_nl/0175"
+ },
+ {
+  "file": "confirm02pl.pcm",
+  "frames": 97920,
+  "id": "confirm02pl",
+  "lang": "pl",
+  "ref": "25afe0c50c0e3730e35e3ed93a736703f3d526837331d78665bde9fe6e74875c",
+  "sha256": "c69a4278932c788bd493d973455b7b8ecb0836ed939a310c58cbb6fafaa106b0",
+  "source": "pl_pl/0171"
+ },
+ {
+  "file": "confirm02pt.pcm",
+  "frames": 240960,
+  "id": "confirm02pt",
+  "lang": "pt",
+  "ref": "9c8a65713bd72aff8685ff50a48265fdb88b764f5d03d0a4cfb9a9459826101d",
+  "sha256": "8282bb1311568639b639790158ba5851de072b1898a497d032948614aa171137",
+  "source": "pt_br/0031"
+ },
+ {
+  "file": "confirm02vi.pcm",
+  "frames": 378240,
+  "id": "confirm02vi",
+  "lang": "vi",
+  "ref": "8d071fc9c41e0beefbafa581d0070c8b132120ef8130c899eda97582f2d194c7",
+  "sha256": "bcde10e1a81db335e956005e1d2774c8a7722285d05a308ba83dbaa1d3f312c1",
+  "source": "vi_vn/0065"
+ },
+ {
+  "file": "confirm02zh.pcm",
+  "frames": 262720,
+  "id": "confirm02zh",
+  "lang": "zh",
+  "ref": "286bc6b12a2205d1a1ee57634e94d8a8b2fcbd5fd209eb91e80b40308d85e430",
+  "sha256": "b7a55b93a9ad0d88679aec8f29b9a651e9789f3e34b863c0f30df09ca4d22cae",
+  "source": "cmn_hans_cn/0131"
+ },
+ {
+  "file": "confirm03ar.pcm",
+  "frames": 140160,
+  "id": "confirm03ar",
+  "lang": "ar",
+  "ref": "4baed32041e0d5c0780d63a07d63843ef209dc77e142a354c8743fbc433e6dce",
+  "sha256": "ff2c8f37c4b5840ef5de8bfb47a008b02aad354c97b1e63070a77e2d59667390",
+  "source": "ar_eg/0077"
+ },
+ {
+  "file": "confirm03de.pcm",
+  "frames": 167040,
+  "id": "confirm03de",
+  "lang": "de",
+  "ref": "39af525ef32b771766ff6f11e1ed0860317a7f0d487c262dbd754e94145a7a66",
+  "sha256": "a19dea4ecb8f638302e7ceb57f561d20e6e7276a02c38e5f77a6396992337a77",
+  "source": "de_de/0089"
+ },
+ {
+  "file": "confirm03el.pcm",
+  "frames": 182400,
+  "id": "confirm03el",
+  "lang": "el",
+  "ref": "788d57e46e6397179c632ce77c9429cc12782d6130a8cdbad1585cd98f2e7191",
+  "sha256": "df3e187d9a8c5577767d9f8a4707ea713dd15eaa18c1fb721e86873a59bd2e29",
+  "source": "el_gr/0120"
+ },
+ {
+  "file": "confirm03en.pcm",
+  "frames": 104640,
+  "id": "confirm03en",
+  "lang": "en",
+  "ref": "d4249bb460d2ec9e4691a7727f5e4e7f148035a00844884b4558439515b02662",
+  "sha256": "9440cea9c245a0ca36be39147994a86096fabb1c1b7cbb7b2eb1ff81b39f8129",
+  "source": "en_us/0116"
+ },
+ {
+  "file": "confirm03es.pcm",
+  "frames": 355200,
+  "id": "confirm03es",
+  "lang": "es",
+  "ref": "c226a2319c9ae53d32261aaf83445acb522075607372ba3b20491b39b88e68a3",
+  "sha256": "8df55a12b521dbf7fe0cc02829dadd68eb67898ec6bb3c7d887ea439f93fd94c",
+  "source": "es_419/0022"
+ },
+ {
+  "file": "confirm03fr.pcm",
+  "frames": 272640,
+  "id": "confirm03fr",
+  "lang": "fr",
+  "ref": "f26a59f2a8a7e92dbb672d99717f03c8bad70be10b90e7561ff10f7a3e4b330b",
+  "sha256": "7e87b10f2b6210a8a017c36d309d7fab2f0aa5ca052259da2f120dba7742b39d",
+  "source": "fr_fr/0065"
+ },
+ {
+  "file": "confirm03it.pcm",
+  "frames": 134400,
+  "id": "confirm03it",
+  "lang": "it",
+  "ref": "de8a7ad9496891765f4e10fa15e157326e1d00741633dba08ce8dcad645e290d",
+  "sha256": "c4c7a854c9970884a70988ba1223c1a5ccc9470e091a817ed52466fdfb309e91",
+  "source": "it_it/0026"
+ },
+ {
+  "file": "confirm03ja.pcm",
+  "frames": 116160,
+  "id": "confirm03ja",
+  "lang": "ja",
+  "ref": "f8d2d50c8c0d85ead89634988e59a189d067c252c887b1ee75d8c563248f6084",
+  "sha256": "efdecab4ab5e4274abd2ba996341b802284a6d782b9441a321d297df04913efa",
+  "source": "ja_jp/0112"
+ },
+ {
+  "file": "confirm03ko.pcm",
+  "frames": 293760,
+  "id": "confirm03ko",
+  "lang": "ko",
+  "ref": "aeff72e3cdaaf76ef0012752becc23e30af1d5351d7d06acd3b4c0596f89dec8",
+  "sha256": "dc7d4f12efea08153de255c6d10e4e5940b9068c1ff09f8cee60969a05524ed8",
+  "source": "ko_kr/0015"
+ },
+ {
+  "file": "confirm03nl.pcm",
+  "frames": 102720,
+  "id": "confirm03nl",
+  "lang": "nl",
+  "ref": "247bd8076bdbdc11f8fbdeacc65cce90845e60018d247248f6b6dbba2e59c02a",
+  "sha256": "811d19145cb8417d2a5eab4831ed981c3e1e302674c2da4b9cf95fe2070051f6",
+  "source": "nl_nl/0177"
+ },
+ {
+  "file": "confirm03pl.pcm",
+  "frames": 165120,
+  "id": "confirm03pl",
+  "lang": "pl",
+  "ref": "4d5bf642c4b3976ab10b225452f98806244b98b2b92d381ec128eb76d05fad17",
+  "sha256": "f3fb0e0f8e8373beec56679fdcf4f4fb8fa29ef516fcc05daafd28343ec45c61",
+  "source": "pl_pl/0082"
+ },
+ {
+  "file": "confirm03pt.pcm",
+  "frames": 134400,
+  "id": "confirm03pt",
+  "lang": "pt",
+  "ref": "7202414c945e9fd3b682c19c37d774ad4add5c62a590148229c279b45331cbf8",
+  "sha256": "ab471360526efae7b931785c8eda98534c836627317f2d83544c460354b2dde6",
+  "source": "pt_br/0027"
+ },
+ {
+  "file": "confirm03vi.pcm",
+  "frames": 155520,
+  "id": "confirm03vi",
+  "lang": "vi",
+  "ref": "1ce8a73ffbc6dccf956e993ef6cc24dce436018c43535f78b107e99eec19008c",
+  "sha256": "8ac897182916f9f483ca6d4c4c6cf12c3fe7abb00ee883cb42640f1d8221aa83",
+  "source": "vi_vn/0010"
+ },
+ {
+  "file": "confirm03zh.pcm",
+  "frames": 155520,
+  "id": "confirm03zh",
+  "lang": "zh",
+  "ref": "32ffb25bdf38425376fafbb3fef0cc98488cf6ca8c3f74335523cebed8a01bb2",
+  "sha256": "b57ec4b851fb21956ba665ee271d04b1c407b48da950b863b5d8558c75ccd203",
+  "source": "cmn_hans_cn/0004"
+ },
+ {
+  "file": "confirm04ar.pcm",
+  "frames": 174720,
+  "id": "confirm04ar",
+  "lang": "ar",
+  "ref": "66f4b6891dcc49759c332b92ed1aae1e09c7505d56dc56238d088206523b94a8",
+  "sha256": "64664353f259a0abb3134efcabfb4fa5db16fb628de622902369469acbcbc69e",
+  "source": "ar_eg/0157"
+ },
+ {
+  "file": "confirm04de.pcm",
+  "frames": 270720,
+  "id": "confirm04de",
+  "lang": "de",
+  "ref": "47179a4873dd51dc8f452fd324027bcefb921cbfac8ff8d37fa7278267e944dd",
+  "sha256": "fe9b907b296b0f346f1e99ec714be74d61539eb3afd2c1f7c03c50b321b90634",
+  "source": "de_de/0121"
+ },
+ {
+  "file": "confirm04el.pcm",
+  "frames": 142080,
+  "id": "confirm04el",
+  "lang": "el",
+  "ref": "77700e5a0c2054dba29f35fc84821045ceb02776c8e4e31ea0f0922aa6b7703a",
+  "sha256": "9a76c7fa5304f80d6859845a59d467704502136509faad613a19adad1165df53",
+  "source": "el_gr/0134"
+ },
+ {
+  "file": "confirm04en.pcm",
+  "frames": 96320,
+  "id": "confirm04en",
+  "lang": "en",
+  "ref": "5f7594f7e5dbe08a4ec78368406477f51b5ea1350a655e49e58b2b8df0516ba6",
+  "sha256": "a4a0009dc0fe3adb5faf93fefbce43dcc3328160b6691dcb7d81a10cd8cceb3d",
+  "source": "en_us/0014"
+ },
+ {
+  "file": "confirm04es.pcm",
+  "frames": 224640,
+  "id": "confirm04es",
+  "lang": "es",
+  "ref": "baee04d620f9ae2270eb5ddc96120eb384239021006da7f9e276ac305b21b3d3",
+  "sha256": "841b465039dc0630ee605794598890c041200f1ef3c33bd5dfe352141c8dd406",
+  "source": "es_419/0134"
+ },
+ {
+  "file": "confirm04fr.pcm",
+  "frames": 81600,
+  "id": "confirm04fr",
+  "lang": "fr",
+  "ref": "ce6752448f2beba7915f066761d59bd1bfb355bf00e7af992f88dde557ca5b4d",
+  "sha256": "ea2221a68b833faf383957522fcb6903eed3d86f2dbb0887db7af152781b2b00",
+  "source": "fr_fr/0028"
+ },
+ {
+  "file": "confirm04it.pcm",
+  "frames": 478080,
+  "id": "confirm04it",
+  "lang": "it",
+  "ref": "b9395793304463540ea13f1cfb6309358c83345e87351ed7e994daead8cc6649",
+  "sha256": "f532fd57444f0bcee6c6a2c756512554c688b9a9c953e0d5d84b6eadf7c4e8ea",
+  "source": "it_it/0047"
+ },
+ {
+  "file": "confirm04ja.pcm",
+  "frames": 126720,
+  "id": "confirm04ja",
+  "lang": "ja",
+  "ref": "61cbbc376d29526974981f61932f368a130df1ab04d464c50123404b029ab936",
+  "sha256": "c815118e56551c681b0a52cd285cacf3ff2652a373f0eb0d784572e8c7b511a3",
+  "source": "ja_jp/0109"
+ },
+ {
+  "file": "confirm04ko.pcm",
+  "frames": 191040,
+  "id": "confirm04ko",
+  "lang": "ko",
+  "ref": "a4cfe87f80cbe737085199504b69dbda561c688964143fd39db6322bfa81d84d",
+  "sha256": "a83fa48c7722a1e751bcf10eaccf03fef09bf224b6e4608a59eec723f66157f2",
+  "source": "ko_kr/0048"
+ },
+ {
+  "file": "confirm04nl.pcm",
+  "frames": 178560,
+  "id": "confirm04nl",
+  "lang": "nl",
+  "ref": "08349b8cb53754af3c4c013c5f1c8d0df3b74a92f8d47a648098187d6869b8b8",
+  "sha256": "5cef4001a84744313e0a832f075ce1a0cb1dcd10cdd2dbd1cdaae663b95204fe",
+  "source": "nl_nl/0018"
+ },
+ {
+  "file": "confirm04pl.pcm",
+  "frames": 189120,
+  "id": "confirm04pl",
+  "lang": "pl",
+  "ref": "d73e2eda235015e2f6254dd5d0ec8531d2973085b874fcd06c76e1e0db619e95",
+  "sha256": "5f8b5642690579f2084b7e6dbfd263a5d236be293bd588896da383e46b496f21",
+  "source": "pl_pl/0123"
+ },
+ {
+  "file": "confirm04pt.pcm",
+  "frames": 113280,
+  "id": "confirm04pt",
+  "lang": "pt",
+  "ref": "a60fcf725c2eac02e4064607aa90455af97ee5607b4707447a74d5611c5c78b9",
+  "sha256": "ea7f7c3d8702daa79a11bd14081f882a07b8977d9c6571271bdaf40470c0fe2a",
+  "source": "pt_br/0136"
+ },
+ {
+  "file": "confirm04vi.pcm",
+  "frames": 195840,
+  "id": "confirm04vi",
+  "lang": "vi",
+  "ref": "174f736d7fa5c258a0bfceae35885f0a7cdbe4574f9900a3db63ea3a3b0ca83d",
+  "sha256": "c116e2fd55a1d0b40f4d9b26405e61631c35c0cf889286c4db55da21740482b9",
+  "source": "vi_vn/0090"
+ },
+ {
+  "file": "confirm04zh.pcm",
+  "frames": 259200,
+  "id": "confirm04zh",
+  "lang": "zh",
+  "ref": "1cea0dd80df32994f7f3dabe9df19bd098a6ff1d9751c80b2501c197d10cfff7",
+  "sha256": "ab31feb7557b8c6f37519252b4f8505dd52d0b38ebb022ddfe3e253a6d53de80",
+  "source": "cmn_hans_cn/0046"
+ },
+ {
+  "file": "confirm05ar.pcm",
+  "frames": 153920,
+  "id": "confirm05ar",
+  "lang": "ar",
+  "ref": "68e9729e6f854b0a0657c20d1533860be63db55af4a08748cd5797ac9e8c1fe1",
+  "sha256": "7a8b7999dc50a13ff73893e65cf698f3408f85913eaefc0cb558cff202711109",
+  "source": "ar_eg/0095"
+ },
+ {
+  "file": "confirm05de.pcm",
+  "frames": 280320,
+  "id": "confirm05de",
+  "lang": "de",
+  "ref": "136f1a825aeb96a40853ef5e2daa84a8ac71212c490c78936f9866a2cfe7cab8",
+  "sha256": "f6c1e23c3e43de96f2f2763693c489adc948e718adcf5ccff06be3b3d0fcb172",
+  "source": "de_de/0070"
+ },
+ {
+  "file": "confirm05el.pcm",
+  "frames": 153600,
+  "id": "confirm05el",
+  "lang": "el",
+  "ref": "86a999608e0e55c4d8d241101be7c8a78f32f3e1ccc7ea8629099133be69d98d",
+  "sha256": "a19761f082f53efb35585b43cbcf630efd9834ed49177eea5630c1840c4eb7e5",
+  "source": "el_gr/0085"
+ },
+ {
+  "file": "confirm05en.pcm",
+  "frames": 175360,
+  "id": "confirm05en",
+  "lang": "en",
+  "ref": "1424cd2b60126dee77348260939e96b97336fbf45a28ad883322f0c4253addce",
+  "sha256": "d2e698b7aa932c67092d87b3824306bca6245ac4c41825634390d871e7766e82",
+  "source": "en_us/0017"
+ },
+ {
+  "file": "confirm05es.pcm",
+  "frames": 168960,
+  "id": "confirm05es",
+  "lang": "es",
+  "ref": "cf1c3de74b08e5f0f1bea7e0efad1056bce8c48bbc2b4a1fa2156a4e4f90aeb2",
+  "sha256": "9336f3b9422c726c8ac24edbb1df8a8bbcc66a73057237c1ed16188e59aa0c56",
+  "source": "es_419/0144"
+ },
+ {
+  "file": "confirm05fr.pcm",
+  "frames": 172800,
+  "id": "confirm05fr",
+  "lang": "fr",
+  "ref": "db0b10fe205719c57886396259df5451ab45b128f8b1e9b14e8cb7035c4f697a",
+  "sha256": "b8d6a9d81ecf55dffae53cc4f0c359c9ae033df1032fec00b875c64e2eabeb6c",
+  "source": "fr_fr/0141"
+ },
+ {
+  "file": "confirm05it.pcm",
+  "frames": 460800,
+  "id": "confirm05it",
+  "lang": "it",
+  "ref": "f48f1539a5b92186debae2e7a78dcf6b9409df1090cb3263349e90eae2f4528c",
+  "sha256": "b1b6ce530fab3f13fbaa48d19a54a038a97caaabe3d75731cd36710c4e50afd1",
+  "source": "it_it/0033"
+ },
+ {
+  "file": "confirm05ja.pcm",
+  "frames": 246720,
+  "id": "confirm05ja",
+  "lang": "ja",
+  "ref": "448403084f4aae682e7ad9cf6ab525c07f8a4aac3cd3c0135d2c48c98c7df4ec",
+  "sha256": "830a3fa72e182f8aa55021a0f2ad4caccfa5641e7d3f8745084969b297022d76",
+  "source": "ja_jp/0036"
+ },
+ {
+  "file": "confirm05ko.pcm",
+  "frames": 144000,
+  "id": "confirm05ko",
+  "lang": "ko",
+  "ref": "27d5c77b645f4e1ed8187733b6b5a4c7af75b5df7b07ed2e15db8886c3f3b374",
+  "sha256": "c6c466b59ae9e9851b687f37ca9c90da6aab071e9965b5a6fcb3ab49af79f61c",
+  "source": "ko_kr/0140"
+ },
+ {
+  "file": "confirm05nl.pcm",
+  "frames": 118080,
+  "id": "confirm05nl",
+  "lang": "nl",
+  "ref": "78b12f979c0439d455789ff9df1932334946cc78427238560ec6dca14fa870df",
+  "sha256": "85e0612e6fb46aede0646d5b40e4fae89fca0fb12fea41815094128a03cf261a",
+  "source": "nl_nl/0100"
+ },
+ {
+  "file": "confirm05pl.pcm",
+  "frames": 117120,
+  "id": "confirm05pl",
+  "lang": "pl",
+  "ref": "5fcf3210b598b7e140ff71aeefa83fcc6894eeaccceab88cceb08d870ecd4f04",
+  "sha256": "bdc4107242138a015c024ac5fa5b2586d3ba58c181eae3aa62c6f343a72e426a",
+  "source": "pl_pl/0170"
+ },
+ {
+  "file": "confirm05pt.pcm",
+  "frames": 161280,
+  "id": "confirm05pt",
+  "lang": "pt",
+  "ref": "54bda6e49b11e72b185dd5857dd5c406c0b9547b0954ac797caa3bd3ab51e26f",
+  "sha256": "c59957580a9b6deb8e1bc3d393ba553cdab5a2b78836604a449f890aff9e794f",
+  "source": "pt_br/0133"
+ },
+ {
+  "file": "confirm05vi.pcm",
+  "frames": 114240,
+  "id": "confirm05vi",
+  "lang": "vi",
+  "ref": "899a5224d1522f4f1aaccd517185e1baebd0af6aa6eb722f3edfd328c19b5203",
+  "sha256": "e4dae02075718b2c5da8863d027b63f22a61546a96ce4053785f4c00cd7ecc05",
+  "source": "vi_vn/0008"
+ },
+ {
+  "file": "confirm05zh.pcm",
+  "frames": 166080,
+  "id": "confirm05zh",
+  "lang": "zh",
+  "ref": "9161ffab3320a14eab43f654add3711eeee841bad0a6ff1ec0c879e5125e41e4",
+  "sha256": "f1707d2258f3c60f390acc72c943b4d69d711780252f79196171b18bb995ad41",
+  "source": "cmn_hans_cn/0042"
+ },
+ {
+  "file": "confirm06ar.pcm",
+  "frames": 159360,
+  "id": "confirm06ar",
+  "lang": "ar",
+  "ref": "e7b85dd54a797eec989579821411dda88bc752d5ae25948c55456166ae186418",
+  "sha256": "854f19039c3c19be424e68a63d9e5d8f77ea503855ac112b81d0998cc4e3535e",
+  "source": "ar_eg/0153"
+ },
+ {
+  "file": "confirm06de.pcm",
+  "frames": 252480,
+  "id": "confirm06de",
+  "lang": "de",
+  "ref": "bf952d056b09a50d542853ddbf7db6a0aa493db3660a6f264f18530c9c13a5a7",
+  "sha256": "9a310dd0d83abf960b63abc03b6626fb86bd549443383a0299f58f1e4887f61f",
+  "source": "de_de/0135"
+ },
+ {
+  "file": "confirm06el.pcm",
+  "frames": 128640,
+  "id": "confirm06el",
+  "lang": "el",
+  "ref": "c2d8432621c47602fda03b230f8b6faacad7765408ea0af75110f82e00e3ec5e",
+  "sha256": "ca898ca4f21a081940213090a6682613457abd2e007063b66dce370a3bd38ecd",
+  "source": "el_gr/0040"
+ },
+ {
+  "file": "confirm06en.pcm",
+  "frames": 110400,
+  "id": "confirm06en",
+  "lang": "en",
+  "ref": "352682f5be8499491bdde56e797d71a62e44b8bb17d37106cbdf7053b9bae23e",
+  "sha256": "4c99f11a0157f91d972861ab09f712dd1920e057201d212fb380876897b58630",
+  "source": "en_us/0104"
+ },
+ {
+  "file": "confirm06es.pcm",
+  "frames": 261120,
+  "id": "confirm06es",
+  "lang": "es",
+  "ref": "665616994924df359c5c3159a014a3c75b437eec1aec2d15114ffa3eb8b72fc7",
+  "sha256": "82f6c47dcbe69cc5fac10b94f0afb76c6d970b37658e9252c2a310b7fae6f0a2",
+  "source": "es_419/0028"
+ },
+ {
+  "file": "confirm06fr.pcm",
+  "frames": 158400,
+  "id": "confirm06fr",
+  "lang": "fr",
+  "ref": "ad6214726c28088fef851fba7c3ebecea705d7cd731b32a8add08ca518cccc99",
+  "sha256": "675a1e40c0c8dd2e9968ac41e1d7d74c7e20499a2d263c8d020b5921dad48909",
+  "source": "fr_fr/0118"
+ },
+ {
+  "file": "confirm06it.pcm",
+  "frames": 146880,
+  "id": "confirm06it",
+  "lang": "it",
+  "ref": "8d2ebdc09f9e0067dbc59abac24067e1129bf76c6a3afa11fe7fecb86c54ffc0",
+  "sha256": "af893e22879631ec23f31bef7144607469fd311f37e482552947b98f08176b21",
+  "source": "it_it/0032"
+ },
+ {
+  "file": "confirm06ja.pcm",
+  "frames": 207360,
+  "id": "confirm06ja",
+  "lang": "ja",
+  "ref": "1bc495d3c5230d6a41a6e71b07b4d98a7acdea5c8fb05c5644706de710f9f077",
+  "sha256": "7beefc8e45b475fa04bebedfdd4d02dd76c3d1cbf9e159ca7ced701d72904a6e",
+  "source": "ja_jp/0067"
+ },
+ {
+  "file": "confirm06ko.pcm",
+  "frames": 101760,
+  "id": "confirm06ko",
+  "lang": "ko",
+  "ref": "a2875e332f75b609a741e17aee301944e0bd47b502188d0012b56da0435ae32a",
+  "sha256": "d81f703d1342e635eec5b4b46a65fdce6b4065ba5cf81d575d9dd80ee222c453",
+  "source": "ko_kr/0063"
+ },
+ {
+  "file": "confirm06nl.pcm",
+  "frames": 291840,
+  "id": "confirm06nl",
+  "lang": "nl",
+  "ref": "663b81986de39370457b0669224860d03f47cca3ba4b68d6fab57871c2a60003",
+  "sha256": "a4ce257a83250b7ee8e69a53e43f4ebba17c84c5840f761ab1ac9175a502651f",
+  "source": "nl_nl/0082"
+ },
+ {
+  "file": "confirm06pl.pcm",
+  "frames": 132480,
+  "id": "confirm06pl",
+  "lang": "pl",
+  "ref": "abab9aebf2b1f1cf84a68e53ea9235687948ed6150ab3a1949cbe37d375e17b0",
+  "sha256": "871ecf0be471fe0e79a9b219f5f8df37dff04f44a231c1eb7b9c6fa8763cea5f",
+  "source": "pl_pl/0163"
+ },
+ {
+  "file": "confirm06pt.pcm",
+  "frames": 253440,
+  "id": "confirm06pt",
+  "lang": "pt",
+  "ref": "68f8d0d48eab2f88c969b339e8f0c57e587a6701f81c9df630d96e00c75d2c29",
+  "sha256": "6f36810301decd2e21fc09a82875dc28c16ef14a7d1f44fbe03f523301877054",
+  "source": "pt_br/0073"
+ },
+ {
+  "file": "confirm06vi.pcm",
+  "frames": 146880,
+  "id": "confirm06vi",
+  "lang": "vi",
+  "ref": "4ea52e24f0498385777c78e8d6d3e7869561fe64669bb98585b9aa86a51fec7c",
+  "sha256": "77eb36bea95ca3a4145144ad2e12a8b15617af1c90c5a77b04030ee26850d87f",
+  "source": "vi_vn/0027"
+ },
+ {
+  "file": "confirm06zh.pcm",
+  "frames": 234240,
+  "id": "confirm06zh",
+  "lang": "zh",
+  "ref": "28abd5672213f6d54faf52753891a9833e925b7c4fb340fdf093f009a16937ed",
+  "sha256": "cfd6b4c2022c5d0d8e803ffd63011e641d14c94815b891b3ed631d25988cb47e",
+  "source": "cmn_hans_cn/0078"
+ },
+ {
+  "file": "confirm07ar.pcm",
+  "frames": 159360,
+  "id": "confirm07ar",
+  "lang": "ar",
+  "ref": "b2f4a2d2ecd832ffbfd9b90b9adb6ef540e8e35ae34e156b396aa1463a309c37",
+  "sha256": "e50d973f4e37ba10ef56ca27d71958797a768e683eada37915d8b04ea2d17e03",
+  "source": "ar_eg/0048"
+ },
+ {
+  "file": "confirm07de.pcm",
+  "frames": 240000,
+  "id": "confirm07de",
+  "lang": "de",
+  "ref": "0afc6cc1d76696ec1d0ab15cea91ff5da0fb7feeb7391fe3cea1017c149839fa",
+  "sha256": "d4ebd9756d70418137f3097cd4f1248614eef1120fcc19de2992ac1499e82131",
+  "source": "de_de/0138"
+ },
+ {
+  "file": "confirm07el.pcm",
+  "frames": 130560,
+  "id": "confirm07el",
+  "lang": "el",
+  "ref": "46871a737379523cd5ec16dc1184aafcaafe87eb63f4559850f85d56f19d8bc9",
+  "sha256": "829ad67139a7ce43354445ea4eef2a64a839f3d060c9dd97ce61a8ebf9eea7a5",
+  "source": "el_gr/0123"
+ },
+ {
+  "file": "confirm07en.pcm",
+  "frames": 183680,
+  "id": "confirm07en",
+  "lang": "en",
+  "ref": "a1f960cd2c8377769dd2cbb118abb367a5b75dd3a885d8478e8d27dacc3f913b",
+  "sha256": "ea4aac2883d261e8b3c00465e2d0fa1624709cf6c959c6152396d42c4e92a035",
+  "source": "en_us/0136"
+ },
+ {
+  "file": "confirm07es.pcm",
+  "frames": 182400,
+  "id": "confirm07es",
+  "lang": "es",
+  "ref": "ea71ef9e0e6e25ad383112b127ff54a3a3987f78bd93fd2587adaf2d99e43bc1",
+  "sha256": "6e7933cf9df87df8fd4115cf44ffcf758967254bd71686aa5611a576640d7a33",
+  "source": "es_419/0077"
+ },
+ {
+  "file": "confirm07fr.pcm",
+  "frames": 120000,
+  "id": "confirm07fr",
+  "lang": "fr",
+  "ref": "fd36e34a18f373ff4a125f7ab612442689f99034ad9e360c6329ee3ae2031ee8",
+  "sha256": "ad39e6642211a167f5157153b0aaef5c81f1f33307519b2d86e6565bb025bc04",
+  "source": "fr_fr/0099"
+ },
+ {
+  "file": "confirm07it.pcm",
+  "frames": 211200,
+  "id": "confirm07it",
+  "lang": "it",
+  "ref": "c74b1c3d8cab38131c5e57e64c6bfe192d79ab9ae85f1acff10508ba482abacb",
+  "sha256": "b35ec553a9804bfc00c3f9c3294bacb95edec7b6674c40e9b8ae5ff49728bd5a",
+  "source": "it_it/0018"
+ },
+ {
+  "file": "confirm07ja.pcm",
+  "frames": 197760,
+  "id": "confirm07ja",
+  "lang": "ja",
+  "ref": "acd16bcdad010ea2300b12c350b0893c3b2844ab75c7328dc6730a737d6f5026",
+  "sha256": "9a8023418602579013d8ce1f789a9f834b77bb7cb29c940c4308a9a370eaaa5a",
+  "source": "ja_jp/0113"
+ },
+ {
+  "file": "confirm07ko.pcm",
+  "frames": 117120,
+  "id": "confirm07ko",
+  "lang": "ko",
+  "ref": "e760e303c099b71325295a6754db8e93665d65d54b859222fe3089befd6997dd",
+  "sha256": "fdbab3a595178d1777760cc81d57f77fc85e3639e404febf327d5126d3172864",
+  "source": "ko_kr/0003"
+ },
+ {
+  "file": "confirm07nl.pcm",
+  "frames": 107520,
+  "id": "confirm07nl",
+  "lang": "nl",
+  "ref": "55be78a5e00d8bab93a1197c2eb8afd1b4eba305bc7ac3984c721a3a18202eea",
+  "sha256": "5e2068ee14052acb724ca7a1f9745ff10bf92e3121d992c7276714e88a74bd2e",
+  "source": "nl_nl/0031"
+ },
+ {
+  "file": "confirm07pl.pcm",
+  "frames": 131520,
+  "id": "confirm07pl",
+  "lang": "pl",
+  "ref": "d2ee88d2b84a3085243baecd504455f5fc5437f30af7b5f20ea8ddaeecb9bbbb",
+  "sha256": "ff18cc702bc845e39d28376d37e59e924dcf6804ff24586d1f86b0c15fa60766",
+  "source": "pl_pl/0035"
+ },
+ {
+  "file": "confirm07pt.pcm",
+  "frames": 134400,
+  "id": "confirm07pt",
+  "lang": "pt",
+  "ref": "905b5bac8d69bc1c46de56a35aea9043283281a4405b176073a13e9662ee234e",
+  "sha256": "9b3060d43b8b7ee5f23ce2a241189c378bccf67b59fd428cc870b76b79d3ec79",
+  "source": "pt_br/0048"
+ },
+ {
+  "file": "confirm07vi.pcm",
+  "frames": 208320,
+  "id": "confirm07vi",
+  "lang": "vi",
+  "ref": "9f912b359b098f87be722df7d7048eff43b01848fd6fe15390bd0a39a09a8e65",
+  "sha256": "ae3e78f93aea3791efa174ad421ff6afae7262f7750c22889c710f7313000a4d",
+  "source": "vi_vn/0043"
+ },
+ {
+  "file": "confirm07zh.pcm",
+  "frames": 96960,
+  "id": "confirm07zh",
+  "lang": "zh",
+  "ref": "48dd23bde9e5a550485259d30453d4814dd7b50eb5d6aa867c0a576dd5dbc35f",
+  "sha256": "e7d5f720cb223100d3231a3869ece43b95305d25a3f82b8b4ec597d0f1988408",
+  "source": "cmn_hans_cn/0035"
+ },
+ {
+  "file": "confirm08ar.pcm",
+  "frames": 157440,
+  "id": "confirm08ar",
+  "lang": "ar",
+  "ref": "1ef02ce2ec08fdd34e09226b4648308b861d53fb0e88fbe33497e70b92153aa5",
+  "sha256": "f45f9f8a58f3ddb5592b68f9e46bd8cc982867e9bcae3b975f68676959dd419e",
+  "source": "ar_eg/0030"
+ },
+ {
+  "file": "confirm08de.pcm",
+  "frames": 425280,
+  "id": "confirm08de",
+  "lang": "de",
+  "ref": "e3651198cebdeb020c9936c34e5d739cee62063375f537ded4ae61042de8ee6b",
+  "sha256": "e233bc5fb8bd86c4671a50db512a05f4b90b86fb172eaa407db55ba8effd955a",
+  "source": "de_de/0009"
+ },
+ {
+  "file": "confirm08el.pcm",
+  "frames": 234240,
+  "id": "confirm08el",
+  "lang": "el",
+  "ref": "46c868f49a203ef09aacca1bd02192affc3ec5dd2bde111f8184118b33594a4f",
+  "sha256": "ce4ba4c6fcc25a879b0bbb6c7dc10a18d3f543ecf5bfd007c08e6becae8fd2dd",
+  "source": "el_gr/0059"
+ },
+ {
+  "file": "confirm08en.pcm",
+  "frames": 125760,
+  "id": "confirm08en",
+  "lang": "en",
+  "ref": "c7a36ce7dc20063d6740cdb94b1f8086a38d0823641a03dc2bcab2652e3f5c17",
+  "sha256": "7c4560a701a46458a6158610e3fc826bab952eccc30dca9ea79c6ea3e3ed3684",
+  "source": "en_us/0030"
+ },
+ {
+  "file": "confirm08es.pcm",
+  "frames": 243840,
+  "id": "confirm08es",
+  "lang": "es",
+  "ref": "8b0490e810af19aef4dc26082e9acf32322b1d4c6a99ff886f63d445ad9ea613",
+  "sha256": "dfaaabc23a018b7f34ef0af2252a9af32bfbd7fe472fbc1890427daf9382d614",
+  "source": "es_419/0065"
+ },
+ {
+  "file": "confirm08fr.pcm",
+  "frames": 301440,
+  "id": "confirm08fr",
+  "lang": "fr",
+  "ref": "0015115d922ddf565297a461ce26ee49d7d8699513f6309b0767880f740b5553",
+  "sha256": "79d8eaf7f47253d017130933f977683ffdcea60b83de5bb6d67270dd088ce8e0",
+  "source": "fr_fr/0068"
+ },
+ {
+  "file": "confirm08it.pcm",
+  "frames": 296640,
+  "id": "confirm08it",
+  "lang": "it",
+  "ref": "8e34cd30227d0558c8e181787e3512dea0f5c2ccd986d3168f24ccd66904da0d",
+  "sha256": "91a38fba0847f161fd4fce4172228bdd5138c904a1f6924c539b7687c05339eb",
+  "source": "it_it/0063"
+ },
+ {
+  "file": "confirm08ja.pcm",
+  "frames": 134400,
+  "id": "confirm08ja",
+  "lang": "ja",
+  "ref": "b4e8984c8c5ab4d62c20518231887ae6ee0d43e23375317f817c51cd9b2c0978",
+  "sha256": "c0a991a18d4caa0f1c9f74e80af1202e52dd3468795e636d5673a1a1b3937a50",
+  "source": "ja_jp/0052"
+ },
+ {
+  "file": "confirm08ko.pcm",
+  "frames": 230400,
+  "id": "confirm08ko",
+  "lang": "ko",
+  "ref": "d9c9054df75cf6eba987cb2e3b3f99c1b5f7311b409cfb7791b5e9976775c265",
+  "sha256": "d5658c1cee3275bcb645c51b4fcfb061771f4b7870de80c0f642fb25313da089",
+  "source": "ko_kr/0011"
+ },
+ {
+  "file": "confirm08nl.pcm",
+  "frames": 108480,
+  "id": "confirm08nl",
+  "lang": "nl",
+  "ref": "9af5f9ee1cd08780949e90353ea91df4572b4db37e7ca53b53ffa37d0d01f449",
+  "sha256": "ccd177d173de21da3d17da83ec7e45ea71299166b2ceb2bcbe64a645ba069bbf",
+  "source": "nl_nl/0113"
+ },
+ {
+  "file": "confirm08pl.pcm",
+  "frames": 119040,
+  "id": "confirm08pl",
+  "lang": "pl",
+  "ref": "d90766fc50b0d9195665e9e3333c704e70674e11ec8dd49e0d95eedb4ce783aa",
+  "sha256": "812437a70f8849154ab9479dcdc5a01ae870517feb309dbb64c910ad82057f2e",
+  "source": "pl_pl/0156"
+ },
+ {
+  "file": "confirm08pt.pcm",
+  "frames": 163200,
+  "id": "confirm08pt",
+  "lang": "pt",
+  "ref": "575aed39d2fd092041a16a5087762bb2f258ff9ee3d123d01e6fa1e908840471",
+  "sha256": "e71c3f699413802e35817828dc2d2b5819f732e64b85f0242378383895812150",
+  "source": "pt_br/0042"
+ },
+ {
+  "file": "confirm08vi.pcm",
+  "frames": 147840,
+  "id": "confirm08vi",
+  "lang": "vi",
+  "ref": "055c4daacf51799e0bd700d02de43374f89679f30d3b128d44530edfb3503115",
+  "sha256": "a9b9fcb25ffaf78f6a1221f4d461a6fdb56fb748daabbcdf00b0e030e7f48f13",
+  "source": "vi_vn/0108"
+ },
+ {
+  "file": "confirm08zh.pcm",
+  "frames": 96000,
+  "id": "confirm08zh",
+  "lang": "zh",
+  "ref": "d9efb0347d0b7d0fb3f5939760ea9da09595d5ecaa8c2dbc12e3459106e04557",
+  "sha256": "cee90dcd776e2ca4d64ae81c25a6e882da39fc34401e5543c0ebb87b38870c57",
+  "source": "cmn_hans_cn/0140"
+ },
+ {
+  "file": "confirm09ar.pcm",
+  "frames": 134400,
+  "id": "confirm09ar",
+  "lang": "ar",
+  "ref": "b0aa44d0d5a3230a142961a10c42f4b42a3eb17d99ad9e7469e384a1822bee32",
+  "sha256": "59bdfe9aa95975b90cc4aed9c9e4b1617f40851951bb6961fe5fa60530139ab8",
+  "source": "ar_eg/0076"
+ },
+ {
+  "file": "confirm09de.pcm",
+  "frames": 196800,
+  "id": "confirm09de",
+  "lang": "de",
+  "ref": "99df76a7d27755b45d0b89ac2b5eb0457b5da1c7559269ca26549355a55ee0d4",
+  "sha256": "c02f869b3f8a9cef010c69d9bc5b4e6299a978a7879b0987a6a465bd1066c308",
+  "source": "de_de/0063"
+ },
+ {
+  "file": "confirm09el.pcm",
+  "frames": 209280,
+  "id": "confirm09el",
+  "lang": "el",
+  "ref": "b6fc4a3d01b1bd39c2dd58afec3ecbbbe34ac6c51725898cd068ee8adaf0287e",
+  "sha256": "64370d37c5f6d7be40d93f27c36e5ee2626f5470ff2268a81a9691e8da2a8fd8",
+  "source": "el_gr/0072"
+ },
+ {
+  "file": "confirm09en.pcm",
+  "frames": 122880,
+  "id": "confirm09en",
+  "lang": "en",
+  "ref": "9949e97c1267d50a346612d9f11b1bcb6dbc7e6dffd23fd7978e6ba58be49bc7",
+  "sha256": "fbc9ecc577961855ae76abc3c1862e07bb26e41555fe5bdd874764509952854b",
+  "source": "en_us/0169"
+ },
+ {
+  "file": "confirm09es.pcm",
+  "frames": 168960,
+  "id": "confirm09es",
+  "lang": "es",
+  "ref": "5e1550a99ef16e24ce55ecda22ca45e5786697b5a100e2bb6f327864d391ec40",
+  "sha256": "e4db733c70292929296331904716f2bcc56cc552995327b972fb689848d55d6c",
+  "source": "es_419/0060"
+ },
+ {
+  "file": "confirm09fr.pcm",
+  "frames": 96960,
+  "id": "confirm09fr",
+  "lang": "fr",
+  "ref": "9cd358949d79393740c1145e59dbeb5c9ea20d4f900b271f899b71b2bcb46cff",
+  "sha256": "9c7a05fedc16da19e7b78b392db357cadb6d4fa879d2e270a4950c67e27689b8",
+  "source": "fr_fr/0105"
+ },
+ {
+  "file": "confirm09it.pcm",
+  "frames": 224640,
+  "id": "confirm09it",
+  "lang": "it",
+  "ref": "f5764bdc9bf9a25aa3993771a7fa92402e07047b5780023fefa84d5186fc0b0c",
+  "sha256": "94a7f143216032c0ae92d4ebc2c91c173ad421c953b16085eb734db16aae1710",
+  "source": "it_it/0038"
+ },
+ {
+  "file": "confirm09ja.pcm",
+  "frames": 225600,
+  "id": "confirm09ja",
+  "lang": "ja",
+  "ref": "f04334b45cbfef4019d5393d34ebf5cd11fb08c9eb0a9507cb129a4774ac72fd",
+  "sha256": "afa7bca087f425571695bd59f0600e2db0a2ced6e597cf406641b53a7206e623",
+  "source": "ja_jp/0041"
+ },
+ {
+  "file": "confirm09ko.pcm",
+  "frames": 157440,
+  "id": "confirm09ko",
+  "lang": "ko",
+  "ref": "8a38ba5e164e231490b9843727f656563f2b18e8c718a1a7c11acb9a4bc97fb3",
+  "sha256": "b3e83684d5f3d01470ac0913e13d260dfcc98c1996c3aa887c544d0080342390",
+  "source": "ko_kr/0070"
+ },
+ {
+  "file": "confirm09nl.pcm",
+  "frames": 96000,
+  "id": "confirm09nl",
+  "lang": "nl",
+  "ref": "43214cc8883c6ade79594f81932c534094fcdb1b00f6b466a03092cf509b4ef7",
+  "sha256": "7ab6568d2378ee6173dd776770ce2c1cf1644b2de75cff9b3f4b756237119b48",
+  "source": "nl_nl/0129"
+ },
+ {
+  "file": "confirm09pl.pcm",
+  "frames": 227520,
+  "id": "confirm09pl",
+  "lang": "pl",
+  "ref": "df32be2ae366337e8958a7e5cd333b1c0648efe66a9972d08cc86d692bb23188",
+  "sha256": "dfcd497829d780cf1cd030396108c412d54c0174aa093e751f9968005597791a",
+  "source": "pl_pl/0003"
+ },
+ {
+  "file": "confirm09pt.pcm",
+  "frames": 289920,
+  "id": "confirm09pt",
+  "lang": "pt",
+  "ref": "4eaa5f2114ec170251390bfd9b748ad1c54deca223fc66f74e4f07a1f9988c0e",
+  "sha256": "d094a7adb147acff3094d1a45a6f67766ea8db8cfbf86bb395f25e7d1720b077",
+  "source": "pt_br/0058"
+ },
+ {
+  "file": "confirm09vi.pcm",
+  "frames": 151680,
+  "id": "confirm09vi",
+  "lang": "vi",
+  "ref": "2b4b211f9427df7f08c0f9dd4422d91cf97db507c1214a90e7c2768776a59306",
+  "sha256": "824fdf9b898bb38233540ffeb4fcbe60605ec9a94437ffac8afec7841184e2b6",
+  "source": "vi_vn/0113"
+ },
+ {
+  "file": "confirm09zh.pcm",
+  "frames": 295680,
+  "id": "confirm09zh",
+  "lang": "zh",
+  "ref": "e05cf29b55bf10418f33fe149dfa733b73ab8a12ab1e5dfdd274927d841cb33f",
+  "sha256": "a2d6ccea1700b3a3c68e85989e7617fb004625e9378186e1d550a5e467ad28f3",
+  "source": "cmn_hans_cn/0116"
+ },
+ {
+  "file": "confirm10ar.pcm",
+  "frames": 243520,
+  "id": "confirm10ar",
+  "lang": "ar",
+  "ref": "7ca6df077a050bcf7600c8cec18b44d3ac60617c27b4e409b556ef25a0b03445",
+  "sha256": "ed4e5cec2a71e7c64fe1c07435d6e466da0bb80f622d96bd4426d0e37ead146a",
+  "source": "ar_eg/0034"
+ },
+ {
+  "file": "confirm10de.pcm",
+  "frames": 324480,
+  "id": "confirm10de",
+  "lang": "de",
+  "ref": "ce5aaeb50f16ace9721944ed2aed1f9a162e9316250cc68697011cdbc7f2fcab",
+  "sha256": "ed0ebfb5a59b8f04271e143d0a17dcb9ad8572fa233360b2d08e8e3c2630fc87",
+  "source": "de_de/0112"
+ },
+ {
+  "file": "confirm10el.pcm",
+  "frames": 161280,
+  "id": "confirm10el",
+  "lang": "el",
+  "ref": "1cf3358fc564c9f824327b878d16f21dae5ea4a4b548a7c199d19153dba38fa9",
+  "sha256": "fbca2031d86ab1a9a2692ab16f1a4c9bfca4049db7ef7146c1b0c2fad06747ba",
+  "source": "el_gr/0038"
+ },
+ {
+  "file": "confirm10en.pcm",
+  "frames": 112320,
+  "id": "confirm10en",
+  "lang": "en",
+  "ref": "8daa43a5dadc7fdc884adb97e2cbf1ac3c04db980a8cf11c4cb889815e569885",
+  "sha256": "a9fc78f655311585f621763263168e0e412079d152db7bc7ab77573f9c3fb85e",
+  "source": "en_us/0040"
+ },
+ {
+  "file": "confirm10es.pcm",
+  "frames": 171840,
+  "id": "confirm10es",
+  "lang": "es",
+  "ref": "f261b24e17b366c67a2e35ed4b1af1132f17e9fa146bd2278119681fa4f1e369",
+  "sha256": "6b31eeadd6668381d7708bd1495194eac5313f3ff2e9a5eaa71844b6956cfd85",
+  "source": "es_419/0130"
+ },
+ {
+  "file": "confirm10fr.pcm",
+  "frames": 109440,
+  "id": "confirm10fr",
+  "lang": "fr",
+  "ref": "3c93500ea38b7dbbce7cf0a1b211e56ad0cebd1f3eba41aa2ea1c428ae5e022a",
+  "sha256": "afb7f758d979a35881248497f56ae0c5f5103e5bb5a5657645d925be0c37ab7c",
+  "source": "fr_fr/0163"
+ },
+ {
+  "file": "confirm10it.pcm",
+  "frames": 373440,
+  "id": "confirm10it",
+  "lang": "it",
+  "ref": "668e284ee37532c9ba121a6c5b10e0e03b489348e0abdfd2e2d6ab5f3329c429",
+  "sha256": "a999bb22c1490bdb4210f4a9d38bc9c148486f1bc3818ffe241522417b1ce40d",
+  "source": "it_it/0055"
+ },
+ {
+  "file": "confirm10ja.pcm",
+  "frames": 268800,
+  "id": "confirm10ja",
+  "lang": "ja",
+  "ref": "b3b96795a8c102274f05218007b55c4a8bec5e103d5bd1ed9221163d1a544162",
+  "sha256": "9523e197c0e0dde9eedf43713691ae69b65dff547fef8b0adaa3469068a04f6e",
+  "source": "ja_jp/0066"
+ },
+ {
+  "file": "confirm10ko.pcm",
+  "frames": 177600,
+  "id": "confirm10ko",
+  "lang": "ko",
+  "ref": "d356793ca9ade45bd9638ec51d90d0e2a0f1d92f9f48c704dad7ac87b1f95b70",
+  "sha256": "c3943412387ce81a964f5ecd8e4fea370f1696818455869f9c7832982d3e6043",
+  "source": "ko_kr/0131"
+ },
+ {
+  "file": "confirm10nl.pcm",
+  "frames": 338880,
+  "id": "confirm10nl",
+  "lang": "nl",
+  "ref": "90579ef97a087c84ba4e7c039f686faa482587810ae804b412956769a3df4815",
+  "sha256": "fa800c32177a1c4c03600c66546f94fe11960e6cf0ce92d097de668b1fed837b",
+  "source": "nl_nl/0119"
+ },
+ {
+  "file": "confirm10pl.pcm",
+  "frames": 228480,
+  "id": "confirm10pl",
+  "lang": "pl",
+  "ref": "a0f864624d2c223447d6876bb59811b47348de7278a05959e5ded96c2c71effe",
+  "sha256": "7f5980177f841057932feb3ba3527830f54ee8bf43b50e5337effd92d833efd4",
+  "source": "pl_pl/0102"
+ },
+ {
+  "file": "confirm10pt.pcm",
+  "frames": 185280,
+  "id": "confirm10pt",
+  "lang": "pt",
+  "ref": "543e6fe7127649031183a6482557c2ebc5f38e110328bfbb346d2fdfed81c9f3",
+  "sha256": "817d58948426441894488d1d1e224b03ef5b1bd21ef11e7418f9d123bb5a517a",
+  "source": "pt_br/0054"
+ },
+ {
+  "file": "confirm10vi.pcm",
+  "frames": 166080,
+  "id": "confirm10vi",
+  "lang": "vi",
+  "ref": "15df15177fda7c1ec416c2abb7175162bcf0fc9d8280b373f59ccbba93824f44",
+  "sha256": "b9d59c6e1a17d8fc8d3c4f9e1f6487d5efb8b9b666ac4fa98bf4084358664555",
+  "source": "vi_vn/0072"
+ },
+ {
+  "file": "confirm10zh.pcm",
+  "frames": 241920,
+  "id": "confirm10zh",
+  "lang": "zh",
+  "ref": "de29a203621ff1aef5f755fd5fb7bb1dfeac9a5cc8f89feb4a126454a05b08a2",
+  "sha256": "afa4eb97a41094b7e62337d7a2ec272e058da52edf87050d543e0d7b921f35de",
+  "source": "cmn_hans_cn/0057"
+ },
+ {
+  "file": "confirm11ar.pcm",
+  "frames": 179520,
+  "id": "confirm11ar",
+  "lang": "ar",
+  "ref": "7a6f259eb472b507891f922f56ad6a5082fa13d75b6e7a2736b2a9e964a09108",
+  "sha256": "87c9552eb6e81cdf027fcc7e1fc2ffb0752fee239b0bc538dbd4d5c46559e034",
+  "source": "ar_eg/0096"
+ },
+ {
+  "file": "confirm11de.pcm",
+  "frames": 199680,
+  "id": "confirm11de",
+  "lang": "de",
+  "ref": "2cfa87fb5020680d6c2d4c0243033e2bb5dd18439f93ba02a4b2dc88ca437f79",
+  "sha256": "85e80d0fe5e029a6086532b050cb9356a4b42e18d7b42784be4a6594ac61012a",
+  "source": "de_de/0055"
+ },
+ {
+  "file": "confirm11el.pcm",
+  "frames": 90240,
+  "id": "confirm11el",
+  "lang": "el",
+  "ref": "b76ed25c8b15defd4b6f87a6f31cd344310b7bf89382a80100cd1b4604e73822",
+  "sha256": "bea77ea670f5a03fa30f6d8903bcb677777495c8cd49a631e550760875065124",
+  "source": "el_gr/0049"
+ },
+ {
+  "file": "confirm11en.pcm",
+  "frames": 144960,
+  "id": "confirm11en",
+  "lang": "en",
+  "ref": "9971debdafead2268005f709288cb0b56730430a9303436b58c824a16407df08",
+  "sha256": "59d363c2556d678612b3d922d5c8dbc1135a41f734f05accb88ec9bd61597bd9",
+  "source": "en_us/0174"
+ },
+ {
+  "file": "confirm11es.pcm",
+  "frames": 262080,
+  "id": "confirm11es",
+  "lang": "es",
+  "ref": "570cee82dd7ded1df6bb3d5dfb3c5a0a6ff974dc20b6dda93734e83d5025085e",
+  "sha256": "a223bb9d37d2b8a147872e34311bc7a2d83fd4912f54c62bb7150b81928f1860",
+  "source": "es_419/0146"
+ },
+ {
+  "file": "confirm11fr.pcm",
+  "frames": 81600,
+  "id": "confirm11fr",
+  "lang": "fr",
+  "ref": "a149a4fda8a50ddf11dc645cb8e9122ec79cf6cd5d64f1c7be39b32f14573879",
+  "sha256": "fb284c1ca4d416323789d582e4604093f97a98620605deaf6337befe21782eec",
+  "source": "fr_fr/0089"
+ },
+ {
+  "file": "confirm11it.pcm",
+  "frames": 251520,
+  "id": "confirm11it",
+  "lang": "it",
+  "ref": "ecd99c10464c31a2a8a18573fbd31218fbf4a06fe8b2c219cb827184f3dc7645",
+  "sha256": "abfd676414c58abf9fa085d78a172c375dcd87e8d475cb904ad768315002e1fb",
+  "source": "it_it/0097"
+ },
+ {
+  "file": "confirm11ja.pcm",
+  "frames": 143040,
+  "id": "confirm11ja",
+  "lang": "ja",
+  "ref": "fcfd2544aef9f9d8487d99e26a92c4b6496b8a7cc124847fb9b83c20db4a25fa",
+  "sha256": "b4cec11877b494a18cb81ea879dad0739b0fd4fe11c8a79094864de4a78d0cce",
+  "source": "ja_jp/0107"
+ },
+ {
+  "file": "confirm11ko.pcm",
+  "frames": 74880,
+  "id": "confirm11ko",
+  "lang": "ko",
+  "ref": "1a138ba440b27b7f093775b522e263f48bd175ea6f86449f89d9cd02c3b544ce",
+  "sha256": "bd2c8b21d08f207c255847b6e65af8cb35ad33de9ab350631907403514e53cc3",
+  "source": "ko_kr/0129"
+ },
+ {
+  "file": "confirm11nl.pcm",
+  "frames": 84480,
+  "id": "confirm11nl",
+  "lang": "nl",
+  "ref": "2a5e4dd01cec3673e4c675db77b87d10fb7e68cb6cbfba17be5de788b5b95609",
+  "sha256": "d9c321dae7035f425d06f502433c48ba42d49597ab69644b537f4cbf8af9244b",
+  "source": "nl_nl/0073"
+ },
+ {
+  "file": "confirm11pl.pcm",
+  "frames": 196800,
+  "id": "confirm11pl",
+  "lang": "pl",
+  "ref": "f40a75bf3518d89d79648b2fd073dfa071a87ebd5946cb9b3c550aa1c430e608",
+  "sha256": "f09bdbdb5be843921eaddc18db70bd7dc71845aea76b8ae7fab9943659cca938",
+  "source": "pl_pl/0152"
+ },
+ {
+  "file": "confirm11pt.pcm",
+  "frames": 163200,
+  "id": "confirm11pt",
+  "lang": "pt",
+  "ref": "e476b1e67b52b6d898564be13afbc0b3f4509dc61568218548f69bbd3d2c0db5",
+  "sha256": "d34928d3affcf4d946ec40fab8142f0e9ae2a5ac0e2e7ba4f7e05e228a8764ae",
+  "source": "pt_br/0065"
+ },
+ {
+  "file": "confirm11vi.pcm",
+  "frames": 170880,
+  "id": "confirm11vi",
+  "lang": "vi",
+  "ref": "d822ecdd60abba34db92996db61a93fb4f563d5f84ef60f262939063f1fe6fa9",
+  "sha256": "9408855e8c2e03e107173f377f88b9a5ef27e35b6b417d580470c20018d17685",
+  "source": "vi_vn/0132"
+ },
+ {
+  "file": "confirm11zh.pcm",
+  "frames": 116160,
+  "id": "confirm11zh",
+  "lang": "zh",
+  "ref": "2a2ba0591782e1711a53485746e6131d804c1c5027346689b650fb62223361e1",
+  "sha256": "95466d419241c84727963bf9d5a4f1c7a859c34a9438a149e524048833d4c06d",
+  "source": "cmn_hans_cn/0139"
+ },
+ {
+  "file": "confirm12ar.pcm",
+  "frames": 202560,
+  "id": "confirm12ar",
+  "lang": "ar",
+  "ref": "faa416dacb64293e151e1142d402363d83da0114f5cf28760ba7e2d71719c9f7",
+  "sha256": "da12f40687269cd4b295051e5515c1c6c3c5f4f28840e3a59787ef753b8ff736",
+  "source": "ar_eg/0021"
+ },
+ {
+  "file": "confirm12de.pcm",
+  "frames": 259200,
+  "id": "confirm12de",
+  "lang": "de",
+  "ref": "3ab6512c3d0655438987d32b2d8ba7c28013a35cde81bc92fcab7e9d279f03d7",
+  "sha256": "f596c5d57b25a63b6541b5a694a531b726dfe9405d66da2c6702f1e2e8b97997",
+  "source": "de_de/0114"
+ },
+ {
+  "file": "confirm12el.pcm",
+  "frames": 199680,
+  "id": "confirm12el",
+  "lang": "el",
+  "ref": "9674c029a72a8040497788831233f6beddd9ecd4d215a3f635fc88c4944edc8f",
+  "sha256": "8013cc63800ef4a86dbbd8ff528eefb30c92842bfc5885ea89739ea864b6efb4",
+  "source": "el_gr/0169"
+ },
+ {
+  "file": "confirm12en.pcm",
+  "frames": 188160,
+  "id": "confirm12en",
+  "lang": "en",
+  "ref": "a3187bef1c1e2d6fc3b92cbdc3f6d1e4944c618713646afbc50b6b7fed00aedd",
+  "sha256": "8fa86a7274633060ebbb9beb68a0d588b9fbaaa4068c6a82a277dad13a3a27af",
+  "source": "en_us/0125"
+ },
+ {
+  "file": "confirm12es.pcm",
+  "frames": 167040,
+  "id": "confirm12es",
+  "lang": "es",
+  "ref": "013434b563195d8e7d10fe9e4cb1734c3ede1f9126d3eb775b26a71ba0a55de4",
+  "sha256": "e55b9427cfd170f6db6bb10a16168c9a43f4d51aff0ffb9f77fa5e5fd701ebd7",
+  "source": "es_419/0006"
+ },
+ {
+  "file": "confirm12fr.pcm",
+  "frames": 137280,
+  "id": "confirm12fr",
+  "lang": "fr",
+  "ref": "80ddb7930c7234536e4f95ec89000a03a4b490432d58cefbd9f93005146b008c",
+  "sha256": "c61e2a89ca04ef13e8ab7cd1635cf51bc28cd72b12d6fc279c561b5ddb148493",
+  "source": "fr_fr/0097"
+ },
+ {
+  "file": "confirm12it.pcm",
+  "frames": 177600,
+  "id": "confirm12it",
+  "lang": "it",
+  "ref": "9f6c95f4a3696acc7d6a81850dc7b45417f6b3bcbf7286baf04808c8fc6b871b",
+  "sha256": "e6e07a3fc1228f182233b5edb8af0b1d87bfe25d695b8d4246d1833cb916aa18",
+  "source": "it_it/0002"
+ },
+ {
+  "file": "confirm12ja.pcm",
+  "frames": 186240,
+  "id": "confirm12ja",
+  "lang": "ja",
+  "ref": "d7a34fe45d6b4c603e2e3a8ac8f7994ee5c8e3bff0b89d37a65497b23dd2bc00",
+  "sha256": "9a62516df380ddf6c32cb1bdc7e2be3aac4510dbbe9768a55823f53c6cbbd603",
+  "source": "ja_jp/0078"
+ },
+ {
+  "file": "confirm12ko.pcm",
+  "frames": 192000,
+  "id": "confirm12ko",
+  "lang": "ko",
+  "ref": "0c8790a06386a606391fb94fb231ab75a888edecbcf4dad42fd40a3607170ab7",
+  "sha256": "f1e753cce67d7e2d0bc9a420724d63db750157291e2c3ff0a527bff50408a031",
+  "source": "ko_kr/0029"
+ },
+ {
+  "file": "confirm12nl.pcm",
+  "frames": 132480,
+  "id": "confirm12nl",
+  "lang": "nl",
+  "ref": "fcace6ca95e353024478c6e9c33ef0ff8993287b61fa6006d591136ef0c364f1",
+  "sha256": "ca64d3d0a1c622b0be97e1d42e5e0a508d2a5157abc1c52f58d443f64acf649c",
+  "source": "nl_nl/0143"
+ },
+ {
+  "file": "confirm12pl.pcm",
+  "frames": 176640,
+  "id": "confirm12pl",
+  "lang": "pl",
+  "ref": "556ca611a53e80b288d588de3e43504a67dca95a8d63ded1a4a19ec9818c9b84",
+  "sha256": "cbc533290fe9a54244754376caf323b26e7856997c91ab32eb832546062fa280",
+  "source": "pl_pl/0185"
+ },
+ {
+  "file": "confirm12pt.pcm",
+  "frames": 251520,
+  "id": "confirm12pt",
+  "lang": "pt",
+  "ref": "4ed65fc9c39397141c582e40d2447546d2c1d3736564c0f9df89464be543898f",
+  "sha256": "6a9ccde293527f511a810e92cdf615a0273781970d1f5f8b8aa15f598b721400",
+  "source": "pt_br/0117"
+ },
+ {
+  "file": "confirm12vi.pcm",
+  "frames": 180480,
+  "id": "confirm12vi",
+  "lang": "vi",
+  "ref": "82dd9b4c78b0103cb0236bef7cd028fd93a2550afc4c6c405996d1c5004805ae",
+  "sha256": "fce7718935f0d269215cdcb77170dc61a0cf39ea0ff6deb14e00d1c2f888d05b",
+  "source": "vi_vn/0062"
+ },
+ {
+  "file": "confirm12zh.pcm",
+  "frames": 157440,
+  "id": "confirm12zh",
+  "lang": "zh",
+  "ref": "e3d4a01ed6b0e7a244d95fd2b980ea9223a6ee58eacfbac493cbd3106bb4d9d1",
+  "sha256": "af26192f190a996eb0026a0f5461157fbd506162b8d137f77a33d93c2dd8927e",
+  "source": "cmn_hans_cn/0093"
+ },
+ {
+  "file": "confirm13ar.pcm",
+  "frames": 140160,
+  "id": "confirm13ar",
+  "lang": "ar",
+  "ref": "703e6165ab4a250daa399bb0365cbd7a1dda3f4de60a600b67b81bd0aa0d4be6",
+  "sha256": "b467b547d8ee5171440ccdff97a97e8014957247e1ed7a237e274011f3d9da41",
+  "source": "ar_eg/0112"
+ },
+ {
+  "file": "confirm13de.pcm",
+  "frames": 105600,
+  "id": "confirm13de",
+  "lang": "de",
+  "ref": "4e3af93f358cd13ebc37b1f3f6c139a41fceada0b8653a8090bb291e2e69c387",
+  "sha256": "d95e8d1c492db29db4e90d680808ff108b3bad81343411f59e8afff47b505828",
+  "source": "de_de/0110"
+ },
+ {
+  "file": "confirm13el.pcm",
+  "frames": 232320,
+  "id": "confirm13el",
+  "lang": "el",
+  "ref": "29e098f247f62a2bf0ab3430f670285582db6d30efbbd41698bc025655c28d85",
+  "sha256": "c844bee93d02df887c4b072c0bd780e37419fb4005c6f9f7430893a6fcd30a32",
+  "source": "el_gr/0045"
+ },
+ {
+  "file": "confirm13en.pcm",
+  "frames": 179520,
+  "id": "confirm13en",
+  "lang": "en",
+  "ref": "119e319deb0cb7f9b0889037c8ee281726829b51b0b6ccd1de20143abb85dbcf",
+  "sha256": "943b38d0705cce29d33ee916fe3c66423c87724154629f8781448bf652960934",
+  "source": "en_us/0089"
+ },
+ {
+  "file": "confirm13es.pcm",
+  "frames": 138240,
+  "id": "confirm13es",
+  "lang": "es",
+  "ref": "c966f82966474aa34854220214c86eb6c3b9e8bbb987b883e61e5445df40e707",
+  "sha256": "d4c2cd7ef4552e7a568b87430701cdbc2050d6cd0b97e78bd4ff1d547176679c",
+  "source": "es_419/0024"
+ },
+ {
+  "file": "confirm13fr.pcm",
+  "frames": 108480,
+  "id": "confirm13fr",
+  "lang": "fr",
+  "ref": "c460c18a312ac9478669e8243293d2f2c323711be3e133705750fd99c5d34f11",
+  "sha256": "736b0ff0b2e93dc1bbade02c22396edb2a9faab96546ceb73e51e01537563b82",
+  "source": "fr_fr/0077"
+ },
+ {
+  "file": "confirm13it.pcm",
+  "frames": 174720,
+  "id": "confirm13it",
+  "lang": "it",
+  "ref": "24a3da9405d5e238e52fd10cf0490d8ab4ffdf5ee1536c0b8a3b76b24d7b268e",
+  "sha256": "f87f4bbe3c6392d7f06f82145e1718427c0fa337a75aaa0eb9d3c949c83dfe4f",
+  "source": "it_it/0000"
+ },
+ {
+  "file": "confirm13ja.pcm",
+  "frames": 203520,
+  "id": "confirm13ja",
+  "lang": "ja",
+  "ref": "7d9a810508d0a2f58c1ac80a50384e09e43f0917082ac746c24aaf3d74719700",
+  "sha256": "d63ade0cc64852a14c29d1c8de412dc1adfadfa01b304bc66a40ae40ec4a2f72",
+  "source": "ja_jp/0133"
+ },
+ {
+  "file": "confirm13ko.pcm",
+  "frames": 180480,
+  "id": "confirm13ko",
+  "lang": "ko",
+  "ref": "723fab549f25bc7dce0dd394d44a826fda3579ff7e5b327354b3aaff7ef77f4c",
+  "sha256": "9dce81aa11d3c599f279c3dddf19c39a205aa95815dd06d2337490996c9295b1",
+  "source": "ko_kr/0016"
+ },
+ {
+  "file": "confirm13nl.pcm",
+  "frames": 135360,
+  "id": "confirm13nl",
+  "lang": "nl",
+  "ref": "17e30ccc1aa20cc7d78c61af72713464feaaebee968e96d0ef4e2762d744868d",
+  "sha256": "c067149bb8b27f7bd31279200a08d6924fe25ab88305b13313ee1b113bb7908f",
+  "source": "nl_nl/0090"
+ },
+ {
+  "file": "confirm13pl.pcm",
+  "frames": 209280,
+  "id": "confirm13pl",
+  "lang": "pl",
+  "ref": "4f025a3d8bacc39fcb3d7370d6ce8f97df9ef0618ba872d528e1cf84638e4fb6",
+  "sha256": "9ad5bd3556cd9c1bf75eaa94982b4d89580548e7f064c38890af6e13f5c4718d",
+  "source": "pl_pl/0006"
+ },
+ {
+  "file": "confirm13pt.pcm",
+  "frames": 192000,
+  "id": "confirm13pt",
+  "lang": "pt",
+  "ref": "3d15fe7d5f4419890ba91ce2da5101ec09ed56710c33b3b7732ec175198ed9c3",
+  "sha256": "bc9e829436a0f6e8cd23f623e886f83dac65d77596ced69d6357a7a17ec5f0e9",
+  "source": "pt_br/0086"
+ },
+ {
+  "file": "confirm13vi.pcm",
+  "frames": 166080,
+  "id": "confirm13vi",
+  "lang": "vi",
+  "ref": "fac515f496e5dda38c63e22096707cfb52f07ebf640e01eb4fb50e5712e69f1a",
+  "sha256": "cb0306d273ed688dd02e3a5d7cc42e7927e4d0879f4d349af02fe7c503ed4eb7",
+  "source": "vi_vn/0019"
+ },
+ {
+  "file": "confirm13zh.pcm",
+  "frames": 405440,
+  "id": "confirm13zh",
+  "lang": "zh",
+  "ref": "e2094e7e384aa052eb11e5a11162274fceb1536bee770b958b808ab9a1753d50",
+  "sha256": "c58c1961be7193054e6797fb036d43a8b39114cfc0f2f213448e7abc161e10ed",
+  "source": "cmn_hans_cn/0117"
+ },
+ {
+  "file": "confirm14ar.pcm",
+  "frames": 168000,
+  "id": "confirm14ar",
+  "lang": "ar",
+  "ref": "5aaeeb6867b7d7f338494c11112846482edd146a3c1ab4574bec700cbe5f92d7",
+  "sha256": "5f65d090fa61ff275aab8abf399de48e51ec09783257122692e7836b518b3607",
+  "source": "ar_eg/0102"
+ },
+ {
+  "file": "confirm14de.pcm",
+  "frames": 375360,
+  "id": "confirm14de",
+  "lang": "de",
+  "ref": "bfbadd2448a568f986ea0a4b2bd4b523e9f5feabb61cbf8b16aee1c33944c8ed",
+  "sha256": "a933b332d770c1cc06cd4b26ff3b30aaa2d52b5dc12b2f523e22e59e05e64314",
+  "source": "de_de/0139"
+ },
+ {
+  "file": "confirm14el.pcm",
+  "frames": 131520,
+  "id": "confirm14el",
+  "lang": "el",
+  "ref": "ddcb231a463ed37b43368bf8322eaeb59b265dedea60a67ac619a8b34c6cdfd8",
+  "sha256": "8dbfa720c7981ae9b30cd47d9a1380d684418d8802bd79bd4e834cc15828644e",
+  "source": "el_gr/0114"
+ },
+ {
+  "file": "confirm14en.pcm",
+  "frames": 130560,
+  "id": "confirm14en",
+  "lang": "en",
+  "ref": "6c7d133aba569bd346f800ba01bb6bda2d4b2a912c92be65bfa2a11e540f9a45",
+  "sha256": "4b8fa71bdb65d958563c36a684289a8e53811e22f0a59d4817488e5bd85358d0",
+  "source": "en_us/0021"
+ },
+ {
+  "file": "confirm14es.pcm",
+  "frames": 192960,
+  "id": "confirm14es",
+  "lang": "es",
+  "ref": "dde67af8a6b1cbee3bd1505962b6f321f3d7c24dbd7bb27c2b960e13711aeb12",
+  "sha256": "b7b4746ad6ff519c9279614db1f526c978d2d5e08e6fd81beb4eb5bd3430aa5a",
+  "source": "es_419/0074"
+ },
+ {
+  "file": "confirm14fr.pcm",
+  "frames": 99840,
+  "id": "confirm14fr",
+  "lang": "fr",
+  "ref": "240f92df0028df8fd2eb8a380ef3d552a433a49cde8b7bcc49be36eac2da9947",
+  "sha256": "d772a984215521b79c7da1f23c2c3b40bcac2c10ce1daf4212c3a1101a25e18b",
+  "source": "fr_fr/0156"
+ },
+ {
+  "file": "confirm14it.pcm",
+  "frames": 319680,
+  "id": "confirm14it",
+  "lang": "it",
+  "ref": "a0d4bdf729949c1622f1e08be6bffea828d8a9a293f6eb2a1f1dcc0e4859f470",
+  "sha256": "ccbb56f93e5351c2174ee2b1f5f0ec09362c41d30e45658fa079678c42f386df",
+  "source": "it_it/0096"
+ },
+ {
+  "file": "confirm14ja.pcm",
+  "frames": 230400,
+  "id": "confirm14ja",
+  "lang": "ja",
+  "ref": "33a31272155cb34fb1f3c17dbd272a30fd513a07e9615af41a22e542fd76acc6",
+  "sha256": "7717824145c5a206888b4ca7637ff8ae4204a7b612069ce565df05e34e0f200b",
+  "source": "ja_jp/0013"
+ },
+ {
+  "file": "confirm14ko.pcm",
+  "frames": 199680,
+  "id": "confirm14ko",
+  "lang": "ko",
+  "ref": "29ef450ee5bca230353b709da20a8e6c1e4a782c3904cc6b73f465fa150d1545",
+  "sha256": "db196967178f7075d01c7ae12a4fa29d4d6c470562e16b21d1fef6a8ff3e75a9",
+  "source": "ko_kr/0064"
+ },
+ {
+  "file": "confirm14nl.pcm",
+  "frames": 146880,
+  "id": "confirm14nl",
+  "lang": "nl",
+  "ref": "c5abc1f9967c0e755da4873f1e387c99458570656b6b8d8a2250cb3fcb73845b",
+  "sha256": "b1b163b575f4f05050e045659ea5eeffffd833dc6bd44a365261dcb1c37da43e",
+  "source": "nl_nl/0050"
+ },
+ {
+  "file": "confirm14pl.pcm",
+  "frames": 107520,
+  "id": "confirm14pl",
+  "lang": "pl",
+  "ref": "a44fd5192eb91f1cff8ba9d619485551a77bd730e69389ab410edf067f374e61",
+  "sha256": "f0940efd2c5f7daadead2ad84da8bf96ee0dc0807ada0fe241ce21444f953ac8",
+  "source": "pl_pl/0175"
+ },
+ {
+  "file": "confirm14pt.pcm",
+  "frames": 124800,
+  "id": "confirm14pt",
+  "lang": "pt",
+  "ref": "2d372f09f495bdb56674842a07f20f827dfaf283a220b80ca982812ecd92deb6",
+  "sha256": "e0cf240942bfc95e7768165b4c024ce6331ff3ea312db5726d943af840cf67a1",
+  "source": "pt_br/0007"
+ },
+ {
+  "file": "confirm14vi.pcm",
+  "frames": 306240,
+  "id": "confirm14vi",
+  "lang": "vi",
+  "ref": "8d1aca37f119016625d221701de2d5910f907d6bfe7fe3292aad74a1e6b3a0d7",
+  "sha256": "7b815144f4fb82832524fd74a6761c0f5b1a39a189717395bbc65a3a7ddf6a4b",
+  "source": "vi_vn/0041"
+ },
+ {
+  "file": "confirm14zh.pcm",
+  "frames": 168960,
+  "id": "confirm14zh",
+  "lang": "zh",
+  "ref": "ccad0c2a53479f0a36db9c4d15aa5ce12ec17f2d981cf5f2ec985ed4536914f9",
+  "sha256": "e627ab70166cc7efc4684a178af8e149c6fcce387bcefb44128613de9f260b9b",
+  "source": "cmn_hans_cn/0108"
+ },
+ {
+  "file": "confirm15ar.pcm",
+  "frames": 192960,
+  "id": "confirm15ar",
+  "lang": "ar",
+  "ref": "c7248ded5e668c5e5ed0c9b94c468d8aff4aa71cf22a4311b4844720e8ec6fb3",
+  "sha256": "d4b5201a4d48d1b54916e7f6e284344f78b170c334af95d8227ad8314a1bb8da",
+  "source": "ar_eg/0151"
+ },
+ {
+  "file": "confirm15de.pcm",
+  "frames": 116160,
+  "id": "confirm15de",
+  "lang": "de",
+  "ref": "93ce9b898deeb4bda96a22cb51bee1d2cf0c9303b0690bbad02d04e4d873f2e3",
+  "sha256": "c63030fe91820d37e0f92f44c4674d1e3db1f3c782979c28f1cd293d97e310ed",
+  "source": "de_de/0106"
+ },
+ {
+  "file": "confirm15el.pcm",
+  "frames": 156480,
+  "id": "confirm15el",
+  "lang": "el",
+  "ref": "13af7022b7764d0bc23e0be8ecf258c794182dee9c19ac49d59c674d1b47cba8",
+  "sha256": "f870fdd3d02488b3b14207850a22eb272c0d8618e1fd6050731e9e9c8ec7f201",
+  "source": "el_gr/0126"
+ },
+ {
+  "file": "confirm15en.pcm",
+  "frames": 288000,
+  "id": "confirm15en",
+  "lang": "en",
+  "ref": "fc30ee2ea1c22dd1010ab52355500f33fa1858a9fd362c02fa324c9b37184d8e",
+  "sha256": "bb28a66455e57629e7d9a1cb28226dbc9128e6856e898a1d5185a069d3c78270",
+  "source": "en_us/0081"
+ },
+ {
+  "file": "confirm15es.pcm",
+  "frames": 238080,
+  "id": "confirm15es",
+  "lang": "es",
+  "ref": "22af30f23dfa79fad0d7de1bcee992389ba1fcd273cf004c057937d112091213",
+  "sha256": "c5e95bc02b4936a56c648a20f8f6927a4f92d70fb2eaaecc38c5dfade1cb1aba",
+  "source": "es_419/0149"
+ },
+ {
+  "file": "confirm15fr.pcm",
+  "frames": 137280,
+  "id": "confirm15fr",
+  "lang": "fr",
+  "ref": "11bf129111753255ec21c03ddbedce8f69d821ccc2eb86dbf82b1ff1b9a0bc50",
+  "sha256": "fc71a2eb6eb3820f1551387a9370f8b736c8f94de0140991599727516c56748c",
+  "source": "fr_fr/0018"
+ },
+ {
+  "file": "confirm15it.pcm",
+  "frames": 424320,
+  "id": "confirm15it",
+  "lang": "it",
+  "ref": "10f2d3ce0be67a50ba62adba5e75e08636cd28555865e8c6f4c2ed8a223c142b",
+  "sha256": "dbfcd92cd600ea295a49fc1eec3d044da36892f3581eb5da8caca8ee65566271",
+  "source": "it_it/0003"
+ },
+ {
+  "file": "confirm15ja.pcm",
+  "frames": 227520,
+  "id": "confirm15ja",
+  "lang": "ja",
+  "ref": "616feca29ba40a2b0e2440a8b2913eb40bec88d740b587ed900a533cc180080c",
+  "sha256": "9ffd1d8acc24b6269ad3eaae1b1b4d1b506daf1caea67b48c4116b9dbb0bafa0",
+  "source": "ja_jp/0065"
+ },
+ {
+  "file": "confirm15ko.pcm",
+  "frames": 192960,
+  "id": "confirm15ko",
+  "lang": "ko",
+  "ref": "910f1f96bb1f7d0a1a8d0c0e1dee569d2f87ed67389344c40e591ba37fed2dea",
+  "sha256": "e32f9cfac99c44ce4b867ddcaa248dc896cf21f994da9950c35b603c1214e590",
+  "source": "ko_kr/0128"
+ },
+ {
+  "file": "confirm15nl.pcm",
+  "frames": 191040,
+  "id": "confirm15nl",
+  "lang": "nl",
+  "ref": "5ac2c5d7d6be9671f2d04ebcee3b473c84f5f054b4e2df33c86a68b421c746d9",
+  "sha256": "f994bb9895fe0f0c08b90e3bd0751b3f7333643bc0696aaba80662d00db01ff5",
+  "source": "nl_nl/0153"
+ },
+ {
+  "file": "confirm15pl.pcm",
+  "frames": 183360,
+  "id": "confirm15pl",
+  "lang": "pl",
+  "ref": "5c6f88ba0db514eb6a7a57fbd3104ab50638d820bc2914517b12333c5d379961",
+  "sha256": "d9d85ea017de6a62ba1c2f9d35b8c13430b356e16cf6898ef34a2407fcef40ca",
+  "source": "pl_pl/0096"
+ },
+ {
+  "file": "confirm15pt.pcm",
+  "frames": 256320,
+  "id": "confirm15pt",
+  "lang": "pt",
+  "ref": "251bbcfff4d63b7c7c319fbdbedad9edd7b3c96a2d7fc35275c48da0d066eafb",
+  "sha256": "e3bbe86ecdc8df7d3f500ec2b725fb1520e7823d5958e0fe690fad86552aa269",
+  "source": "pt_br/0123"
+ },
+ {
+  "file": "confirm15vi.pcm",
+  "frames": 153600,
+  "id": "confirm15vi",
+  "lang": "vi",
+  "ref": "b80850e2886cf6aedfc3ef616d694fa46e9bc84c76ec1e196647531e05281dcc",
+  "sha256": "eeac95f4f77b1d919364d043fc43d8c756abbf0f5be43f9b1525c4293ecba51b",
+  "source": "vi_vn/0023"
+ },
+ {
+  "file": "confirm15zh.pcm",
+  "frames": 177280,
+  "id": "confirm15zh",
+  "lang": "zh",
+  "ref": "69516064604a89905ea91ff51e6aa6a96deceed811ca181e8aa6a9c0f0d55f60",
+  "sha256": "f626c1c5e180644ea21ed116baecb411dcf3360789a145c7f3b76b7b71528017",
+  "source": "cmn_hans_cn/0137"
+ }
+]

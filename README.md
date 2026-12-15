@@ -6,14 +6,15 @@ Our Core ML version of [Cohere Transcribe 2 Nano](https://huggingface.co/CohereL
 
 Medians of 12 fresh processes per device. FluidInference v4 is an earlier build run in our adapter, not the FluidAudio SDK. [Method and data](benchmarks/apple-silicon/Six-way/)
 
-| | M5 MacBook Air | iPhone 12 mini |
-| --- | ---: | ---: |
-| 8 clips, 80 s of speech | 0.97 s | 1.23 s |
-| 15-minute recording | 5.4 s | 11.0 s |
-| Peak memory, 8 clips | 106 MiB | 64 MiB |
-| Peak memory, 15-minute recording | 213 MiB | 92 MiB |
+| 8 clips, 80 s of speech | Time, M5 MacBook Air | Time, iPhone 12 mini | Peak memory, M5 MacBook Air | Peak memory, iPhone 12 mini |
+| --- | ---: | ---: | ---: | ---: |
+| **Ours** | **0.97 s** | **1.23 s** | **106 MiB** | **64 MiB** |
+| typealias INT8 | 1.36 s | 1.92 s | 179 MiB | 124 MiB |
+| FluidVoice-Labs 8-bit | 1.99 s | 2.37 s | 106 MiB | 79 MiB |
+| SYMPHONICS | 2.13 s | 2.66 s | 181 MiB | 135 MiB |
+| FluidInference v4 | 2.74 s | 3.50 s | 190 MiB | 261 MiB |
 
-All with the model loaded and word timestamps on. The 8 clips come from the six-implementation study above. The 15-minute recording is a [separate study](benchmarks/apple-silicon/Runtime.md), decoded several windows at a time (`batch`). On 224 FLEURS clips in 14 languages, the text and every word time matched our first release on both devices.
+Model loaded, word timestamps on, medians of 12 fresh processes per device. On the Mac our peak memory is level with FluidVoice-Labs'. For a finished 15-minute recording, `batch` decodes several windows at once: 5.4 s on the Mac (typealias took 14.1 s in that [separate test](benchmarks/apple-silicon/Runtime.md)) and 11.0 s on the iPhone, at a higher peak of 213 and 92 MiB. On 224 FLEURS clips in 14 languages, the text and every word time matched our first release on both devices.
 
 ## What's here
 

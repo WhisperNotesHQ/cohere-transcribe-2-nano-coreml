@@ -8,6 +8,8 @@
 
 This supplement compares our conversion with [FluidAudio e2097ea](https://github.com/FluidInference/FluidAudio/tree/e2097ea7cca9e1457c927d16e3aea97053f0e3b0) and [q8 1f1364dd](https://huggingface.co/FluidInference/cohere-transcribe-2.0-nano-coreml/tree/1f1364dd1aec55b3daca0e01cb2f1795b7ffa133/q8). The SDK used the v5 decoder, cross-attention K/V and word timestamps. Both implementations used a specified language and verbatim mode. The SDK additionally computes normalized alignment confidence.
 
+[Run the 15-minute comparison on your Mac](mac-pair/). The runner rebuilds the 33 windows from LibriSpeech and times both implementations with the stock v5 decoder on the SDK side.
+
 ## Recompute
 
 Check the ZIP with `shasum -a 256 -c Nano-v5-paired-audit.zip.sha256`. Extract it, change to the directory containing `audit.py` and run `python3.12 -ISB audit.py`. Only the Python standard library is needed. The program recalculates the aggregate statistics, including uncertainty intervals, run-order subsets and the iPhone 15 leave-one-pair-out checks. The inputs are process-level measurement records. These checks cannot independently authenticate the clocks or replay device inference.

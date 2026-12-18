@@ -58,6 +58,42 @@ python3.12 -ISB paired.py --audio "$work/audio" --model "$WN_MODEL" \
 
 Read `$work/eight/summary.json`. The first two times are medians, in seconds, for each implementation. The percentage is the median of `100 × (1 − WN / SDK)` calculated **within each pair**. A positive value means Whisper Notes used less time. Individual sums are in `pairs.json`. Each process also writes local logs with transcripts and paths. Share the summary, hardware, OS and compiler versions if you want to compare results. Keep the raw logs local.
 
+## See where the time goes
+
+If you already built the runner, update your checkout and go back to `benchmarks/mac-pair`. Keep your existing `work`, `WN_MODEL` and `Q8` paths. You can reuse the audio, models and SDKProbe. Build the additional Whisper Notes executable once, then run the same command with **`--stages`** and a fresh output directory.
+
+```bash
+bash build-stages.sh "$work/wn-build"
+
+python3.12 -ISB paired.py --audio "$work/audio" --model "$WN_MODEL" \
+  --wn "$work/wn-build" --q8 "$Q8" --sdk "$work/SDKProbe/.build/release/SDKProbe" \
+  --output "$work/eight-stages" --pairs 8 --stages
+```
+
+Start with **`stages.mean_s.sdk_minus_wn`** in `summary.json`. Positive seconds mean FluidAudio took longer. Each row of `pairs.json` sums 33 warm requests per host. We subtract within each pair, then average the differences. The four components add up to the mean gap, up to rounding.
+
+| Field | Wall time included |
+| --- | --- |
+| `encoder` | Encoder input preparation after mel extraction, encoder prediction and preparing the hidden states for projection |
+| `decoder` | Cross-attention K/V projection, cache setup, prompt processing in the decoder and generation through the last step |
+| `alignment` | Word timestamp processing, including the timing head and postprocessing |
+| `other` | Outer request time minus those three stages. Includes mel extraction, detokenization and host overhead |
+| `total` | Original request timer, with model load, audio reads and the primer excluded |
+
+`stages.median_s` reports per-host medians and the median of each paired difference. These medians can come from different pairs and need not add up. The top-level medians and paired percentage use the original calculation. Token counts help check how much each decoder generated.
+
+[build-stages.sh](build-stages.sh) applies [four extra clock reads](stages.patch) to a temporary copy of the verified example and creates `bench-stages` alongside `bench`. Without `--stages` the original executable still runs. The stock SDK already reports these stages in [CoherePipeline](https://github.com/FluidInference/FluidAudio/blob/e2097ea7cca9e1457c927d16e3aea97053f0e3b0/Sources/FluidAudio/ASR/Cohere/CoherePipeline.swift#L1037-L1117). Both sides count cross-K/V in decoder time. The clocks cover host work and device waits, so they cannot isolate hardware execution. For single windows, see `encoder_s`, `decoder_s` and `timing_s` in Whisper Notes `item` and SDK `window` events. Share only `summary.json` for the breakdown.
+
+### Inspect an existing SDK run
+
+For a quick look at one existing set of SDK logs, use the original audio directory and point the glob at one run. No build or inference is needed.
+
+```bash
+python3.12 -ISB paired.py --audio "$work/audio" --sdk-events "$work"/eight/??-sdk/events.jsonl
+```
+
+This reads only SDK events and checks the schedule. It cannot verify the original model bytes. Keep different decoder variants in separate runs. Previous Whisper Notes logs contain only totals, so a paired breakdown requires a fresh run with `--stages`.
+
 ## What the clock measures
 
 - [prepare.py](prepare.py) joins 184 LibriSpeech clips into 902.945 seconds of audio. The 33 fixed windows span 25.0–29.9 seconds each. Both implementations use a 35-second encoder shape on every timed window.

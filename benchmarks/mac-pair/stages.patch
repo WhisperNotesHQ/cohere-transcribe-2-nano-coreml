@@ -1,0 +1,41 @@
+--- a/Model.swift
++++ b/Model.swift
+@@ -146,2 +146,2 @@
+-    private func encode(_ mel: [Float], _ window: Window) throws -> ([String: MLMultiArray], TimingInput) {
++    private func encode(_ mel: [Float], _ window: Window, beforeProjection: () -> Void = {}) throws -> ([String: MLMultiArray], TimingInput) {
+         guard mel.count == window.frames * 128 else { throw ExampleError("Unexpected mel length") }
+@@ -168,2 +168,4 @@
+         }
++        // Count the cross-attention projection in decode, as in FluidAudio v5.
++        beforeProjection()
+         let cross = try predict(projection, ["encoder_hidden": padded])
+@@ -184,4 +186,4 @@
+-    func decode(_ mel: [Float], window: Window, prompt: [Int]) throws -> (Recognition, TimingInput) {
++    func decode(_ mel: [Float], window: Window, prompt: [Int], beforeProjection: () -> Void) throws -> (Recognition, TimingInput) {
+         guard prompt.count == 6 else { throw ExampleError("Expected a six-token prompt") }
+-        let (cross, timing) = try autoreleasepool { try encode(mel, window) }
++        let (cross, timing) = try autoreleasepool { try encode(mel, window, beforeProjection: beforeProjection) }
+         let state = try DecoderCache()
+--- a/main.swift
++++ b/main.swift
+@@ -73,6 +73,13 @@
+             let mel=try frontend.features(samples,window:window)
+-            let (answer,heads)=try recognizer.decode(mel,window:window,prompt:prompt)
++            var decoderStart = 0.0
++            let encoderStart = now()
++            let (answer,heads)=try recognizer.decode(mel,window:window,prompt:prompt) {
++                decoderStart = now()
++            }
++            let decoderEnd = now()
+             let text=try vocabulary.transcript(answer.ids)
++            let timingStart = now()
+             let alignment=recognizer.timer.align(heads,words:vocabulary.timing.targets(text,language:input.lang))
+-            let compute=now()-t
++            let end = now()
++            let compute=end-t
+             let words=try JSONSerialization.jsonObject(with: JSONEncoder().encode(alignment.words))
+@@ -80,2 +87,4 @@
+                              "prompt":prompt,"seconds":compute,"text":text.text,"words":words,
++                             "encoder_s":decoderStart-encoderStart, "decoder_s":decoderEnd-decoderStart,
++                             "timing_s":end-timingStart,
+                              "tokens":answer.ids.count,"capped":answer.truncated,

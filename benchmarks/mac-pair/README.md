@@ -60,6 +60,8 @@ Read `$work/eight/summary.json`. The first two times are medians, in seconds, fo
 
 ## See where the time goes
 
+[See the six original M5 Air rounds and recompute the breakdown](air-m5/). This was a separate profiling study with 33 windows per host and round.
+
 If you already built the runner, update your checkout and go back to `benchmarks/mac-pair`. Keep your existing `work`, `WN_MODEL` and `Q8` paths. You can reuse the audio, models and SDKProbe. Build the additional Whisper Notes executable once, then run the same command with **`--stages`** and a fresh output directory.
 
 ```bash
